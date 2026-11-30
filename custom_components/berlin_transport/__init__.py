@@ -1,6 +1,7 @@
 """The Berlin (BVG) and Brandenburg (VBB) transport integration."""
 
 import logging
+from pathlib import Path
 from types import MappingProxyType
 
 from homeassistant.config_entries import ConfigEntry, ConfigSubentry
@@ -18,6 +19,7 @@ from .const import (
     CONFIG_ENTRY_VERSION,
     DEFAULT_API_ENDPOINT,
     DOMAIN,
+    LEGACY_CACHE_FILE,
     SUBENTRY_TYPE_STOP,
 )
 from .helpers import normalized_list_options
@@ -159,8 +161,32 @@ async def config_entry_update_listener(hass: HomeAssistant, entry: ConfigEntry) 
     await hass.config_entries.async_reload(entry.entry_id)
 
 
-def setup(
-    hass: HomeAssistant,  # pylint: disable=unused-argument
+async def async_setup(
+    hass: HomeAssistant,
     config: ConfigType,  # pylint: disable=unused-argument
 ) -> bool:
+    """Set up the integration once per Home Assistant start."""
+    await hass.async_add_executor_job(
+        _remove_legacy_cache, hass.config.path(LEGACY_CACHE_FILE)
+    )
     return True
+
+
+def _remove_legacy_cache(path: str) -> None:
+    """Delete the SQLite cache left behind by the old requests-cache session.
+
+    Blocking, so it runs in the executor. Failures are only logged: a file we
+    cannot remove must never keep the integration from setting up.
+    """
+    main_file = Path(path)
+    try:
+        size = main_file.stat().st_size if main_file.exists() else None
+        for suffix in ("", "-wal", "-shm", "-journal"):
+            Path(f"{path}{suffix}").unlink(missing_ok=True)
+    except OSError as err:
+        _LOGGER.warning("Could not remove leftover cache file %s: %s", path, err)
+        return
+    if size is not None:
+        _LOGGER.info(
+            "Removed leftover requests-cache file %s (%.1f MB)", path, size / 1e6
+        )
