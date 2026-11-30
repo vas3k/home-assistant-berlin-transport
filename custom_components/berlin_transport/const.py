@@ -1,5 +1,10 @@
 DOMAIN = "berlin_transport"
 
+# SQLite cache that requests-cache wrote into the HA config dir. Created by #43,
+# unused since the switch to aiohttp in #67. Removed at startup; the cleanup can
+# be dropped in a later release.
+LEGACY_CACHE_FILE = "berlin-transport.sqlite"
+
 # Current config entry version, bumped whenever the stored data changes shape.
 CONFIG_ENTRY_VERSION = 3
 
