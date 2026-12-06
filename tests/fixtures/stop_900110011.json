@@ -1,0 +1,598 @@
+{
+	"type": "station",
+	"id": "900110011",
+	"name": "S Bornholmer Str. (Berlin)",
+	"location": {
+		"type": "location",
+		"id": "900110011",
+		"latitude": 52.554759,
+		"longitude": 13.397838
+	},
+	"stops": [
+		{
+			"type": "stop",
+			"id": "631",
+			"name": "S Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "631",
+				"latitude": 52.554759,
+				"longitude": 13.397838
+			},
+			"products": {
+				"suburban": true,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110011",
+				"name": "S Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110011",
+					"latitude": 52.554759,
+					"longitude": 13.397838
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110011"
+				},
+				"stationDHID": "de:11000:900110011"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "632",
+			"name": "S Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "632",
+				"latitude": 52.554759,
+				"longitude": 13.397838
+			},
+			"products": {
+				"suburban": true,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110011",
+				"name": "S Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110011",
+					"latitude": 52.554759,
+					"longitude": 13.397838
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110011"
+				},
+				"stationDHID": "de:11000:900110011"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300173003",
+			"name": "S Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300173003",
+				"latitude": 52.554894,
+				"longitude": 13.393577
+			},
+			"products": {
+				"suburban": true,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110011",
+				"name": "S Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110011",
+					"latitude": 52.554759,
+					"longitude": 13.397838
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110011"
+				},
+				"stationDHID": "de:11000:900110011"
+			},
+			"ids": {
+				"ifopt": "de:11000:900110011::3"
+			},
+			"stationDHID": "de:11000:900110011::3"
+		},
+		{
+			"type": "stop",
+			"id": "300173004",
+			"name": "S Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300173004",
+				"latitude": 52.554642,
+				"longitude": 13.39622
+			},
+			"products": {
+				"suburban": true,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110011",
+				"name": "S Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110011",
+					"latitude": 52.554759,
+					"longitude": 13.397838
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110011"
+				},
+				"stationDHID": "de:11000:900110011"
+			},
+			"ids": {
+				"ifopt": "de:11000:900110011::4"
+			},
+			"stationDHID": "de:11000:900110011::4"
+		},
+		{
+			"type": "stop",
+			"id": "300173005",
+			"name": "S Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300173005",
+				"latitude": 52.555074,
+				"longitude": 13.395842
+			},
+			"products": {
+				"suburban": true,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110011",
+				"name": "S Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110011",
+					"latitude": 52.554759,
+					"longitude": 13.397838
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110011"
+				},
+				"stationDHID": "de:11000:900110011"
+			},
+			"ids": {
+				"ifopt": "de:11000:900110011::5"
+			},
+			"stationDHID": "de:11000:900110011::5"
+		},
+		{
+			"type": "stop",
+			"id": "300173006",
+			"name": "S Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300173006",
+				"latitude": 52.55475,
+				"longitude": 13.400166
+			},
+			"products": {
+				"suburban": true,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110011",
+				"name": "S Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110011",
+					"latitude": 52.554759,
+					"longitude": 13.397838
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110011"
+				},
+				"stationDHID": "de:11000:900110011"
+			},
+			"ids": {
+				"ifopt": "de:11000:900110011::6"
+			},
+			"stationDHID": "de:11000:900110011::6"
+		},
+		{
+			"type": "stop",
+			"id": "300173007",
+			"name": "S Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300173007",
+				"latitude": 52.554382,
+				"longitude": 13.400301
+			},
+			"products": {
+				"suburban": true,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110011",
+				"name": "S Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110011",
+					"latitude": 52.554759,
+					"longitude": 13.397838
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110011"
+				},
+				"stationDHID": "de:11000:900110011"
+			},
+			"ids": {
+				"ifopt": "de:11000:900110011::7"
+			},
+			"stationDHID": "de:11000:900110011::7"
+		},
+		{
+			"type": "stop",
+			"id": "300173023",
+			"name": "S Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300173023",
+				"latitude": 52.554642,
+				"longitude": 13.396354
+			},
+			"products": {
+				"suburban": true,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110011",
+				"name": "S Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110011",
+					"latitude": 52.554759,
+					"longitude": 13.397838
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110011"
+				},
+				"stationDHID": "de:11000:900110011"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300173024",
+			"name": "S Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300173024",
+				"latitude": 52.555011,
+				"longitude": 13.396453
+			},
+			"products": {
+				"suburban": true,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110011",
+				"name": "S Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110011",
+					"latitude": 52.554759,
+					"longitude": 13.397838
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110011"
+				},
+				"stationDHID": "de:11000:900110011"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300173030",
+			"name": "S Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300173030",
+				"latitude": 52.554813,
+				"longitude": 13.39782
+			},
+			"products": {
+				"suburban": true,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110011",
+				"name": "S Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110011",
+					"latitude": 52.554759,
+					"longitude": 13.397838
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110011"
+				},
+				"stationDHID": "de:11000:900110011"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300173040",
+			"name": "S Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300173040",
+				"latitude": 52.554624,
+				"longitude": 13.397892
+			},
+			"products": {
+				"suburban": true,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110011",
+				"name": "S Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110011",
+					"latitude": 52.554759,
+					"longitude": 13.397838
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110011"
+				},
+				"stationDHID": "de:11000:900110011"
+			}
+		}
+	],
+	"products": {
+		"suburban": true,
+		"subway": false,
+		"tram": true,
+		"bus": true,
+		"ferry": false,
+		"express": false,
+		"regional": false
+	},
+	"isMeta": true,
+	"entrances": [
+		{
+			"type": "location",
+			"id": "300173040",
+			"latitude": 52.554624,
+			"longitude": 13.397892
+		},
+		{
+			"type": "location",
+			"id": "300173030",
+			"latitude": 52.554813,
+			"longitude": 13.39782
+		},
+		{
+			"type": "location",
+			"id": "300173024",
+			"latitude": 52.555011,
+			"longitude": 13.396453
+		},
+		{
+			"type": "location",
+			"id": "300173023",
+			"latitude": 52.554642,
+			"longitude": 13.396354
+		},
+		{
+			"type": "location",
+			"id": "300173007",
+			"latitude": 52.554382,
+			"longitude": 13.400301
+		},
+		{
+			"type": "location",
+			"id": "300173006",
+			"latitude": 52.55475,
+			"longitude": 13.400166
+		},
+		{
+			"type": "location",
+			"id": "300173005",
+			"latitude": 52.555074,
+			"longitude": 13.395842
+		},
+		{
+			"type": "location",
+			"id": "300173004",
+			"latitude": 52.554642,
+			"longitude": 13.39622
+		},
+		{
+			"type": "location",
+			"id": "300173003",
+			"latitude": 52.554894,
+			"longitude": 13.393577
+		}
+	],
+	"ids": {
+		"ifopt": "de:11000:900110011"
+	},
+	"stationDHID": "de:11000:900110011"
+}

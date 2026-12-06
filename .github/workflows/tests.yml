@@ -1,0 +1,57 @@
+name: Tests
+on: [push, pull_request]
+
+jobs:
+  releases:
+    runs-on: ubuntu-latest
+    name: Home Assistant releases
+    outputs:
+      releases: ${{ steps.releases.outputs.releases }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      # The newest patch release of each minor release from the oldest one
+      # requirements-test.txt allows up to the one pinned in
+      # requirements-homeassistant.txt.
+      - id: releases
+        run: |
+          releases=$(python .github/homeassistant_releases.py)
+          echo "releases=$releases" | tee -a "$GITHUB_OUTPUT"
+
+  pytest:
+    needs: releases
+    runs-on: ubuntu-latest
+    name: Pytest (Home Assistant ${{ matrix.homeassistant }})
+    # Failing on the beta only warns, as the beta can still change.
+    continue-on-error: ${{ matrix.homeassistant == 'beta' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        homeassistant: ${{ fromJSON(needs.releases.outputs.releases) }}
+        include:
+          # The newest release, betas included: naming a beta in the version
+          # lets pip pick betas, and newer releases still match.
+          - homeassistant: "beta"
+            requirement: pytest-homeassistant>=2026.12.0b0
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          # pytest-homeassistant needs Python 3.14.2.
+          python-version: "3.14"
+      - run: pip install --upgrade pip
+      - run: pip install -r requirements-test.txt "$REQUIREMENT"
+        env:
+          # Each pytest-homeassistant release is built for the Home Assistant
+          # release of the same version, and installs it.
+          REQUIREMENT: ${{ matrix.requirement || format('pytest-homeassistant=={0}', matrix.homeassistant) }}
+      - name: Show the Home Assistant version
+        run: python -c "from homeassistant.const import __version__; print(__version__)"
+      - run: pytest --cov=custom_components.berlin_transport --cov-report=term-missing
+      - if: failure() && matrix.homeassistant == 'beta'
+        run: >-
+          echo "::warning title=Home Assistant beta::The tests fail on the
+          Home Assistant beta. This does not fail the workflow, but should be
+          fixed before the release."

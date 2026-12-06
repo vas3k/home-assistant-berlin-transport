@@ -1,0 +1,1430 @@
+{
+	"type": "station",
+	"id": "900130002",
+	"name": "S+U Pankow (Berlin)",
+	"location": {
+		"type": "location",
+		"id": "900130002",
+		"latitude": 52.567281,
+		"longitude": 13.412283
+	},
+	"stops": [
+		{
+			"type": "stop",
+			"id": "1383",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "1383",
+				"latitude": 52.567281,
+				"longitude": 13.412283
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "1384",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "1384",
+				"latitude": 52.567281,
+				"longitude": 13.412283
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300160005",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160005",
+				"latitude": 52.567155,
+				"longitude": 13.411142
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			},
+			"ids": {
+				"ifopt": "de:11000:900130002::5"
+			},
+			"stationDHID": "de:11000:900130002::5"
+		},
+		{
+			"type": "stop",
+			"id": "300160006",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160006",
+				"latitude": 52.567173,
+				"longitude": 13.41089
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			},
+			"ids": {
+				"ifopt": "de:11000:900130002::6"
+			},
+			"stationDHID": "de:11000:900130002::6"
+		},
+		{
+			"type": "stop",
+			"id": "300160007",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160007",
+				"latitude": 52.565789,
+				"longitude": 13.412274
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			},
+			"ids": {
+				"ifopt": "de:11000:900130002::7"
+			},
+			"stationDHID": "de:11000:900130002::7"
+		},
+		{
+			"type": "stop",
+			"id": "300160008",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160008",
+				"latitude": 52.568027,
+				"longitude": 13.412175
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			},
+			"ids": {
+				"ifopt": "de:11000:900130002::8"
+			},
+			"stationDHID": "de:11000:900130002::8"
+		},
+		{
+			"type": "stop",
+			"id": "300160009",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160009",
+				"latitude": 52.568468,
+				"longitude": 13.411753
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			},
+			"ids": {
+				"ifopt": "de:11000:900130002::9"
+			},
+			"stationDHID": "de:11000:900130002::9"
+		},
+		{
+			"type": "stop",
+			"id": "300160010",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160010",
+				"latitude": 52.568333,
+				"longitude": 13.411816
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			},
+			"ids": {
+				"ifopt": "de:11000:900130002::10"
+			},
+			"stationDHID": "de:11000:900130002::10"
+		},
+		{
+			"type": "stop",
+			"id": "300160011",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160011",
+				"latitude": 52.567578,
+				"longitude": 13.412032
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			},
+			"ids": {
+				"ifopt": "de:11000:900130002::12"
+			},
+			"stationDHID": "de:11000:900130002::12"
+		},
+		{
+			"type": "stop",
+			"id": "300160012",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160012",
+				"latitude": 52.567497,
+				"longitude": 13.412032
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300160013",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160013",
+				"latitude": 52.567524,
+				"longitude": 13.412409
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300160014",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160014",
+				"latitude": 52.567272,
+				"longitude": 13.412112
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300160015",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160015",
+				"latitude": 52.567299,
+				"longitude": 13.412454
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300160016",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160016",
+				"latitude": 52.566409,
+				"longitude": 13.412211
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300160017",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160017",
+				"latitude": 52.566436,
+				"longitude": 13.412598
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300160018",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160018",
+				"latitude": 52.568126,
+				"longitude": 13.411879
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300160019",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160019",
+				"latitude": 52.568144,
+				"longitude": 13.412184
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300160020",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160020",
+				"latitude": 52.567362,
+				"longitude": 13.411375
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300160021",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160021",
+				"latitude": 52.567362,
+				"longitude": 13.411393
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300160022",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160022",
+				"latitude": 52.567371,
+				"longitude": 13.411411
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300160023",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160023",
+				"latitude": 52.566203,
+				"longitude": 13.412121
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300160024",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160024",
+				"latitude": 52.566194,
+				"longitude": 13.412077
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300160025",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160025",
+				"latitude": 52.567236,
+				"longitude": 13.411537
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			},
+			"ids": {
+				"ifopt": "de:11000:900130002::11"
+			},
+			"stationDHID": "de:11000:900130002::11"
+		},
+		{
+			"type": "stop",
+			"id": "300160026",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160026",
+				"latitude": 52.568405,
+				"longitude": 13.412715
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			},
+			"ids": {
+				"ifopt": "de:11000:900130002::13"
+			},
+			"stationDHID": "de:11000:900130002::13"
+		},
+		{
+			"type": "stop",
+			"id": "300160032",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160032",
+				"latitude": 52.566868,
+				"longitude": 13.411924
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300160033",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160033",
+				"latitude": 52.56711,
+				"longitude": 13.411474
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300160034",
+			"name": "S+U Pankow (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300160034",
+				"latitude": 52.567039,
+				"longitude": 13.411142
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900130002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900130002",
+					"latitude": 52.567281,
+					"longitude": 13.412283
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900130002"
+				},
+				"stationDHID": "de:11000:900130002"
+			}
+		}
+	],
+	"products": {
+		"suburban": true,
+		"subway": true,
+		"tram": true,
+		"bus": true,
+		"ferry": false,
+		"express": false,
+		"regional": false
+	},
+	"isMeta": true,
+	"entrances": [
+		{
+			"type": "location",
+			"id": "300160034",
+			"latitude": 52.567039,
+			"longitude": 13.411142
+		},
+		{
+			"type": "location",
+			"id": "300160033",
+			"latitude": 52.56711,
+			"longitude": 13.411474
+		},
+		{
+			"type": "location",
+			"id": "300160032",
+			"latitude": 52.566868,
+			"longitude": 13.411924
+		},
+		{
+			"type": "location",
+			"id": "300160026",
+			"latitude": 52.568405,
+			"longitude": 13.412715
+		},
+		{
+			"type": "location",
+			"id": "300160025",
+			"latitude": 52.567236,
+			"longitude": 13.411537
+		},
+		{
+			"type": "location",
+			"id": "300160024",
+			"latitude": 52.566194,
+			"longitude": 13.412077
+		},
+		{
+			"type": "location",
+			"id": "300160023",
+			"latitude": 52.566203,
+			"longitude": 13.412121
+		},
+		{
+			"type": "location",
+			"id": "300160022",
+			"latitude": 52.567371,
+			"longitude": 13.411411
+		},
+		{
+			"type": "location",
+			"id": "300160021",
+			"latitude": 52.567362,
+			"longitude": 13.411393
+		},
+		{
+			"type": "location",
+			"id": "300160020",
+			"latitude": 52.567362,
+			"longitude": 13.411375
+		},
+		{
+			"type": "location",
+			"id": "300160019",
+			"latitude": 52.568144,
+			"longitude": 13.412184
+		},
+		{
+			"type": "location",
+			"id": "300160018",
+			"latitude": 52.568126,
+			"longitude": 13.411879
+		},
+		{
+			"type": "location",
+			"id": "300160017",
+			"latitude": 52.566436,
+			"longitude": 13.412598
+		},
+		{
+			"type": "location",
+			"id": "300160016",
+			"latitude": 52.566409,
+			"longitude": 13.412211
+		},
+		{
+			"type": "location",
+			"id": "300160015",
+			"latitude": 52.567299,
+			"longitude": 13.412454
+		},
+		{
+			"type": "location",
+			"id": "300160014",
+			"latitude": 52.567272,
+			"longitude": 13.412112
+		},
+		{
+			"type": "location",
+			"id": "300160013",
+			"latitude": 52.567524,
+			"longitude": 13.412409
+		},
+		{
+			"type": "location",
+			"id": "300160012",
+			"latitude": 52.567497,
+			"longitude": 13.412032
+		},
+		{
+			"type": "location",
+			"id": "300160011",
+			"latitude": 52.567578,
+			"longitude": 13.412032
+		},
+		{
+			"type": "location",
+			"id": "300160010",
+			"latitude": 52.568333,
+			"longitude": 13.411816
+		},
+		{
+			"type": "location",
+			"id": "300160009",
+			"latitude": 52.568468,
+			"longitude": 13.411753
+		},
+		{
+			"type": "location",
+			"id": "300160008",
+			"latitude": 52.568027,
+			"longitude": 13.412175
+		},
+		{
+			"type": "location",
+			"id": "300160007",
+			"latitude": 52.565789,
+			"longitude": 13.412274
+		},
+		{
+			"type": "location",
+			"id": "300160006",
+			"latitude": 52.567173,
+			"longitude": 13.41089
+		},
+		{
+			"type": "location",
+			"id": "300160005",
+			"latitude": 52.567155,
+			"longitude": 13.411142
+		}
+	],
+	"ids": {
+		"ifopt": "de:11000:900130002"
+	},
+	"stationDHID": "de:11000:900130002"
+}

@@ -1,0 +1,857 @@
+{
+	"type": "station",
+	"id": "900110007",
+	"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+	"location": {
+		"type": "location",
+		"id": "900110007",
+		"latitude": 52.553761,
+		"longitude": 13.414611
+	},
+	"stops": [
+		{
+			"type": "stop",
+			"id": "895",
+			"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "895",
+				"latitude": 52.553761,
+				"longitude": 13.414611
+			},
+			"products": {
+				"suburban": false,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110007",
+				"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110007",
+					"latitude": 52.553761,
+					"longitude": 13.414611
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110007"
+				},
+				"stationDHID": "de:11000:900110007"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "896",
+			"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "896",
+				"latitude": 52.553761,
+				"longitude": 13.414611
+			},
+			"products": {
+				"suburban": false,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110007",
+				"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110007",
+					"latitude": 52.553761,
+					"longitude": 13.414611
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110007"
+				},
+				"stationDHID": "de:11000:900110007"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300419001",
+			"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300419001",
+				"latitude": 52.553231,
+				"longitude": 13.414656
+			},
+			"products": {
+				"suburban": false,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110007",
+				"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110007",
+					"latitude": 52.553761,
+					"longitude": 13.414611
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110007"
+				},
+				"stationDHID": "de:11000:900110007"
+			},
+			"ids": {
+				"ifopt": "de:11000:900110007::1"
+			},
+			"stationDHID": "de:11000:900110007::1"
+		},
+		{
+			"type": "stop",
+			"id": "300419002",
+			"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300419002",
+				"latitude": 52.554148,
+				"longitude": 13.414369
+			},
+			"products": {
+				"suburban": false,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110007",
+				"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110007",
+					"latitude": 52.553761,
+					"longitude": 13.414611
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110007"
+				},
+				"stationDHID": "de:11000:900110007"
+			},
+			"ids": {
+				"ifopt": "de:11000:900110007::2"
+			},
+			"stationDHID": "de:11000:900110007::2"
+		},
+		{
+			"type": "stop",
+			"id": "300419003",
+			"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300419003",
+				"latitude": 52.55369,
+				"longitude": 13.412975
+			},
+			"products": {
+				"suburban": false,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110007",
+				"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110007",
+					"latitude": 52.553761,
+					"longitude": 13.414611
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110007"
+				},
+				"stationDHID": "de:11000:900110007"
+			},
+			"ids": {
+				"ifopt": "de:11000:900110007::3"
+			},
+			"stationDHID": "de:11000:900110007::3"
+		},
+		{
+			"type": "stop",
+			"id": "300419004",
+			"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300419004",
+				"latitude": 52.55386,
+				"longitude": 13.415322
+			},
+			"products": {
+				"suburban": false,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110007",
+				"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110007",
+					"latitude": 52.553761,
+					"longitude": 13.414611
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110007"
+				},
+				"stationDHID": "de:11000:900110007"
+			},
+			"ids": {
+				"ifopt": "de:11000:900110007::4"
+			},
+			"stationDHID": "de:11000:900110007::4"
+		},
+		{
+			"type": "stop",
+			"id": "300419005",
+			"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300419005",
+				"latitude": 52.553941,
+				"longitude": 13.413883
+			},
+			"products": {
+				"suburban": false,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110007",
+				"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110007",
+					"latitude": 52.553761,
+					"longitude": 13.414611
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110007"
+				},
+				"stationDHID": "de:11000:900110007"
+			},
+			"ids": {
+				"ifopt": "de:11000:900110007::5"
+			},
+			"stationDHID": "de:11000:900110007::5"
+		},
+		{
+			"type": "stop",
+			"id": "300419008",
+			"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300419008",
+				"latitude": 52.553078,
+				"longitude": 13.414144
+			},
+			"products": {
+				"suburban": false,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110007",
+				"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110007",
+					"latitude": 52.553761,
+					"longitude": 13.414611
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110007"
+				},
+				"stationDHID": "de:11000:900110007"
+			},
+			"ids": {
+				"ifopt": "de:11000:900110007::8"
+			},
+			"stationDHID": "de:11000:900110007::8"
+		},
+		{
+			"type": "stop",
+			"id": "300419020",
+			"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300419020",
+				"latitude": 52.554031,
+				"longitude": 13.412733
+			},
+			"products": {
+				"suburban": false,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110007",
+				"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110007",
+					"latitude": 52.553761,
+					"longitude": 13.414611
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110007"
+				},
+				"stationDHID": "de:11000:900110007"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300419021",
+			"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300419021",
+				"latitude": 52.553986,
+				"longitude": 13.414207
+			},
+			"products": {
+				"suburban": false,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110007",
+				"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110007",
+					"latitude": 52.553761,
+					"longitude": 13.414611
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110007"
+				},
+				"stationDHID": "de:11000:900110007"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300419022",
+			"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300419022",
+				"latitude": 52.553959,
+				"longitude": 13.414899
+			},
+			"products": {
+				"suburban": false,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110007",
+				"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110007",
+					"latitude": 52.553761,
+					"longitude": 13.414611
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110007"
+				},
+				"stationDHID": "de:11000:900110007"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300419023",
+			"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300419023",
+				"latitude": 52.55377,
+				"longitude": 13.416014
+			},
+			"products": {
+				"suburban": false,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110007",
+				"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110007",
+					"latitude": 52.553761,
+					"longitude": 13.414611
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110007"
+				},
+				"stationDHID": "de:11000:900110007"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300419024",
+			"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300419024",
+				"latitude": 52.553384,
+				"longitude": 13.41596
+			},
+			"products": {
+				"suburban": false,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110007",
+				"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110007",
+					"latitude": 52.553761,
+					"longitude": 13.414611
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110007"
+				},
+				"stationDHID": "de:11000:900110007"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300419025",
+			"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300419025",
+				"latitude": 52.553501,
+				"longitude": 13.414791
+			},
+			"products": {
+				"suburban": false,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110007",
+				"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110007",
+					"latitude": 52.553761,
+					"longitude": 13.414611
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110007"
+				},
+				"stationDHID": "de:11000:900110007"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300419026",
+			"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300419026",
+				"latitude": 52.553555,
+				"longitude": 13.414126
+			},
+			"products": {
+				"suburban": false,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110007",
+				"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110007",
+					"latitude": 52.553761,
+					"longitude": 13.414611
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110007"
+				},
+				"stationDHID": "de:11000:900110007"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300419027",
+			"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300419027",
+				"latitude": 52.553636,
+				"longitude": 13.412841
+			},
+			"products": {
+				"suburban": false,
+				"subway": false,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110007",
+				"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110007",
+					"latitude": 52.553761,
+					"longitude": 13.414611
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110007"
+				},
+				"stationDHID": "de:11000:900110007"
+			}
+		}
+	],
+	"products": {
+		"suburban": false,
+		"subway": false,
+		"tram": true,
+		"bus": true,
+		"ferry": false,
+		"express": false,
+		"regional": false
+	},
+	"isMeta": true,
+	"entrances": [
+		{
+			"type": "location",
+			"id": "300419027",
+			"latitude": 52.553636,
+			"longitude": 13.412841
+		},
+		{
+			"type": "location",
+			"id": "300419026",
+			"latitude": 52.553555,
+			"longitude": 13.414126
+		},
+		{
+			"type": "location",
+			"id": "300419025",
+			"latitude": 52.553501,
+			"longitude": 13.414791
+		},
+		{
+			"type": "location",
+			"id": "300419024",
+			"latitude": 52.553384,
+			"longitude": 13.41596
+		},
+		{
+			"type": "location",
+			"id": "300419023",
+			"latitude": 52.55377,
+			"longitude": 13.416014
+		},
+		{
+			"type": "location",
+			"id": "300419022",
+			"latitude": 52.553959,
+			"longitude": 13.414899
+		},
+		{
+			"type": "location",
+			"id": "300419021",
+			"latitude": 52.553986,
+			"longitude": 13.414207
+		},
+		{
+			"type": "location",
+			"id": "300419020",
+			"latitude": 52.554031,
+			"longitude": 13.412733
+		},
+		{
+			"type": "location",
+			"id": "300419008",
+			"latitude": 52.553078,
+			"longitude": 13.414144
+		},
+		{
+			"type": "location",
+			"id": "300419005",
+			"latitude": 52.553941,
+			"longitude": 13.413883
+		},
+		{
+			"type": "location",
+			"id": "300419004",
+			"latitude": 52.55386,
+			"longitude": 13.415322
+		},
+		{
+			"type": "location",
+			"id": "300419003",
+			"latitude": 52.55369,
+			"longitude": 13.412975
+		},
+		{
+			"type": "location",
+			"id": "300419002",
+			"latitude": 52.554148,
+			"longitude": 13.414369
+		},
+		{
+			"type": "location",
+			"id": "300419001",
+			"latitude": 52.553231,
+			"longitude": 13.414656
+		}
+	],
+	"ids": {
+		"ifopt": "de:11000:900110007"
+	},
+	"stationDHID": "de:11000:900110007"
+}

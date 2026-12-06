@@ -1,0 +1,1828 @@
+{
+	"departures": [
+		{
+			"tripId": "1|6414|2|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300166051",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300166051",
+					"latitude": 52.549384,
+					"longitude": 13.415241
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110001",
+					"name": "S+U Schönhauser Allee (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110001",
+						"latitude": 52.549339,
+						"longitude": 13.415142
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110001"
+					},
+					"stationDHID": "de:11000:900110001"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110001:1:51"
+				},
+				"stationDHID": "de:11000:900110001:1:51"
+			},
+			"when": "2026-12-06T22:39:00+01:00",
+			"plannedWhen": "2026-12-06T22:38:00+01:00",
+			"delay": 60,
+			"platform": "2",
+			"plannedPlatform": "2",
+			"prognosisType": "prognosed",
+			"direction": "S Westend",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-s-bahn-s42-s42-r",
+				"fahrtNr": "27345",
+				"name": "S42",
+				"public": true,
+				"adminCode": "DBS---",
+				"productName": "S",
+				"mode": "train",
+				"product": "suburban",
+				"operator": {
+					"type": "operator",
+					"id": "s-bahn-berlin-gmbh",
+					"name": "S-Bahn Berlin GmbH"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#cb6318"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "DBS"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300214019",
+				"name": "S Westend (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300214019",
+					"latitude": 52.517904,
+					"longitude": 13.284556
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900026207",
+					"name": "S Westend (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900026207",
+						"latitude": 52.518614,
+						"longitude": 13.284241
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900026207"
+					},
+					"stationDHID": "de:11000:900026207"
+				},
+				"ids": {
+					"ifopt": "de:11000:900026207:1:51"
+				},
+				"stationDHID": "de:11000:900026207:1:51"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.54951,
+				"longitude": 13.413461
+			}
+		},
+		{
+			"tripId": "1|5954|1|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300166050",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300166050",
+					"latitude": 52.549276,
+					"longitude": 13.415187
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110001",
+					"name": "S+U Schönhauser Allee (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110001",
+						"latitude": 52.549339,
+						"longitude": 13.415142
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110001"
+					},
+					"stationDHID": "de:11000:900110001"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110001:1:50"
+				},
+				"stationDHID": "de:11000:900110001:1:50"
+			},
+			"when": "2026-12-06T22:39:00+01:00",
+			"plannedWhen": "2026-12-06T22:39:00+01:00",
+			"delay": 0,
+			"platform": "1",
+			"plannedPlatform": "1",
+			"prognosisType": "prognosed",
+			"direction": "Ringbahn S41 ⟳",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-s-bahn-s41-s41-a",
+				"fahrtNr": "27210",
+				"name": "S41",
+				"public": true,
+				"adminCode": "DBS---",
+				"productName": "S",
+				"mode": "train",
+				"product": "suburban",
+				"operator": {
+					"type": "operator",
+					"id": "s-bahn-berlin-gmbh",
+					"name": "S-Bahn Berlin GmbH"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#ad5837"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "DBS"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300233012",
+				"name": "S Charlottenburg Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300233012",
+					"latitude": 52.504932,
+					"longitude": 13.304485
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": true,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900024101",
+					"name": "S Charlottenburg Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900024101",
+						"latitude": 52.504734,
+						"longitude": 13.303864
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": true,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900024101"
+					},
+					"stationDHID": "de:11000:900024101"
+				},
+				"ids": {
+					"ifopt": "de:11000:900024101:3:54"
+				},
+				"stationDHID": "de:11000:900024101:3:54"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.549078,
+				"longitude": 13.416571
+			}
+		},
+		{
+			"tripId": "1|71910|0|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300166022",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300166022",
+					"latitude": 52.549141,
+					"longitude": 13.413731
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110001",
+					"name": "S+U Schönhauser Allee (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110001",
+						"latitude": 52.549339,
+						"longitude": 13.415142
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110001"
+					},
+					"stationDHID": "de:11000:900110001"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110001::2"
+				},
+				"stationDHID": "de:11000:900110001::2"
+			},
+			"when": "2026-12-06T22:41:00+01:00",
+			"plannedWhen": "2026-12-06T22:37:00+01:00",
+			"delay": 240,
+			"platform": "2",
+			"plannedPlatform": "2",
+			"prognosisType": "prognosed",
+			"direction": "Pankow",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u2",
+				"fahrtNr": "13454",
+				"name": "U2",
+				"public": true,
+				"adminCode": "BVU---",
+				"productName": "U",
+				"mode": "train",
+				"product": "subway",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#e75313"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"id": "377804",
+					"type": "warning",
+					"summary": "Elevator out of service",
+					"text": "The lift at S+U Schönhauser Allee station (street <> platform U2) will be repaired shortly. (valid at: S+U Schönhauser Allee (Berlin))",
+					"icon": {
+						"type": "HIM3",
+						"title": null
+					},
+					"priority": 50,
+					"products": {
+						"suburban": false,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"company": "BVG",
+					"categories": [
+						3
+					],
+					"validFrom": "2026-12-06T10:33:00+01:00",
+					"validUntil": "2026-12-13T10:33:00+01:00",
+					"modified": "2026-12-06T10:42:47+01:00"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300160002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300160002",
+					"latitude": 52.566823,
+					"longitude": 13.411771
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900130002",
+					"name": "S+U Pankow (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900130002",
+						"latitude": 52.567281,
+						"longitude": 13.412283
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900130002"
+					},
+					"stationDHID": "de:11000:900130002"
+				},
+				"ids": {
+					"ifopt": "de:11000:900130002::2"
+				},
+				"stationDHID": "de:11000:900130002::2"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.542435,
+				"longitude": 13.41231
+			}
+		},
+		{
+			"tripId": "1|50575|8|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300166008",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300166008",
+					"latitude": 52.549177,
+					"longitude": 13.413865
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110001",
+					"name": "S+U Schönhauser Allee (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110001",
+						"latitude": 52.549339,
+						"longitude": 13.415142
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110001"
+					},
+					"stationDHID": "de:11000:900110001"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110001::8"
+				},
+				"stationDHID": "de:11000:900110001::8"
+			},
+			"when": "2026-12-06T22:41:00+01:00",
+			"plannedWhen": "2026-12-06T22:41:00+01:00",
+			"delay": 0,
+			"platform": null,
+			"plannedPlatform": null,
+			"prognosisType": "prognosed",
+			"direction": "Ersatzverkehr Schönhauser Allee/Bornholmer Str.",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m1-bus-m1-ev1",
+				"fahrtNr": "151477",
+				"name": "M1",
+				"public": true,
+				"adminCode": "BVB---",
+				"productName": "Bus",
+				"mode": "bus",
+				"product": "bus",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"id": "368321",
+					"type": "warning",
+					"summary": "Replacement Service",
+					"text": "Tram M1: Replacement service due to construction works between Schönhauser Allee/Bornholmer Straße and Zionskirchplatz.\n<a href=\"https://www.bvg.de/de/verbindungen/stoerungsmeldungen?modalDisruptionId=0f8a73e9-09e4-4711-9f7c-cf90582b84d8\" target=\"_blank\" rel=\"noopener\">[MEHR/MORE]</a>",
+					"icon": {
+						"type": "HIM1",
+						"title": null
+					},
+					"priority": 100,
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"company": "BVG",
+					"categories": [
+						1
+					],
+					"validFrom": "2026-10-22T04:00:00+02:00",
+					"validUntil": "2027-01-31T23:59:00+01:00",
+					"modified": "2026-12-01T10:33:51+01:00"
+				},
+				{
+					"id": "377804",
+					"type": "warning",
+					"summary": "Elevator out of service",
+					"text": "The lift at S+U Schönhauser Allee station (street <> platform U2) will be repaired shortly. (valid at: S+U Schönhauser Allee (Berlin))",
+					"icon": {
+						"type": "HIM3",
+						"title": null
+					},
+					"priority": 50,
+					"products": {
+						"suburban": false,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"company": "BVG",
+					"categories": [
+						3
+					],
+					"validFrom": "2026-12-06T10:33:00+01:00",
+					"validUntil": "2026-12-13T10:33:00+01:00",
+					"modified": "2026-12-06T10:42:47+01:00"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300419005",
+				"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300419005",
+					"latitude": 52.553941,
+					"longitude": 13.413883
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110007",
+					"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110007",
+						"latitude": 52.553761,
+						"longitude": 13.414611
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110007"
+					},
+					"stationDHID": "de:11000:900110007"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110007::5"
+				},
+				"stationDHID": "de:11000:900110007::5"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.545824,
+				"longitude": 13.413128
+			}
+		},
+		{
+			"tripId": "1|119413|0|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300166051",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300166051",
+					"latitude": 52.549384,
+					"longitude": 13.415241
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110001",
+					"name": "S+U Schönhauser Allee (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110001",
+						"latitude": 52.549339,
+						"longitude": 13.415142
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110001"
+					},
+					"stationDHID": "de:11000:900110001"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110001:1:51"
+				},
+				"stationDHID": "de:11000:900110001:1:51"
+			},
+			"when": "2026-12-06T22:41:00+01:00",
+			"plannedWhen": "2026-12-06T22:41:00+01:00",
+			"delay": 0,
+			"platform": "2",
+			"plannedPlatform": "2",
+			"prognosisType": "prognosed",
+			"direction": "S Blankenburg (Berlin)",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-s-bahn-s8-s8-n",
+				"fahrtNr": "3773",
+				"name": "S8",
+				"public": true,
+				"adminCode": "DBS---",
+				"productName": "S",
+				"mode": "train",
+				"product": "suburban",
+				"operator": {
+					"type": "operator",
+					"id": "s-bahn-berlin-gmbh",
+					"name": "S-Bahn Berlin GmbH"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#55f200"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "DBS"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300270032",
+				"name": "S Blankenburg (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300270032",
+					"latitude": 52.591336,
+					"longitude": 13.443413
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900142001",
+					"name": "S Blankenburg (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900142001",
+						"latitude": 52.591067,
+						"longitude": 13.442972
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900142001"
+					},
+					"stationDHID": "de:11000:900142001"
+				},
+				"ids": {
+					"ifopt": "de:11000:900142001:1:51"
+				},
+				"stationDHID": "de:11000:900142001:1:51"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.545123,
+				"longitude": 13.425309
+			}
+		},
+		{
+			"tripId": "1|119484|47|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300166050",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300166050",
+					"latitude": 52.549276,
+					"longitude": 13.415187
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110001",
+					"name": "S+U Schönhauser Allee (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110001",
+						"latitude": 52.549339,
+						"longitude": 13.415142
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110001"
+					},
+					"stationDHID": "de:11000:900110001"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110001:1:50"
+				},
+				"stationDHID": "de:11000:900110001:1:50"
+			},
+			"when": "2026-12-06T22:46:00+01:00",
+			"plannedWhen": "2026-12-06T22:46:00+01:00",
+			"delay": 0,
+			"platform": "1",
+			"plannedPlatform": "1",
+			"prognosisType": "prognosed",
+			"direction": "Ringbahn S41 ⟳",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-s-bahn-s41-s41-aiii",
+				"fahrtNr": "3928",
+				"name": "S41",
+				"public": true,
+				"adminCode": "DBS---",
+				"productName": "S",
+				"mode": "train",
+				"product": "suburban",
+				"operator": {
+					"type": "operator",
+					"id": "s-bahn-berlin-gmbh",
+					"name": "S-Bahn Berlin GmbH"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#ad5837"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "DBS"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300260001",
+				"name": "S Südkreuz Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300260001",
+					"latitude": 52.475879,
+					"longitude": 13.365602
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": true,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900058101",
+					"name": "S Südkreuz Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900058101",
+						"latitude": 52.475501,
+						"longitude": 13.365548
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": true,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900058101"
+					},
+					"stationDHID": "de:11000:900058101"
+				},
+				"ids": {
+					"ifopt": "de:11000:900058101:5:58"
+				},
+				"stationDHID": "de:11000:900058101:5:58"
+			}
+		},
+		{
+			"tripId": "1|50575|10|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300166004",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300166004",
+					"latitude": 52.549258,
+					"longitude": 13.413452
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110001",
+					"name": "S+U Schönhauser Allee (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110001",
+						"latitude": 52.549339,
+						"longitude": 13.415142
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110001"
+					},
+					"stationDHID": "de:11000:900110001"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110001::4"
+				},
+				"stationDHID": "de:11000:900110001::4"
+			},
+			"when": "2026-12-06T22:47:00+01:00",
+			"plannedWhen": "2026-12-06T22:47:00+01:00",
+			"delay": 0,
+			"platform": null,
+			"plannedPlatform": null,
+			"prognosisType": "prognosed",
+			"direction": "Ersatzverkehr U Eberswalder Str.",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m1-bus-m1-ev1",
+				"fahrtNr": "151477",
+				"name": "M1",
+				"public": true,
+				"adminCode": "BVB---",
+				"productName": "Bus",
+				"mode": "bus",
+				"product": "bus",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"id": "368321",
+					"type": "warning",
+					"summary": "Replacement Service",
+					"text": "Tram M1: Replacement service due to construction works between Schönhauser Allee/Bornholmer Straße and Zionskirchplatz.\n<a href=\"https://www.bvg.de/de/verbindungen/stoerungsmeldungen?modalDisruptionId=0f8a73e9-09e4-4711-9f7c-cf90582b84d8\" target=\"_blank\" rel=\"noopener\">[MEHR/MORE]</a>",
+					"icon": {
+						"type": "HIM1",
+						"title": null
+					},
+					"priority": 100,
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"company": "BVG",
+					"categories": [
+						1
+					],
+					"validFrom": "2026-10-22T04:00:00+02:00",
+					"validUntil": "2027-01-31T23:59:00+01:00",
+					"modified": "2026-12-01T10:33:51+01:00"
+				},
+				{
+					"id": "377804",
+					"type": "warning",
+					"summary": "Elevator out of service",
+					"text": "The lift at S+U Schönhauser Allee station (street <> platform U2) will be repaired shortly. (valid at: S+U Schönhauser Allee (Berlin))",
+					"icon": {
+						"type": "HIM3",
+						"title": null
+					},
+					"priority": 50,
+					"products": {
+						"suburban": false,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"company": "BVG",
+					"categories": [
+						3
+					],
+					"validFrom": "2026-12-06T10:33:00+01:00",
+					"validUntil": "2026-12-13T10:33:00+01:00",
+					"modified": "2026-12-06T10:42:47+01:00"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300419005",
+				"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300419005",
+					"latitude": 52.553941,
+					"longitude": 13.413883
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110007",
+					"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110007",
+						"latitude": 52.553761,
+						"longitude": 13.414611
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110007"
+					},
+					"stationDHID": "de:11000:900110007"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110007::5"
+				},
+				"stationDHID": "de:11000:900110007::5"
+			}
+		},
+		{
+			"tripId": "1|71910|1|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300166022",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300166022",
+					"latitude": 52.549141,
+					"longitude": 13.413731
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110001",
+					"name": "S+U Schönhauser Allee (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110001",
+						"latitude": 52.549339,
+						"longitude": 13.415142
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110001"
+					},
+					"stationDHID": "de:11000:900110001"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110001::2"
+				},
+				"stationDHID": "de:11000:900110001::2"
+			},
+			"when": "2026-12-06T22:47:00+01:00",
+			"plannedWhen": "2026-12-06T22:47:00+01:00",
+			"delay": null,
+			"platform": "2",
+			"plannedPlatform": "2",
+			"prognosisType": null,
+			"direction": "Pankow",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u2",
+				"fahrtNr": "13455",
+				"name": "U2",
+				"public": true,
+				"adminCode": "BVU---",
+				"productName": "U",
+				"mode": "train",
+				"product": "subway",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#e75313"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"id": "377804",
+					"type": "warning",
+					"summary": "Elevator out of service",
+					"text": "The lift at S+U Schönhauser Allee station (street <> platform U2) will be repaired shortly. (valid at: S+U Schönhauser Allee (Berlin))",
+					"icon": {
+						"type": "HIM3",
+						"title": null
+					},
+					"priority": 50,
+					"products": {
+						"suburban": false,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"company": "BVG",
+					"categories": [
+						3
+					],
+					"validFrom": "2026-12-06T10:33:00+01:00",
+					"validUntil": "2026-12-13T10:33:00+01:00",
+					"modified": "2026-12-06T10:42:47+01:00"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300160002",
+				"name": "S+U Pankow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300160002",
+					"latitude": 52.566823,
+					"longitude": 13.411771
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900130002",
+					"name": "S+U Pankow (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900130002",
+						"latitude": 52.567281,
+						"longitude": 13.412283
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900130002"
+					},
+					"stationDHID": "de:11000:900130002"
+				},
+				"ids": {
+					"ifopt": "de:11000:900130002::2"
+				},
+				"stationDHID": "de:11000:900130002::2"
+			}
+		},
+		{
+			"tripId": "1|6398|0|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300166051",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300166051",
+					"latitude": 52.549384,
+					"longitude": 13.415241
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110001",
+					"name": "S+U Schönhauser Allee (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110001",
+						"latitude": 52.549339,
+						"longitude": 13.415142
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110001"
+					},
+					"stationDHID": "de:11000:900110001"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110001:1:51"
+				},
+				"stationDHID": "de:11000:900110001:1:51"
+			},
+			"when": "2026-12-06T22:48:00+01:00",
+			"plannedWhen": "2026-12-06T22:48:00+01:00",
+			"delay": 0,
+			"platform": "2",
+			"plannedPlatform": "2",
+			"prognosisType": "prognosed",
+			"direction": "S Westend",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-s-bahn-s42-s42-r",
+				"fahrtNr": "27463",
+				"name": "S42",
+				"public": true,
+				"adminCode": "DBS---",
+				"productName": "S",
+				"mode": "train",
+				"product": "suburban",
+				"operator": {
+					"type": "operator",
+					"id": "s-bahn-berlin-gmbh",
+					"name": "S-Bahn Berlin GmbH"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#cb6318"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "DBS"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300214019",
+				"name": "S Westend (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300214019",
+					"latitude": 52.517904,
+					"longitude": 13.284556
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900026207",
+					"name": "S Westend (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900026207",
+						"latitude": 52.518614,
+						"longitude": 13.284241
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900026207"
+					},
+					"stationDHID": "de:11000:900026207"
+				},
+				"ids": {
+					"ifopt": "de:11000:900026207:1:51"
+				},
+				"stationDHID": "de:11000:900026207:1:51"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.525697,
+				"longitude": 13.459063
+			}
+		},
+		{
+			"tripId": "1|71799|2|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300166021",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300166021",
+					"latitude": 52.549159,
+					"longitude": 13.413605
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110001",
+					"name": "S+U Schönhauser Allee (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110001",
+						"latitude": 52.549339,
+						"longitude": 13.415142
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110001"
+					},
+					"stationDHID": "de:11000:900110001"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110001::1"
+				},
+				"stationDHID": "de:11000:900110001::1"
+			},
+			"when": "2026-12-06T22:48:00+01:00",
+			"plannedWhen": "2026-12-06T22:48:00+01:00",
+			"delay": 0,
+			"platform": "1",
+			"plannedPlatform": "1",
+			"prognosisType": "prognosed",
+			"direction": "Senefelderplatz",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u2",
+				"fahrtNr": "13943",
+				"name": "U2",
+				"public": true,
+				"adminCode": "BVU---",
+				"productName": "U",
+				"mode": "train",
+				"product": "subway",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#e75313"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"id": "377804",
+					"type": "warning",
+					"summary": "Elevator out of service",
+					"text": "The lift at S+U Schönhauser Allee station (street <> platform U2) will be repaired shortly. (valid at: S+U Schönhauser Allee (Berlin))",
+					"icon": {
+						"type": "HIM3",
+						"title": null
+					},
+					"priority": 50,
+					"products": {
+						"suburban": false,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"company": "BVG",
+					"categories": [
+						3
+					],
+					"validFrom": "2026-12-06T10:33:00+01:00",
+					"validUntil": "2026-12-13T10:33:00+01:00",
+					"modified": "2026-12-06T10:42:47+01:00"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300080021",
+				"name": "U Senefelderplatz (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300080021",
+					"latitude": 52.53243,
+					"longitude": 13.412652
+				},
+				"products": {
+					"suburban": false,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110005",
+					"name": "U Senefelderplatz (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110005",
+						"latitude": 52.532619,
+						"longitude": 13.412625
+					},
+					"products": {
+						"suburban": false,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110005"
+					},
+					"stationDHID": "de:11000:900110005"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110005::1"
+				},
+				"stationDHID": "de:11000:900110005::1"
+			}
+		},
+		{
+			"tripId": "1|5964|1|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300166050",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300166050",
+					"latitude": 52.549276,
+					"longitude": 13.415187
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110001",
+					"name": "S+U Schönhauser Allee (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110001",
+						"latitude": 52.549339,
+						"longitude": 13.415142
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110001"
+					},
+					"stationDHID": "de:11000:900110001"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110001:1:50"
+				},
+				"stationDHID": "de:11000:900110001:1:50"
+			},
+			"when": "2026-12-06T22:49:00+01:00",
+			"plannedWhen": "2026-12-06T22:49:00+01:00",
+			"delay": 0,
+			"platform": "1",
+			"plannedPlatform": "1",
+			"prognosisType": "prognosed",
+			"direction": "Ringbahn S41 ⟳",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-s-bahn-s41-s41-a",
+				"fahrtNr": "27149",
+				"name": "S41",
+				"public": true,
+				"adminCode": "DBS---",
+				"productName": "S",
+				"mode": "train",
+				"product": "suburban",
+				"operator": {
+					"type": "operator",
+					"id": "s-bahn-berlin-gmbh",
+					"name": "S-Bahn Berlin GmbH"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#ad5837"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "DBS"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300213001",
+				"name": "S Halensee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300213001",
+					"latitude": 52.496042,
+					"longitude": 13.290596
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900040101",
+					"name": "S Halensee (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900040101",
+						"latitude": 52.496698,
+						"longitude": 13.290147
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900040101"
+					},
+					"stationDHID": "de:11000:900040101"
+				},
+				"ids": {
+					"ifopt": "de:11000:900040101:1:50"
+				},
+				"stationDHID": "de:11000:900040101:1:50"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.536215,
+				"longitude": 13.344325
+			}
+		}
+	],
+	"realtimeDataUpdatedAt": 1796593125
+}

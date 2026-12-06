@@ -1,0 +1,224 @@
+[
+	{
+		"type": "station",
+		"id": "900110001",
+		"name": "S+U Schönhauser Allee (Berlin)",
+		"location": {
+			"type": "location",
+			"id": "900110001",
+			"latitude": 52.549339,
+			"longitude": 13.415142
+		},
+		"products": {
+			"suburban": true,
+			"subway": true,
+			"tram": true,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900110001"
+		},
+		"stationDHID": "de:11000:900110001"
+	},
+	{
+		"type": "station",
+		"id": "900110007",
+		"name": "Schönhauser Allee/Bornholmer Str. (Berlin)",
+		"location": {
+			"type": "location",
+			"id": "900110007",
+			"latitude": 52.553761,
+			"longitude": 13.414611
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": true,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900110007"
+		},
+		"stationDHID": "de:11000:900110007"
+	},
+	{
+		"type": "station",
+		"id": "900132523",
+		"name": "Schönhauser Str./Kirchstr. (Berlin)",
+		"location": {
+			"type": "location",
+			"id": "900132523",
+			"latitude": 52.593278,
+			"longitude": 13.397235
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": false,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900132523"
+		},
+		"stationDHID": "de:11000:900132523"
+	},
+	{
+		"type": "station",
+		"id": "900150011",
+		"name": "Hohenschönhauser Str. (Berlin)",
+		"location": {
+			"type": "location",
+			"id": "900150011",
+			"latitude": 52.535855,
+			"longitude": 13.472862
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": true,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900150011"
+		},
+		"stationDHID": "de:11000:900150011"
+	},
+	{
+		"type": "station",
+		"id": "900152001",
+		"name": "S Hohenschönhausen Bhf (Berlin)",
+		"location": {
+			"type": "location",
+			"id": "900152001",
+			"latitude": 52.565636,
+			"longitude": 13.512324
+		},
+		"products": {
+			"suburban": true,
+			"subway": false,
+			"tram": true,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": true
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900152001"
+		},
+		"stationDHID": "de:11000:900152001"
+	},
+	{
+		"type": "station",
+		"id": "900150020",
+		"name": "Alt-Hohenschönhausen (Berlin)",
+		"location": {
+			"type": "location",
+			"id": "900150020",
+			"latitude": 52.548871,
+			"longitude": 13.504764
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": true,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900150020"
+		},
+		"stationDHID": "de:11000:900150020"
+	},
+	{
+		"type": "location",
+		"id": "980156560",
+		"latitude": 52.525113,
+		"longitude": 13.406341,
+		"name": "Samsøe Samsøe, Alte Schönhauser Straße 31, 10119 Berlin-Mitte",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980151922",
+		"latitude": 52.553177,
+		"longitude": 13.414,
+		"name": "San Marco, Schönhauser Allee 102, 10439 Berlin-Prenzlauer Berg",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980132349",
+		"latitude": 52.551505,
+		"longitude": 13.414486,
+		"name": "Santander, Schönhauser Allee 85, 10439 Berlin-Prenzlauer Berg",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980163143",
+		"latitude": 52.531585,
+		"longitude": 13.411591,
+		"name": "Schankhalle Pfefferberg, Schönhauser Allee 176, 10119 Berlin-Prenzlauer Berg",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980090165",
+		"latitude": 52.532898,
+		"longitude": 13.41213,
+		"name": "Schmerzzentrum Berlin, Schönhauser Allee 172A, 10435 Berlin-Prenzlauer Berg",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980092877",
+		"latitude": 52.529634,
+		"longitude": 13.409883,
+		"name": "Schoenhouse by limehome, Schönhauser Allee 185, 10119 Berlin-Prenzlauer Berg",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980161646",
+		"latitude": 52.549474,
+		"longitude": 13.416032,
+		"name": "Schönhauser Allee Arcaden, Schönhauser Allee 80, 10439 Berlin-Prenzlauer Berg",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980143237",
+		"latitude": 52.553231,
+		"longitude": 13.414593,
+		"name": "Schönhauser Allee/Bornholmer Straße, 10439 Berlin-Prenzlauer Berg",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980143238",
+		"latitude": 52.554193,
+		"longitude": 13.414441,
+		"name": "Schönhauser Allee/Bornholmer Straße, 10439 Berlin-Prenzlauer Berg",
+		"poi": true
+	}
+]

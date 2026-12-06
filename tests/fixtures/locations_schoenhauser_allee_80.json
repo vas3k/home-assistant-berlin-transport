@@ -1,0 +1,118 @@
+[
+	{
+		"type": "location",
+		"id": "980161646",
+		"latitude": 52.549474,
+		"longitude": 13.416032,
+		"name": "Schönhauser Allee Arcaden, Schönhauser Allee 80, 10439 Berlin-Prenzlauer Berg",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980107985",
+		"latitude": 52.549959,
+		"longitude": 13.414486,
+		"name": "Butlers, Schönhauser Allee 80, 10439 Berlin-Prenzlauer Berg",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980106562",
+		"latitude": 52.550004,
+		"longitude": 13.414243,
+		"name": "ChiruDenta, Schönhauser Allee 80, 10439 Berlin-Prenzlauer Berg",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980165709",
+		"latitude": 52.549294,
+		"longitude": 13.415798,
+		"name": "Denns BioMarkt, Schönhauser Allee 80, 10439 Berlin-Prenzlauer Berg",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980090442",
+		"latitude": 52.549644,
+		"longitude": 13.414719,
+		"name": "Fitness First, Schönhauser Allee 80, 10439 Berlin-Prenzlauer Berg",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980109120",
+		"latitude": 52.549644,
+		"longitude": 13.414971,
+		"name": "Junge, Schönhauser Allee 80, 10439 Berlin-Prenzlauer Berg",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980088387",
+		"latitude": 52.549653,
+		"longitude": 13.414836,
+		"name": "Mago, Schönhauser Allee 80, 10439 Berlin-Prenzlauer Berg",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980115045",
+		"latitude": 52.549375,
+		"longitude": 13.416176,
+		"name": "REWE, Schönhauser Allee 80, 10439 Berlin-Prenzlauer Berg",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980088388",
+		"latitude": 52.549833,
+		"longitude": 13.415286,
+		"name": "Rüther Filiale Prenzlauer Berg, Schönhauser Allee 80, 10439 Berlin-Prenzlauer Berg",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980187343",
+		"latitude": 52.549833,
+		"longitude": 13.414611,
+		"name": "Nordsee, Schönhauser Allee 79/80, 10439 Berlin-Prenzlauer Berg",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980131990",
+		"latitude": 52.549707,
+		"longitude": 13.414333,
+		"name": "Thalia, Schönhauser Allee 78-80, 10439 Berlin-Prenzlauer Berg",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "991139497",
+		"latitude": 52.554148,
+		"longitude": 13.414989,
+		"address": "Schönhauser Allee 91, Berlin-Pankow"
+	},
+	{
+		"type": "location",
+		"id": "991074973",
+		"latitude": 52.540718,
+		"longitude": 13.412535,
+		"address": "Schönhauser Allee 45, Berlin-Prenzlauer Berg"
+	},
+	{
+		"type": "location",
+		"id": "991015987",
+		"latitude": 52.53083,
+		"longitude": 13.412463,
+		"address": "Schönhauser Allee 12, Berlin-Prenzlauer Berg"
+	},
+	{
+		"type": "location",
+		"id": "991074865",
+		"latitude": 52.528879,
+		"longitude": 13.409542,
+		"address": "Schönhauser Allee, Berlin-Mitte"
+	}
+]

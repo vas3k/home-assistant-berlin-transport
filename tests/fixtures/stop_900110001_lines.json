@@ -1,0 +1,1281 @@
+{
+	"type": "station",
+	"id": "900110001",
+	"name": "S+U Schönhauser Allee (Berlin)",
+	"location": {
+		"type": "location",
+		"id": "900110001",
+		"latitude": 52.549339,
+		"longitude": 13.415142
+	},
+	"stops": [
+		{
+			"type": "stop",
+			"id": "621",
+			"name": "S+U Schönhauser Allee (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "621",
+				"latitude": 52.549339,
+				"longitude": 13.415142
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110001",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110001",
+					"latitude": 52.549339,
+					"longitude": 13.415142
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110001"
+				},
+				"stationDHID": "de:11000:900110001"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "622",
+			"name": "S+U Schönhauser Allee (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "622",
+				"latitude": 52.549339,
+				"longitude": 13.415142
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110001",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110001",
+					"latitude": 52.549339,
+					"longitude": 13.415142
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110001"
+				},
+				"stationDHID": "de:11000:900110001"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300166001",
+			"name": "S+U Schönhauser Allee (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300166001",
+				"latitude": 52.550561,
+				"longitude": 13.414944
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110001",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110001",
+					"latitude": 52.549339,
+					"longitude": 13.415142
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110001"
+				},
+				"stationDHID": "de:11000:900110001"
+			},
+			"ids": {
+				"ifopt": "de:11000:900110001::7"
+			},
+			"stationDHID": "de:11000:900110001::7"
+		},
+		{
+			"type": "stop",
+			"id": "300166002",
+			"name": "S+U Schönhauser Allee (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300166002",
+				"latitude": 52.550409,
+				"longitude": 13.414863
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110001",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110001",
+					"latitude": 52.549339,
+					"longitude": 13.415142
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110001"
+				},
+				"stationDHID": "de:11000:900110001"
+			},
+			"ids": {
+				"ifopt": "de:11000:900110001::6"
+			},
+			"stationDHID": "de:11000:900110001::6"
+		},
+		{
+			"type": "stop",
+			"id": "300166003",
+			"name": "S+U Schönhauser Allee (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300166003",
+				"latitude": 52.549546,
+				"longitude": 13.413919
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110001",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110001",
+					"latitude": 52.549339,
+					"longitude": 13.415142
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110001"
+				},
+				"stationDHID": "de:11000:900110001"
+			},
+			"lines": [
+				{
+					"type": "line",
+					"id": "de-vbb-11000000-tram-m1",
+					"fahrtNr": null,
+					"name": "M1",
+					"public": true,
+					"productName": "Tram",
+					"mode": "train",
+					"product": "tram",
+					"color": {
+						"fg": "#fff",
+						"bg": "#63B9E9"
+					}
+				},
+				{
+					"type": "line",
+					"id": "de-vbb-11000000-bus-n2",
+					"fahrtNr": null,
+					"name": "N2",
+					"public": true,
+					"productName": "Bus",
+					"mode": "bus",
+					"product": "bus"
+				},
+				{
+					"type": "line",
+					"id": "de-vbb-11000000-s-bahn-s41-bus-s41-ev1",
+					"fahrtNr": null,
+					"name": "S41",
+					"public": true,
+					"productName": "Bus",
+					"mode": "bus",
+					"product": "bus"
+				},
+				{
+					"type": "line",
+					"id": "de-vbb-11000000-s-bahn-s42-bus-s42-ev1",
+					"fahrtNr": null,
+					"name": "S42",
+					"public": true,
+					"productName": "Bus",
+					"mode": "bus",
+					"product": "bus"
+				}
+			],
+			"ids": {
+				"ifopt": "de:11000:900110001::3"
+			},
+			"stationDHID": "de:11000:900110001::3"
+		},
+		{
+			"type": "stop",
+			"id": "300166004",
+			"name": "S+U Schönhauser Allee (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300166004",
+				"latitude": 52.549258,
+				"longitude": 13.413452
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110001",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110001",
+					"latitude": 52.549339,
+					"longitude": 13.415142
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110001"
+				},
+				"stationDHID": "de:11000:900110001"
+			},
+			"lines": [
+				{
+					"type": "line",
+					"id": "de-vbb-11000000-tram-m1",
+					"fahrtNr": null,
+					"name": "M1",
+					"public": true,
+					"productName": "Tram",
+					"mode": "train",
+					"product": "tram",
+					"color": {
+						"fg": "#fff",
+						"bg": "#63B9E9"
+					}
+				},
+				{
+					"type": "line",
+					"id": "de-vbb-11000000-tram-m1-bus-m1-ev1",
+					"fahrtNr": null,
+					"name": "M1",
+					"public": true,
+					"productName": "Bus",
+					"mode": "bus",
+					"product": "bus"
+				},
+				{
+					"type": "line",
+					"id": "de-vbb-11000000-bus-n2",
+					"fahrtNr": null,
+					"name": "N2",
+					"public": true,
+					"productName": "Bus",
+					"mode": "bus",
+					"product": "bus"
+				}
+			],
+			"ids": {
+				"ifopt": "de:11000:900110001::4"
+			},
+			"stationDHID": "de:11000:900110001::4"
+		},
+		{
+			"type": "stop",
+			"id": "300166005",
+			"name": "S+U Schönhauser Allee (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300166005",
+				"latitude": 52.550795,
+				"longitude": 13.413335
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110001",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110001",
+					"latitude": 52.549339,
+					"longitude": 13.415142
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110001"
+				},
+				"stationDHID": "de:11000:900110001"
+			},
+			"ids": {
+				"ifopt": "de:11000:900110001::5"
+			},
+			"stationDHID": "de:11000:900110001::5"
+		},
+		{
+			"type": "stop",
+			"id": "300166008",
+			"name": "S+U Schönhauser Allee (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300166008",
+				"latitude": 52.549177,
+				"longitude": 13.413865
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110001",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110001",
+					"latitude": 52.549339,
+					"longitude": 13.415142
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110001"
+				},
+				"stationDHID": "de:11000:900110001"
+			},
+			"lines": [
+				{
+					"type": "line",
+					"id": "de-vbb-11000000-tram-m1-bus-m1-ev1",
+					"fahrtNr": null,
+					"name": "M1",
+					"public": true,
+					"productName": "Bus",
+					"mode": "bus",
+					"product": "bus"
+				}
+			],
+			"ids": {
+				"ifopt": "de:11000:900110001::8"
+			},
+			"stationDHID": "de:11000:900110001::8"
+		},
+		{
+			"type": "stop",
+			"id": "300166009",
+			"name": "S+U Schönhauser Allee (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300166009",
+				"latitude": 52.549923,
+				"longitude": 13.416697
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110001",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110001",
+					"latitude": 52.549339,
+					"longitude": 13.415142
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110001"
+				},
+				"stationDHID": "de:11000:900110001"
+			},
+			"ids": {
+				"ifopt": "de:11000:900110001::9"
+			},
+			"stationDHID": "de:11000:900110001::9"
+		},
+		{
+			"type": "stop",
+			"id": "300166030",
+			"name": "S+U Schönhauser Allee (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300166030",
+				"latitude": 52.54773,
+				"longitude": 13.413641
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110001",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110001",
+					"latitude": 52.549339,
+					"longitude": 13.415142
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110001"
+				},
+				"stationDHID": "de:11000:900110001"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300166031",
+			"name": "S+U Schönhauser Allee (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300166031",
+				"latitude": 52.547757,
+				"longitude": 13.413209
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110001",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110001",
+					"latitude": 52.549339,
+					"longitude": 13.415142
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110001"
+				},
+				"stationDHID": "de:11000:900110001"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300166037",
+			"name": "S+U Schönhauser Allee (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300166037",
+				"latitude": 52.54968,
+				"longitude": 13.413434
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110001",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110001",
+					"latitude": 52.549339,
+					"longitude": 13.415142
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110001"
+				},
+				"stationDHID": "de:11000:900110001"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300166038",
+			"name": "S+U Schönhauser Allee (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300166038",
+				"latitude": 52.549653,
+				"longitude": 13.413973
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110001",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110001",
+					"latitude": 52.549339,
+					"longitude": 13.415142
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110001"
+				},
+				"stationDHID": "de:11000:900110001"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300166040",
+			"name": "S+U Schönhauser Allee (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300166040",
+				"latitude": 52.549483,
+				"longitude": 13.414674
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110001",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110001",
+					"latitude": 52.549339,
+					"longitude": 13.415142
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110001"
+				},
+				"stationDHID": "de:11000:900110001"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300166041",
+			"name": "S+U Schönhauser Allee (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300166041",
+				"latitude": 52.549474,
+				"longitude": 13.414935
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110001",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110001",
+					"latitude": 52.549339,
+					"longitude": 13.415142
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110001"
+				},
+				"stationDHID": "de:11000:900110001"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300166042",
+			"name": "S+U Schönhauser Allee (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300166042",
+				"latitude": 52.549384,
+				"longitude": 13.414872
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110001",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110001",
+					"latitude": 52.549339,
+					"longitude": 13.415142
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110001"
+				},
+				"stationDHID": "de:11000:900110001"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300166043",
+			"name": "S+U Schönhauser Allee (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300166043",
+				"latitude": 52.549132,
+				"longitude": 13.416661
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110001",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110001",
+					"latitude": 52.549339,
+					"longitude": 13.415142
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110001"
+				},
+				"stationDHID": "de:11000:900110001"
+			}
+		},
+		{
+			"type": "stop",
+			"id": "300166044",
+			"name": "S+U Schönhauser Allee (Berlin)",
+			"location": {
+				"type": "location",
+				"id": "300166044",
+				"latitude": 52.548647,
+				"longitude": 13.416248
+			},
+			"products": {
+				"suburban": true,
+				"subway": true,
+				"tram": true,
+				"bus": true,
+				"ferry": false,
+				"express": false,
+				"regional": false
+			},
+			"station": {
+				"type": "station",
+				"id": "900110001",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "900110001",
+					"latitude": 52.549339,
+					"longitude": 13.415142
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"isMeta": true,
+				"ids": {
+					"ifopt": "de:11000:900110001"
+				},
+				"stationDHID": "de:11000:900110001"
+			}
+		}
+	],
+	"products": {
+		"suburban": true,
+		"subway": true,
+		"tram": true,
+		"bus": true,
+		"ferry": false,
+		"express": false,
+		"regional": false
+	},
+	"isMeta": true,
+	"entrances": [
+		{
+			"type": "location",
+			"id": "300166044",
+			"latitude": 52.548647,
+			"longitude": 13.416248
+		},
+		{
+			"type": "location",
+			"id": "300166043",
+			"latitude": 52.549132,
+			"longitude": 13.416661
+		},
+		{
+			"type": "location",
+			"id": "300166042",
+			"latitude": 52.549384,
+			"longitude": 13.414872
+		},
+		{
+			"type": "location",
+			"id": "300166041",
+			"latitude": 52.549474,
+			"longitude": 13.414935
+		},
+		{
+			"type": "location",
+			"id": "300166040",
+			"latitude": 52.549483,
+			"longitude": 13.414674
+		},
+		{
+			"type": "location",
+			"id": "300166038",
+			"latitude": 52.549653,
+			"longitude": 13.413973
+		},
+		{
+			"type": "location",
+			"id": "300166037",
+			"latitude": 52.54968,
+			"longitude": 13.413434
+		},
+		{
+			"type": "location",
+			"id": "300166031",
+			"latitude": 52.547757,
+			"longitude": 13.413209
+		},
+		{
+			"type": "location",
+			"id": "300166030",
+			"latitude": 52.54773,
+			"longitude": 13.413641
+		},
+		{
+			"type": "location",
+			"id": "300166009",
+			"latitude": 52.549923,
+			"longitude": 13.416697
+		},
+		{
+			"type": "location",
+			"id": "300166008",
+			"latitude": 52.549177,
+			"longitude": 13.413865
+		},
+		{
+			"type": "location",
+			"id": "300166005",
+			"latitude": 52.550795,
+			"longitude": 13.413335
+		},
+		{
+			"type": "location",
+			"id": "300166004",
+			"latitude": 52.549258,
+			"longitude": 13.413452
+		},
+		{
+			"type": "location",
+			"id": "300166003",
+			"latitude": 52.549546,
+			"longitude": 13.413919
+		},
+		{
+			"type": "location",
+			"id": "300166002",
+			"latitude": 52.550409,
+			"longitude": 13.414863
+		},
+		{
+			"type": "location",
+			"id": "300166001",
+			"latitude": 52.550561,
+			"longitude": 13.414944
+		}
+	],
+	"lines": [
+		{
+			"type": "line",
+			"id": "de-vbb-11000000-s-bahn-s2-s2-wi",
+			"fahrtNr": null,
+			"name": "S2",
+			"public": true,
+			"productName": "S",
+			"mode": "train",
+			"product": "suburban",
+			"color": {
+				"fg": "#fff",
+				"bg": "#00b300"
+			}
+		},
+		{
+			"type": "line",
+			"id": "de-vbb-11000000-s-bahn-s2-s2-wii",
+			"fahrtNr": null,
+			"name": "S2",
+			"public": true,
+			"productName": "S",
+			"mode": "train",
+			"product": "suburban",
+			"color": {
+				"fg": "#fff",
+				"bg": "#00b300"
+			}
+		},
+		{
+			"type": "line",
+			"id": "de-vbb-11000000-s-bahn-s8-s8-n",
+			"fahrtNr": null,
+			"name": "S8",
+			"public": true,
+			"productName": "S",
+			"mode": "train",
+			"product": "suburban",
+			"color": {
+				"fg": "#fff",
+				"bg": "#55f200"
+			}
+		},
+		{
+			"type": "line",
+			"id": "de-vbb-11000000-s-bahn-s41-s41-a",
+			"fahrtNr": null,
+			"name": "S41",
+			"public": true,
+			"productName": "S",
+			"mode": "train",
+			"product": "suburban",
+			"color": {
+				"fg": "#fff",
+				"bg": "#ad5837"
+			}
+		},
+		{
+			"type": "line",
+			"id": "de-vbb-11000000-s-bahn-s41-s41-ai",
+			"fahrtNr": null,
+			"name": "S41",
+			"public": true,
+			"productName": "S",
+			"mode": "train",
+			"product": "suburban",
+			"color": {
+				"fg": "#fff",
+				"bg": "#ad5837"
+			}
+		},
+		{
+			"type": "line",
+			"id": "de-vbb-11000000-s-bahn-s41-s41-aii",
+			"fahrtNr": null,
+			"name": "S41",
+			"public": true,
+			"productName": "S",
+			"mode": "train",
+			"product": "suburban",
+			"color": {
+				"fg": "#fff",
+				"bg": "#ad5837"
+			}
+		},
+		{
+			"type": "line",
+			"id": "de-vbb-11000000-s-bahn-s41-s41-aiii",
+			"fahrtNr": null,
+			"name": "S41",
+			"public": true,
+			"productName": "S",
+			"mode": "train",
+			"product": "suburban",
+			"color": {
+				"fg": "#fff",
+				"bg": "#ad5837"
+			}
+		},
+		{
+			"type": "line",
+			"id": "de-vbb-11000000-s-bahn-s42-s42-r",
+			"fahrtNr": null,
+			"name": "S42",
+			"public": true,
+			"productName": "S",
+			"mode": "train",
+			"product": "suburban",
+			"color": {
+				"fg": "#fff",
+				"bg": "#cb6318"
+			}
+		},
+		{
+			"type": "line",
+			"id": "de-vbb-11000000-s-bahn-s42-s42-ri",
+			"fahrtNr": null,
+			"name": "S42",
+			"public": true,
+			"productName": "S",
+			"mode": "train",
+			"product": "suburban",
+			"color": {
+				"fg": "#fff",
+				"bg": "#cb6318"
+			}
+		},
+		{
+			"type": "line",
+			"id": "de-vbb-11000000-s-bahn-s85-s85-m",
+			"fahrtNr": null,
+			"name": "S85",
+			"public": true,
+			"productName": "S",
+			"mode": "train",
+			"product": "suburban",
+			"color": {
+				"fg": "#fff",
+				"bg": "#55f200"
+			}
+		},
+		{
+			"type": "line",
+			"id": "de-vbb-11000000-s-bahn-s85-s85-mi",
+			"fahrtNr": null,
+			"name": "S85",
+			"public": true,
+			"productName": "S",
+			"mode": "train",
+			"product": "suburban",
+			"color": {
+				"fg": "#fff",
+				"bg": "#55f200"
+			}
+		},
+		{
+			"type": "line",
+			"id": "de-vbb-11000000-u-bahn-u2",
+			"fahrtNr": null,
+			"name": "U2",
+			"public": true,
+			"productName": "U",
+			"mode": "train",
+			"product": "subway",
+			"color": {
+				"fg": "#fff",
+				"bg": "#e75313"
+			}
+		},
+		{
+			"type": "line",
+			"id": "de-vbb-11000000-tram-m1",
+			"fahrtNr": null,
+			"name": "M1",
+			"public": true,
+			"productName": "Tram",
+			"mode": "train",
+			"product": "tram",
+			"color": {
+				"fg": "#fff",
+				"bg": "#63B9E9"
+			}
+		},
+		{
+			"type": "line",
+			"id": "de-vbb-11000000-tram-m1-bus-m1-ev1",
+			"fahrtNr": null,
+			"name": "M1",
+			"public": true,
+			"productName": "Bus",
+			"mode": "bus",
+			"product": "bus"
+		},
+		{
+			"type": "line",
+			"id": "de-vbb-11000000-bus-n2",
+			"fahrtNr": null,
+			"name": "N2",
+			"public": true,
+			"productName": "Bus",
+			"mode": "bus",
+			"product": "bus"
+		},
+		{
+			"type": "line",
+			"id": "de-vbb-11000000-s-bahn-s41-bus-s41-ev1",
+			"fahrtNr": null,
+			"name": "S41",
+			"public": true,
+			"productName": "Bus",
+			"mode": "bus",
+			"product": "bus"
+		},
+		{
+			"type": "line",
+			"id": "de-vbb-11000000-s-bahn-s42-bus-s42-ev1",
+			"fahrtNr": null,
+			"name": "S42",
+			"public": true,
+			"productName": "Bus",
+			"mode": "bus",
+			"product": "bus"
+		}
+	],
+	"ids": {
+		"ifopt": "de:11000:900110001"
+	},
+	"stationDHID": "de:11000:900110001"
+}

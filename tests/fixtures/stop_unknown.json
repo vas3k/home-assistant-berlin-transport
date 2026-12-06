@@ -1,0 +1,10 @@
+{
+	"message": "LOCATION: location/stop not found",
+	"isHafasError": true,
+	"code": "NOT_FOUND",
+	"isCausedByServer": false,
+	"hafasCode": "LOCATION",
+	"url": "https://fahrinfo.vbb.de/bin/mgate.exe?",
+	"hafasMessage": "HCI Service: location missing or invalid",
+	"hafasDescription": "An internal error occurred during the search"
+}

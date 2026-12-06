@@ -1,0 +1,7651 @@
+{
+	"departures": [
+		{
+			"tripId": "1|63793|1|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300304003",
+				"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300304003",
+					"latitude": 52.522893,
+					"longitude": 13.410135
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100031",
+					"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100031",
+						"latitude": 52.523099,
+						"longitude": 13.410962
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100031"
+					},
+					"stationDHID": "de:11000:900100031"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100031::3"
+				},
+				"stationDHID": "de:11000:900100031::3"
+			},
+			"when": "2026-12-06T22:39:00+01:00",
+			"plannedWhen": "2026-12-06T22:37:00+01:00",
+			"delay": 120,
+			"platform": null,
+			"plannedPlatform": null,
+			"prognosisType": "prognosed",
+			"direction": "Ersatzverkehr Richtung U Ruhleben",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u2-bus-u2-ev1",
+				"fahrtNr": "154269",
+				"name": "U2",
+				"public": true,
+				"adminCode": "BVB---",
+				"productName": "Bus",
+				"mode": "bus",
+				"product": "bus",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"id": "309516",
+					"type": "warning",
+					"summary": "AT NIGHT: Replacement Service",
+					"text": "U2: Replacement service due to construction works between U Spittelmarkt and U Senefelderplatz.\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317932_Perlschnur_U2_BU_26_0101_Sp_Sz_260714_web.jpg\" target=\"_blank\" rel=\"noopener\">[Linienverlauf]</a>\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317938_Kartenausschnitt_U2_Senefelderplatz_Spittelmarkt.jpg\" target=\"_blank\" rel=\"noopener\">[KARTE/MAP]</a>",
+					"icon": {
+						"type": "HIM1",
+						"title": null
+					},
+					"priority": 100,
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"company": "BVG",
+					"categories": [
+						1
+					],
+					"validFrom": "2026-11-15T22:30:00+01:00",
+					"validUntil": "2026-12-17T03:30:00+01:00",
+					"modified": "2026-12-01T10:04:33+01:00"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300084004",
+				"name": "U Spittelmarkt (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300084004",
+					"latitude": 52.510793,
+					"longitude": 13.401191
+				},
+				"products": {
+					"suburban": false,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100013",
+					"name": "U Spittelmarkt (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100013",
+						"latitude": 52.511413,
+						"longitude": 13.402027
+					},
+					"products": {
+						"suburban": false,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100013"
+					},
+					"stationDHID": "de:11000:900100013"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100013::4"
+				},
+				"stationDHID": "de:11000:900100013::4"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.522254,
+				"longitude": 13.408939
+			}
+		},
+		{
+			"tripId": "1|63796|0|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300304013",
+				"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300304013",
+					"latitude": 52.521724,
+					"longitude": 13.408472
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100031",
+					"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100031",
+						"latitude": 52.523099,
+						"longitude": 13.410962
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100031"
+					},
+					"stationDHID": "de:11000:900100031"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003::13"
+				},
+				"stationDHID": "de:11000:900100003::13"
+			},
+			"when": "2026-12-06T22:39:00+01:00",
+			"plannedWhen": "2026-12-06T22:39:00+01:00",
+			"delay": null,
+			"platform": "Pos. 26",
+			"plannedPlatform": "Pos. 26",
+			"prognosisType": null,
+			"direction": "Ersatzverkehr Richtung S+U Pankow",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u2-bus-u2-ev1",
+				"fahrtNr": "140542",
+				"name": "U2",
+				"public": true,
+				"adminCode": "BVB---",
+				"productName": "Bus",
+				"mode": "bus",
+				"product": "bus",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"id": "309516",
+					"type": "warning",
+					"summary": "AT NIGHT: Replacement Service",
+					"text": "U2: Replacement service due to construction works between U Spittelmarkt and U Senefelderplatz.\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317932_Perlschnur_U2_BU_26_0101_Sp_Sz_260714_web.jpg\" target=\"_blank\" rel=\"noopener\">[Linienverlauf]</a>\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317938_Kartenausschnitt_U2_Senefelderplatz_Spittelmarkt.jpg\" target=\"_blank\" rel=\"noopener\">[KARTE/MAP]</a>",
+					"icon": {
+						"type": "HIM1",
+						"title": null
+					},
+					"priority": 100,
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"company": "BVG",
+					"categories": [
+						1
+					],
+					"validFrom": "2026-11-15T22:30:00+01:00",
+					"validUntil": "2026-12-17T03:30:00+01:00",
+					"modified": "2026-12-01T10:04:33+01:00"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300080004",
+				"name": "U Senefelderplatz (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300080004",
+					"latitude": 52.533698,
+					"longitude": 13.412957
+				},
+				"products": {
+					"suburban": false,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110005",
+					"name": "U Senefelderplatz (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110005",
+						"latitude": 52.532619,
+						"longitude": 13.412625
+					},
+					"products": {
+						"suburban": false,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110005"
+					},
+					"stationDHID": "de:11000:900110005"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110005::4"
+				},
+				"stationDHID": "de:11000:900110005::4"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.522695,
+				"longitude": 13.410324
+			}
+		},
+		{
+			"tripId": "1|70239|4|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300306027",
+				"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300306027",
+					"latitude": 52.521014,
+					"longitude": 13.411303
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100026",
+					"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100026",
+						"latitude": 52.52105,
+						"longitude": 13.411285
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100026"
+					},
+					"stationDHID": "de:11000:900100026"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100026::2"
+				},
+				"stationDHID": "de:11000:900100026::2"
+			},
+			"when": "2026-12-06T22:39:00+01:00",
+			"plannedWhen": "2026-12-06T22:39:00+01:00",
+			"delay": 0,
+			"platform": "Pos. 16",
+			"plannedPlatform": "Pos. 16",
+			"prognosisType": "prognosed",
+			"direction": "Hohenschönhausen, Zingster Str.",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m4",
+				"fahrtNr": "32918",
+				"name": "M4",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#CA1214"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "status",
+					"code": "text.realtime.journey.partially.cancelled.between",
+					"text": "M4: Journey is cancelled between Prerower Platz (Berlin) and Zingster Str. (Berlin). Please use another trip."
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "302821003",
+				"name": "Zingster Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "302821003",
+					"latitude": 52.572468,
+					"longitude": 13.495155
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900151003",
+					"name": "Zingster Str. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900151003",
+						"latitude": 52.57236,
+						"longitude": 13.495164
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900151003"
+					},
+					"stationDHID": "de:11000:900151003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900151003::3"
+				},
+				"stationDHID": "de:11000:900151003::3"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.520762,
+				"longitude": 13.412229
+			}
+		},
+		{
+			"tripId": "1|4042|1|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300003234",
+				"name": "S+U Alexanderplatz Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300003234",
+					"latitude": 52.521589,
+					"longitude": 13.411357
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900100003",
+					"name": "S+U Alexanderplatz Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100003",
+						"latitude": 52.521508,
+						"longitude": 13.411267
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100003"
+					},
+					"stationDHID": "de:11000:900100003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003:2:53"
+				},
+				"stationDHID": "de:11000:900100003:2:53"
+			},
+			"when": "2026-12-06T22:40:00+01:00",
+			"plannedWhen": "2026-12-06T22:40:00+01:00",
+			"delay": 0,
+			"platform": "4",
+			"plannedPlatform": "4",
+			"prognosisType": "prognosed",
+			"direction": "S Potsdam Hauptbahnhof",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-s-bahn-s7-s7-o",
+				"fahrtNr": "29957",
+				"name": "S7",
+				"public": true,
+				"adminCode": "DBS---",
+				"productName": "S",
+				"mode": "train",
+				"product": "suburban",
+				"operator": {
+					"type": "operator",
+					"id": "s-bahn-berlin-gmbh",
+					"name": "S-Bahn Berlin GmbH"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#6d61f2"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "DBS"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300501057",
+				"name": "S Potsdam Hauptbahnhof",
+				"location": {
+					"type": "location",
+					"id": "300501057",
+					"latitude": 52.391848,
+					"longitude": 13.066765
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": true,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900230999",
+					"name": "S Potsdam Hauptbahnhof",
+					"location": {
+						"type": "location",
+						"id": "900230999",
+						"latitude": 52.391443,
+						"longitude": 13.06716
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": true,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:12054:900230999"
+					},
+					"stationDHID": "de:12054:900230999"
+				},
+				"ids": {
+					"ifopt": "de:12054:900230999:3:55"
+				},
+				"stationDHID": "de:12054:900230999:3:55"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.520223,
+				"longitude": 13.413326
+			}
+		},
+		{
+			"tripId": "1|43606|1|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300304002",
+				"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300304002",
+					"latitude": 52.522767,
+					"longitude": 13.409928
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100031",
+					"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100031",
+						"latitude": 52.523099,
+						"longitude": 13.410962
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100031"
+					},
+					"stationDHID": "de:11000:900100031"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100031::2"
+				},
+				"stationDHID": "de:11000:900100031::2"
+			},
+			"when": "2026-12-06T22:40:00+01:00",
+			"plannedWhen": "2026-12-06T22:40:00+01:00",
+			"delay": 0,
+			"platform": "Pos. 1",
+			"plannedPlatform": "Pos. 1",
+			"prognosisType": "prognosed",
+			"direction": "S+U Zoologischer Garten via Potsdamer Platz",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-bus-200",
+				"fahrtNr": "99961",
+				"name": "200",
+				"public": true,
+				"adminCode": "BVB---",
+				"productName": "Bus",
+				"mode": "bus",
+				"product": "bus",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300002005",
+				"name": "S+U Zoologischer Garten Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300002005",
+					"latitude": 52.507197,
+					"longitude": 13.333834
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": true,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900023201",
+					"name": "S+U Zoologischer Garten Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900023201",
+						"latitude": 52.506919,
+						"longitude": 13.332711
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": true,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900023201"
+					},
+					"stationDHID": "de:11000:900023201"
+				},
+				"ids": {
+					"ifopt": "de:11000:900023201::5"
+				},
+				"stationDHID": "de:11000:900023201::5"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.523441,
+				"longitude": 13.411052
+			}
+		},
+		{
+			"tripId": "1|63795|2|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300304013",
+				"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300304013",
+					"latitude": 52.521724,
+					"longitude": 13.408472
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100031",
+					"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100031",
+						"latitude": 52.523099,
+						"longitude": 13.410962
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100031"
+					},
+					"stationDHID": "de:11000:900100031"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003::13"
+				},
+				"stationDHID": "de:11000:900100003::13"
+			},
+			"when": "2026-12-06T22:40:00+01:00",
+			"plannedWhen": "2026-12-06T22:40:00+01:00",
+			"delay": 0,
+			"platform": "Pos. 26",
+			"plannedPlatform": "Pos. 26",
+			"prognosisType": "prognosed",
+			"direction": "Ersatzverkehr Richtung S+U Pankow",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u2-bus-u2-ev1",
+				"fahrtNr": "140524",
+				"name": "U2",
+				"public": true,
+				"adminCode": "BVB---",
+				"productName": "Bus",
+				"mode": "bus",
+				"product": "bus",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"id": "309516",
+					"type": "warning",
+					"summary": "AT NIGHT: Replacement Service",
+					"text": "U2: Replacement service due to construction works between U Spittelmarkt and U Senefelderplatz.\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317932_Perlschnur_U2_BU_26_0101_Sp_Sz_260714_web.jpg\" target=\"_blank\" rel=\"noopener\">[Linienverlauf]</a>\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317938_Kartenausschnitt_U2_Senefelderplatz_Spittelmarkt.jpg\" target=\"_blank\" rel=\"noopener\">[KARTE/MAP]</a>",
+					"icon": {
+						"type": "HIM1",
+						"title": null
+					},
+					"priority": 100,
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"company": "BVG",
+					"categories": [
+						1
+					],
+					"validFrom": "2026-11-15T22:30:00+01:00",
+					"validUntil": "2026-12-17T03:30:00+01:00",
+					"modified": "2026-12-01T10:04:33+01:00"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300080004",
+				"name": "U Senefelderplatz (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300080004",
+					"latitude": 52.533698,
+					"longitude": 13.412957
+				},
+				"products": {
+					"suburban": false,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110005",
+					"name": "U Senefelderplatz (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110005",
+						"latitude": 52.532619,
+						"longitude": 13.412625
+					},
+					"products": {
+						"suburban": false,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110005"
+					},
+					"stationDHID": "de:11000:900110005"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110005::4"
+				},
+				"stationDHID": "de:11000:900110005::4"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.521688,
+				"longitude": 13.408364
+			}
+		},
+		{
+			"tripId": "1|73828|2|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300003110",
+				"name": "S+U Alexanderplatz Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300003110",
+					"latitude": 52.520951,
+					"longitude": 13.412634
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900100003",
+					"name": "S+U Alexanderplatz Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100003",
+						"latitude": 52.521508,
+						"longitude": 13.411267
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100003"
+					},
+					"stationDHID": "de:11000:900100003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003::5"
+				},
+				"stationDHID": "de:11000:900100003::5"
+			},
+			"when": "2026-12-06T22:40:00+01:00",
+			"plannedWhen": "2026-12-06T22:40:00+01:00",
+			"delay": 0,
+			"platform": "1 (U8)",
+			"plannedPlatform": "1 (U8)",
+			"prognosisType": "prognosed",
+			"direction": "Hermannstraße",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u8",
+				"fahrtNr": "18303",
+				"name": "U8",
+				"public": true,
+				"adminCode": "BVU---",
+				"productName": "U",
+				"mode": "train",
+				"product": "subway",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#005b98"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300156082",
+				"name": "S+U Hermannstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300156082",
+					"latitude": 52.467717,
+					"longitude": 13.431242
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900079221",
+					"name": "S+U Hermannstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900079221",
+						"latitude": 52.467177,
+						"longitude": 13.4317
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900079221"
+					},
+					"stationDHID": "de:11000:900079221"
+				},
+				"ids": {
+					"ifopt": "de:11000:900079221::2"
+				},
+				"stationDHID": "de:11000:900079221::2"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.521985,
+				"longitude": 13.411205
+			}
+		},
+		{
+			"tripId": "1|70086|3|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300306026",
+				"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300306026",
+					"latitude": 52.521032,
+					"longitude": 13.411339
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100026",
+					"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100026",
+						"latitude": 52.52105,
+						"longitude": 13.411285
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100026"
+					},
+					"stationDHID": "de:11000:900100026"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100026::1"
+				},
+				"stationDHID": "de:11000:900100026::1"
+			},
+			"when": "2026-12-06T22:41:00+01:00",
+			"plannedWhen": "2026-12-06T22:41:00+01:00",
+			"delay": 0,
+			"platform": "Pos. 15",
+			"plannedPlatform": "Pos. 15",
+			"prognosisType": "prognosed",
+			"direction": "S Hackescher Markt",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m4",
+				"fahrtNr": "33750",
+				"name": "M4",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#CA1214"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300212001",
+				"name": "S Hackescher Markt (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300212001",
+					"latitude": 52.522515,
+					"longitude": 13.403015
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100002",
+					"name": "S Hackescher Markt (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100002",
+						"latitude": 52.522605,
+						"longitude": 13.402359
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100002"
+					},
+					"stationDHID": "de:11000:900100002"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100002::1"
+				},
+				"stationDHID": "de:11000:900100002::1"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.521625,
+				"longitude": 13.413874
+			}
+		},
+		{
+			"tripId": "1|2330|1|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300003233",
+				"name": "S+U Alexanderplatz Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300003233",
+					"latitude": 52.521517,
+					"longitude": 13.411223
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900100003",
+					"name": "S+U Alexanderplatz Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100003",
+						"latitude": 52.521508,
+						"longitude": 13.411267
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100003"
+					},
+					"stationDHID": "de:11000:900100003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003:2:52"
+				},
+				"stationDHID": "de:11000:900100003:2:52"
+			},
+			"when": "2026-12-06T22:43:00+01:00",
+			"plannedWhen": "2026-12-06T22:42:00+01:00",
+			"delay": 60,
+			"platform": "3",
+			"plannedPlatform": "3",
+			"prognosisType": "prognosed",
+			"direction": "S Friedrichshagen (Berlin)",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-s-bahn-s3-s3-bi",
+				"fahrtNr": "26559",
+				"name": "S3",
+				"public": true,
+				"adminCode": "DBS---",
+				"productName": "S",
+				"mode": "train",
+				"product": "suburban",
+				"operator": {
+					"type": "operator",
+					"id": "s-bahn-berlin-gmbh",
+					"name": "S-Bahn Berlin GmbH"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#0079f2"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "DBS"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300266051",
+				"name": "S Friedrichshagen (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300266051",
+					"latitude": 52.457325,
+					"longitude": 13.623215
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900182002",
+					"name": "S Friedrichshagen (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900182002",
+						"latitude": 52.45719,
+						"longitude": 13.62548
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900182002"
+					},
+					"stationDHID": "de:11000:900182002"
+				},
+				"ids": {
+					"ifopt": "de:11000:900182002:1:51"
+				},
+				"stationDHID": "de:11000:900182002:1:51"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.521265,
+				"longitude": 13.395303
+			}
+		},
+		{
+			"tripId": "1|2242|0|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300003234",
+				"name": "S+U Alexanderplatz Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300003234",
+					"latitude": 52.521589,
+					"longitude": 13.411357
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900100003",
+					"name": "S+U Alexanderplatz Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100003",
+						"latitude": 52.521508,
+						"longitude": 13.411267
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100003"
+					},
+					"stationDHID": "de:11000:900100003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003:2:53"
+				},
+				"stationDHID": "de:11000:900100003:2:53"
+			},
+			"when": "2026-12-06T22:43:00+01:00",
+			"plannedWhen": "2026-12-06T22:43:00+01:00",
+			"delay": 0,
+			"platform": "4",
+			"plannedPlatform": "4",
+			"prognosisType": "prognosed",
+			"direction": "S Spandau Bhf (Berlin)",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-s-bahn-s3-s3-bi",
+				"fahrtNr": "26797",
+				"name": "S3",
+				"public": true,
+				"adminCode": "DBS---",
+				"productName": "S",
+				"mode": "train",
+				"product": "suburban",
+				"operator": {
+					"type": "operator",
+					"id": "s-bahn-berlin-gmbh",
+					"name": "S-Bahn Berlin GmbH"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#0079f2"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "DBS"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300358036",
+				"name": "S Spandau Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300358036",
+					"latitude": 52.534722,
+					"longitude": 13.197531
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": true,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900029101",
+					"name": "S Spandau Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900029101",
+						"latitude": 52.534794,
+						"longitude": 13.197477
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": true,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900029101"
+					},
+					"stationDHID": "de:11000:900029101"
+				},
+				"ids": {
+					"ifopt": "de:11000:900029101:1:51"
+				},
+				"stationDHID": "de:11000:900029101:1:51"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.512141,
+				"longitude": 13.426235
+			}
+		},
+		{
+			"tripId": "1|71078|3|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300306026",
+				"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300306026",
+					"latitude": 52.521032,
+					"longitude": 13.411339
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100026",
+					"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100026",
+						"latitude": 52.52105,
+						"longitude": 13.411285
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100026"
+					},
+					"stationDHID": "de:11000:900100026"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100026::1"
+				},
+				"stationDHID": "de:11000:900100026::1"
+			},
+			"when": "2026-12-06T22:45:00+01:00",
+			"plannedWhen": "2026-12-06T22:40:00+01:00",
+			"delay": 300,
+			"platform": "Pos. 15",
+			"plannedPlatform": "Pos. 15",
+			"prognosisType": "prognosed",
+			"direction": "S Hackescher Markt",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m6",
+				"fahrtNr": "35322",
+				"name": "M6",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#005695"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300212001",
+				"name": "S Hackescher Markt (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300212001",
+					"latitude": 52.522515,
+					"longitude": 13.403015
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100002",
+					"name": "S Hackescher Markt (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100002",
+						"latitude": 52.522605,
+						"longitude": 13.402359
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100002"
+					},
+					"stationDHID": "de:11000:900100002"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100002::1"
+				},
+				"stationDHID": "de:11000:900100002::1"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.524403,
+				"longitude": 13.422037
+			}
+		},
+		{
+			"tripId": "1|4094|0|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300003233",
+				"name": "S+U Alexanderplatz Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300003233",
+					"latitude": 52.521517,
+					"longitude": 13.411223
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900100003",
+					"name": "S+U Alexanderplatz Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100003",
+						"latitude": 52.521508,
+						"longitude": 13.411267
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100003"
+					},
+					"stationDHID": "de:11000:900100003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003:2:52"
+				},
+				"stationDHID": "de:11000:900100003:2:52"
+			},
+			"when": "2026-12-06T22:45:00+01:00",
+			"plannedWhen": "2026-12-06T22:45:00+01:00",
+			"delay": 0,
+			"platform": "3",
+			"plannedPlatform": "3",
+			"prognosisType": "prognosed",
+			"direction": "S Ahrensfelde Bhf (Berlin)",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-s-bahn-s7-s7-o",
+				"fahrtNr": "29702",
+				"name": "S7",
+				"public": true,
+				"adminCode": "DBS---",
+				"productName": "S",
+				"mode": "train",
+				"product": "suburban",
+				"operator": {
+					"type": "operator",
+					"id": "s-bahn-berlin-gmbh",
+					"name": "S-Bahn Berlin GmbH"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#6d61f2"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "DBS"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300205071",
+				"name": "S Ahrensfelde Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300205071",
+					"latitude": 52.571317,
+					"longitude": 13.565711
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900170004",
+					"name": "S Ahrensfelde Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900170004",
+						"latitude": 52.571335,
+						"longitude": 13.565648
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900170004"
+					},
+					"stationDHID": "de:11000:900170004"
+				},
+				"ids": {
+					"ifopt": "de:11000:900170004:2:52"
+				},
+				"stationDHID": "de:11000:900170004:2:52"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.521805,
+				"longitude": 13.378475
+			}
+		},
+		{
+			"tripId": "1|70185|5|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300306027",
+				"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300306027",
+					"latitude": 52.521014,
+					"longitude": 13.411303
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100026",
+					"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100026",
+						"latitude": 52.52105,
+						"longitude": 13.411285
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100026"
+					},
+					"stationDHID": "de:11000:900100026"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100026::2"
+				},
+				"stationDHID": "de:11000:900100026::2"
+			},
+			"when": "2026-12-06T22:45:00+01:00",
+			"plannedWhen": "2026-12-06T22:45:00+01:00",
+			"delay": 0,
+			"platform": "Pos. 16",
+			"plannedPlatform": "Pos. 16",
+			"prognosisType": "prognosed",
+			"direction": "Falkenberg",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m4",
+				"fahrtNr": "33168",
+				"name": "M4",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#CA1214"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300420006",
+				"name": "Falkenberg (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300420006",
+					"latitude": 52.56987,
+					"longitude": 13.52748
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900152007",
+					"name": "Falkenberg (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900152007",
+						"latitude": 52.570212,
+						"longitude": 13.526815
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900152007"
+					},
+					"stationDHID": "de:11000:900152007"
+				},
+				"ids": {
+					"ifopt": "de:11000:900152007::6"
+				},
+				"stationDHID": "de:11000:900152007::6"
+			}
+		},
+		{
+			"tripId": "1|63793|2|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300304003",
+				"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300304003",
+					"latitude": 52.522893,
+					"longitude": 13.410135
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100031",
+					"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100031",
+						"latitude": 52.523099,
+						"longitude": 13.410962
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100031"
+					},
+					"stationDHID": "de:11000:900100031"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100031::3"
+				},
+				"stationDHID": "de:11000:900100031::3"
+			},
+			"when": "2026-12-06T22:47:00+01:00",
+			"plannedWhen": "2026-12-06T22:47:00+01:00",
+			"delay": 0,
+			"platform": null,
+			"plannedPlatform": null,
+			"prognosisType": "prognosed",
+			"direction": "Ersatzverkehr Richtung U Ruhleben",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u2-bus-u2-ev1",
+				"fahrtNr": "154270",
+				"name": "U2",
+				"public": true,
+				"adminCode": "BVB---",
+				"productName": "Bus",
+				"mode": "bus",
+				"product": "bus",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"id": "309516",
+					"type": "warning",
+					"summary": "AT NIGHT: Replacement Service",
+					"text": "U2: Replacement service due to construction works between U Spittelmarkt and U Senefelderplatz.\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317932_Perlschnur_U2_BU_26_0101_Sp_Sz_260714_web.jpg\" target=\"_blank\" rel=\"noopener\">[Linienverlauf]</a>\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317938_Kartenausschnitt_U2_Senefelderplatz_Spittelmarkt.jpg\" target=\"_blank\" rel=\"noopener\">[KARTE/MAP]</a>",
+					"icon": {
+						"type": "HIM1",
+						"title": null
+					},
+					"priority": 100,
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"company": "BVG",
+					"categories": [
+						1
+					],
+					"validFrom": "2026-11-15T22:30:00+01:00",
+					"validUntil": "2026-12-17T03:30:00+01:00",
+					"modified": "2026-12-01T10:04:33+01:00"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300084004",
+				"name": "U Spittelmarkt (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300084004",
+					"latitude": 52.510793,
+					"longitude": 13.401191
+				},
+				"products": {
+					"suburban": false,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100013",
+					"name": "U Spittelmarkt (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100013",
+						"latitude": 52.511413,
+						"longitude": 13.402027
+					},
+					"products": {
+						"suburban": false,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100013"
+					},
+					"stationDHID": "de:11000:900100013"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100013::4"
+				},
+				"stationDHID": "de:11000:900100013::4"
+			}
+		},
+		{
+			"tripId": "1|71121|4|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300306027",
+				"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300306027",
+					"latitude": 52.521014,
+					"longitude": 13.411303
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100026",
+					"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100026",
+						"latitude": 52.52105,
+						"longitude": 13.411285
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100026"
+					},
+					"stationDHID": "de:11000:900100026"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100026::2"
+				},
+				"stationDHID": "de:11000:900100026::2"
+			},
+			"when": "2026-12-06T22:47:00+01:00",
+			"plannedWhen": "2026-12-06T22:47:00+01:00",
+			"delay": 0,
+			"platform": "Pos. 16",
+			"plannedPlatform": "Pos. 16",
+			"prognosisType": "prognosed",
+			"direction": "Hellersdorf, Riesaer Str.",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m6",
+				"fahrtNr": "34929",
+				"name": "M6",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#005695"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300434005",
+				"name": "Riesaer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300434005",
+					"latitude": 52.529545,
+					"longitude": 13.623692
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900175013",
+					"name": "Riesaer Str. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900175013",
+						"latitude": 52.529401,
+						"longitude": 13.624186
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900175013"
+					},
+					"stationDHID": "de:11000:900175013"
+				},
+				"ids": {
+					"ifopt": "de:11000:900175013::5"
+				},
+				"stationDHID": "de:11000:900175013::5"
+			}
+		},
+		{
+			"tripId": "1|72734|1|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300003176",
+				"name": "S+U Alexanderplatz Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300003176",
+					"latitude": 52.521427,
+					"longitude": 13.413533
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900100003",
+					"name": "S+U Alexanderplatz Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100003",
+						"latitude": 52.521508,
+						"longitude": 13.411267
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100003"
+					},
+					"stationDHID": "de:11000:900100003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003::4"
+				},
+				"stationDHID": "de:11000:900100003::4"
+			},
+			"when": "2026-12-06T22:47:00+01:00",
+			"plannedWhen": "2026-12-06T22:47:00+01:00",
+			"delay": 0,
+			"platform": "2 (U5)",
+			"plannedPlatform": "2 (U5)",
+			"prognosisType": "prognosed",
+			"direction": "Hönow",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u5",
+				"fahrtNr": "15527",
+				"name": "U5",
+				"public": true,
+				"adminCode": "BVU---",
+				"productName": "U",
+				"mode": "train",
+				"product": "subway",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#805233"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.12",
+					"text": "medium occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300062051",
+				"name": "U Hönow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300062051",
+					"latitude": 52.538471,
+					"longitude": 13.633211
+				},
+				"products": {
+					"suburban": false,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900175010",
+					"name": "U Hönow (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900175010",
+						"latitude": 52.538102,
+						"longitude": 13.634542
+					},
+					"products": {
+						"suburban": false,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900175010"
+					},
+					"stationDHID": "de:11000:900175010"
+				},
+				"ids": {
+					"ifopt": "de:11000:900175010::1"
+				},
+				"stationDHID": "de:11000:900175010::1"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.521167,
+				"longitude": 13.372326
+			}
+		},
+		{
+			"tripId": "1|3256|0|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300003233",
+				"name": "S+U Alexanderplatz Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300003233",
+					"latitude": 52.521517,
+					"longitude": 13.411223
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900100003",
+					"name": "S+U Alexanderplatz Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100003",
+						"latitude": 52.521508,
+						"longitude": 13.411267
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100003"
+					},
+					"stationDHID": "de:11000:900100003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003:2:52"
+				},
+				"stationDHID": "de:11000:900100003:2:52"
+			},
+			"when": "2026-12-06T22:48:00+01:00",
+			"plannedWhen": "2026-12-06T22:47:00+01:00",
+			"delay": 60,
+			"platform": "3",
+			"plannedPlatform": "3",
+			"prognosisType": "prognosed",
+			"direction": "S Strausberg Nord",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-s-bahn-s5-s5-e",
+				"fahrtNr": "28971",
+				"name": "S5",
+				"public": true,
+				"adminCode": "DBS---",
+				"productName": "S",
+				"mode": "train",
+				"product": "suburban",
+				"operator": {
+					"type": "operator",
+					"id": "s-bahn-berlin-gmbh",
+					"name": "S-Bahn Berlin GmbH"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#eb7405"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "DBS"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300276052",
+				"name": "S Mahlsdorf Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300276052",
+					"latitude": 52.512087,
+					"longitude": 13.610666
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900176001",
+					"name": "S Mahlsdorf Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900176001",
+						"latitude": 52.512043,
+						"longitude": 13.610693
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900176001"
+					},
+					"stationDHID": "de:11000:900176001"
+				},
+				"ids": {
+					"ifopt": "de:11000:900176001:2:52"
+				},
+				"stationDHID": "de:11000:900176001:2:52"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.52114,
+				"longitude": 13.359939
+			}
+		},
+		{
+			"tripId": "1|3213|1|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300003234",
+				"name": "S+U Alexanderplatz Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300003234",
+					"latitude": 52.521589,
+					"longitude": 13.411357
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900100003",
+					"name": "S+U Alexanderplatz Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100003",
+						"latitude": 52.521508,
+						"longitude": 13.411267
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100003"
+					},
+					"stationDHID": "de:11000:900100003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003:2:53"
+				},
+				"stationDHID": "de:11000:900100003:2:53"
+			},
+			"when": "2026-12-06T22:48:00+01:00",
+			"plannedWhen": "2026-12-06T22:48:00+01:00",
+			"delay": 0,
+			"platform": "4",
+			"plannedPlatform": "4",
+			"prognosisType": "prognosed",
+			"direction": "S Westkreuz (Berlin)",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-s-bahn-s5-s5-e",
+				"fahrtNr": "29178",
+				"name": "S5",
+				"public": true,
+				"adminCode": "DBS---",
+				"productName": "S",
+				"mode": "train",
+				"product": "suburban",
+				"operator": {
+					"type": "operator",
+					"id": "s-bahn-berlin-gmbh",
+					"name": "S-Bahn Berlin GmbH"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#eb7405"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "DBS"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300175038",
+				"name": "S Westkreuz (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300175038",
+					"latitude": 52.501013,
+					"longitude": 13.284448
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900024102",
+					"name": "S Westkreuz (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900024102",
+						"latitude": 52.501148,
+						"longitude": 13.283036
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900024102"
+					},
+					"stationDHID": "de:11000:900024102"
+				},
+				"ids": {
+					"ifopt": "de:11000:900024102:1:51"
+				},
+				"stationDHID": "de:11000:900024102:1:51"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.504905,
+				"longitude": 13.458659
+			}
+		},
+		{
+			"tripId": "1|27725|5|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300304002",
+				"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300304002",
+					"latitude": 52.522767,
+					"longitude": 13.409928
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100031",
+					"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100031",
+						"latitude": 52.523099,
+						"longitude": 13.410962
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100031"
+					},
+					"stationDHID": "de:11000:900100031"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100031::2"
+				},
+				"stationDHID": "de:11000:900100031::2"
+			},
+			"when": "2026-12-06T22:48:00+01:00",
+			"plannedWhen": "2026-12-06T22:48:00+01:00",
+			"delay": 0,
+			"platform": "Pos. 1",
+			"plannedPlatform": "Pos. 1",
+			"prognosisType": "prognosed",
+			"direction": "S+U Zoologischer Garten via Reichstag",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-bus-100",
+				"fahrtNr": "67755",
+				"name": "100",
+				"public": true,
+				"adminCode": "BVB---",
+				"productName": "Bus",
+				"mode": "bus",
+				"product": "bus",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300002005",
+				"name": "S+U Zoologischer Garten Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300002005",
+					"latitude": 52.507197,
+					"longitude": 13.333834
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": true,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900023201",
+					"name": "S+U Zoologischer Garten Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900023201",
+						"latitude": 52.506919,
+						"longitude": 13.332711
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": true,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900023201"
+					},
+					"stationDHID": "de:11000:900023201"
+				},
+				"ids": {
+					"ifopt": "de:11000:900023201::5"
+				},
+				"stationDHID": "de:11000:900023201::5"
+			}
+		},
+		{
+			"tripId": "1|72582|1|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300003156",
+				"name": "S+U Alexanderplatz Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300003156",
+					"latitude": 52.521454,
+					"longitude": 13.41347
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900100003",
+					"name": "S+U Alexanderplatz Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100003",
+						"latitude": 52.521508,
+						"longitude": 13.411267
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100003"
+					},
+					"stationDHID": "de:11000:900100003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003::3"
+				},
+				"stationDHID": "de:11000:900100003::3"
+			},
+			"when": "2026-12-06T22:48:00+01:00",
+			"plannedWhen": "2026-12-06T22:48:00+01:00",
+			"delay": 0,
+			"platform": "1 (U5)",
+			"plannedPlatform": "1 (U5)",
+			"prognosisType": "prognosed",
+			"direction": "Hauptbahnhof",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u5",
+				"fahrtNr": "16169",
+				"name": "U5",
+				"public": true,
+				"adminCode": "BVU---",
+				"productName": "U",
+				"mode": "train",
+				"product": "subway",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#805233"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300258502",
+				"name": "S+U Berlin Hauptbahnhof",
+				"location": {
+					"type": "location",
+					"id": "300258502",
+					"latitude": 52.525329,
+					"longitude": 13.370034
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": true,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900003201",
+					"name": "S+U Berlin Hauptbahnhof",
+					"location": {
+						"type": "location",
+						"id": "900003201",
+						"latitude": 52.525607,
+						"longitude": 13.369072
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": true,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900003201"
+					},
+					"stationDHID": "de:11000:900003201"
+				},
+				"ids": {
+					"ifopt": "de:11000:900003201::10"
+				},
+				"stationDHID": "de:11000:900003201::10"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.513984,
+				"longitude": 13.472502
+			}
+		},
+		{
+			"tripId": "1|110519|2|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300304003",
+				"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300304003",
+					"latitude": 52.522893,
+					"longitude": 13.410135
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100031",
+					"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100031",
+						"latitude": 52.523099,
+						"longitude": 13.410962
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100031"
+					},
+					"stationDHID": "de:11000:900100031"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100031::3"
+				},
+				"stationDHID": "de:11000:900100031::3"
+			},
+			"when": "2026-12-06T22:48:00+01:00",
+			"plannedWhen": "2026-12-06T22:48:00+01:00",
+			"delay": null,
+			"platform": null,
+			"plannedPlatform": null,
+			"prognosisType": null,
+			"direction": "Ersatzverkehr Richtung U Ruhleben",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u2-bus-u2-ev1",
+				"fahrtNr": "154270",
+				"name": "U2",
+				"public": true,
+				"adminCode": "BVB---",
+				"productName": "Bus",
+				"mode": "bus",
+				"product": "bus",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"id": "309516",
+					"type": "warning",
+					"summary": "AT NIGHT: Replacement Service",
+					"text": "U2: Replacement service due to construction works between U Spittelmarkt and U Senefelderplatz.\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317932_Perlschnur_U2_BU_26_0101_Sp_Sz_260714_web.jpg\" target=\"_blank\" rel=\"noopener\">[Linienverlauf]</a>\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317938_Kartenausschnitt_U2_Senefelderplatz_Spittelmarkt.jpg\" target=\"_blank\" rel=\"noopener\">[KARTE/MAP]</a>",
+					"icon": {
+						"type": "HIM1",
+						"title": null
+					},
+					"priority": 100,
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"company": "BVG",
+					"categories": [
+						1
+					],
+					"validFrom": "2026-11-15T22:30:00+01:00",
+					"validUntil": "2026-12-17T03:30:00+01:00",
+					"modified": "2026-12-01T10:04:33+01:00"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300084004",
+				"name": "U Spittelmarkt (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300084004",
+					"latitude": 52.510793,
+					"longitude": 13.401191
+				},
+				"products": {
+					"suburban": false,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100013",
+					"name": "U Spittelmarkt (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100013",
+						"latitude": 52.511413,
+						"longitude": 13.402027
+					},
+					"products": {
+						"suburban": false,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100013"
+					},
+					"stationDHID": "de:11000:900100013"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100013::4"
+				},
+				"stationDHID": "de:11000:900100013::4"
+			}
+		},
+		{
+			"tripId": "1|73900|32|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300003111",
+				"name": "S+U Alexanderplatz Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300003111",
+					"latitude": 52.521014,
+					"longitude": 13.412769
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900100003",
+					"name": "S+U Alexanderplatz Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100003",
+						"latitude": 52.521508,
+						"longitude": 13.411267
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100003"
+					},
+					"stationDHID": "de:11000:900100003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003::6"
+				},
+				"stationDHID": "de:11000:900100003::6"
+			},
+			"when": "2026-12-06T22:49:00+01:00",
+			"plannedWhen": "2026-12-06T22:48:00+01:00",
+			"delay": 60,
+			"platform": "2 (U8)",
+			"plannedPlatform": "2 (U8)",
+			"prognosisType": "prognosed",
+			"direction": "Wittenau",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u8",
+				"fahrtNr": "17968",
+				"name": "U8",
+				"public": true,
+				"adminCode": "BVU---",
+				"productName": "U",
+				"mode": "train",
+				"product": "subway",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#005b98"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300163082",
+				"name": "S+U Wittenau (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300163082",
+					"latitude": 52.595552,
+					"longitude": 13.334392
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900096101",
+					"name": "S+U Wittenau (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900096101",
+						"latitude": 52.596388,
+						"longitude": 13.335479
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900096101"
+					},
+					"stationDHID": "de:11000:900096101"
+				},
+				"ids": {
+					"ifopt": "de:11000:900096101::2"
+				},
+				"stationDHID": "de:11000:900096101::2"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.492104,
+				"longitude": 13.422738
+			}
+		},
+		{
+			"tripId": "1|63796|1|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300304013",
+				"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300304013",
+					"latitude": 52.521724,
+					"longitude": 13.408472
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100031",
+					"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100031",
+						"latitude": 52.523099,
+						"longitude": 13.410962
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100031"
+					},
+					"stationDHID": "de:11000:900100031"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003::13"
+				},
+				"stationDHID": "de:11000:900100003::13"
+			},
+			"when": "2026-12-06T22:49:00+01:00",
+			"plannedWhen": "2026-12-06T22:49:00+01:00",
+			"delay": null,
+			"platform": "Pos. 26",
+			"plannedPlatform": "Pos. 26",
+			"prognosisType": null,
+			"direction": "Ersatzverkehr Richtung S+U Pankow",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u2-bus-u2-ev1",
+				"fahrtNr": "140525",
+				"name": "U2",
+				"public": true,
+				"adminCode": "BVB---",
+				"productName": "Bus",
+				"mode": "bus",
+				"product": "bus",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"id": "309516",
+					"type": "warning",
+					"summary": "AT NIGHT: Replacement Service",
+					"text": "U2: Replacement service due to construction works between U Spittelmarkt and U Senefelderplatz.\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317932_Perlschnur_U2_BU_26_0101_Sp_Sz_260714_web.jpg\" target=\"_blank\" rel=\"noopener\">[Linienverlauf]</a>\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317938_Kartenausschnitt_U2_Senefelderplatz_Spittelmarkt.jpg\" target=\"_blank\" rel=\"noopener\">[KARTE/MAP]</a>",
+					"icon": {
+						"type": "HIM1",
+						"title": null
+					},
+					"priority": 100,
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"company": "BVG",
+					"categories": [
+						1
+					],
+					"validFrom": "2026-11-15T22:30:00+01:00",
+					"validUntil": "2026-12-17T03:30:00+01:00",
+					"modified": "2026-12-01T10:04:33+01:00"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300080004",
+				"name": "U Senefelderplatz (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300080004",
+					"latitude": 52.533698,
+					"longitude": 13.412957
+				},
+				"products": {
+					"suburban": false,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110005",
+					"name": "U Senefelderplatz (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110005",
+						"latitude": 52.532619,
+						"longitude": 13.412625
+					},
+					"products": {
+						"suburban": false,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110005"
+					},
+					"stationDHID": "de:11000:900110005"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110005::4"
+				},
+				"stationDHID": "de:11000:900110005::4"
+			}
+		},
+		{
+			"tripId": "1|63795|3|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300304013",
+				"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300304013",
+					"latitude": 52.521724,
+					"longitude": 13.408472
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100031",
+					"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100031",
+						"latitude": 52.523099,
+						"longitude": 13.410962
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100031"
+					},
+					"stationDHID": "de:11000:900100031"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003::13"
+				},
+				"stationDHID": "de:11000:900100003::13"
+			},
+			"when": "2026-12-06T22:50:00+01:00",
+			"plannedWhen": "2026-12-06T22:50:00+01:00",
+			"delay": null,
+			"platform": "Pos. 26",
+			"plannedPlatform": "Pos. 26",
+			"prognosisType": null,
+			"direction": "Ersatzverkehr Richtung S+U Pankow",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u2-bus-u2-ev1",
+				"fahrtNr": "140526",
+				"name": "U2",
+				"public": true,
+				"adminCode": "BVB---",
+				"productName": "Bus",
+				"mode": "bus",
+				"product": "bus",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"id": "309516",
+					"type": "warning",
+					"summary": "AT NIGHT: Replacement Service",
+					"text": "U2: Replacement service due to construction works between U Spittelmarkt and U Senefelderplatz.\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317932_Perlschnur_U2_BU_26_0101_Sp_Sz_260714_web.jpg\" target=\"_blank\" rel=\"noopener\">[Linienverlauf]</a>\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317938_Kartenausschnitt_U2_Senefelderplatz_Spittelmarkt.jpg\" target=\"_blank\" rel=\"noopener\">[KARTE/MAP]</a>",
+					"icon": {
+						"type": "HIM1",
+						"title": null
+					},
+					"priority": 100,
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"company": "BVG",
+					"categories": [
+						1
+					],
+					"validFrom": "2026-11-15T22:30:00+01:00",
+					"validUntil": "2026-12-17T03:30:00+01:00",
+					"modified": "2026-12-01T10:04:33+01:00"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300080004",
+				"name": "U Senefelderplatz (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300080004",
+					"latitude": 52.533698,
+					"longitude": 13.412957
+				},
+				"products": {
+					"suburban": false,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110005",
+					"name": "U Senefelderplatz (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110005",
+						"latitude": 52.532619,
+						"longitude": 13.412625
+					},
+					"products": {
+						"suburban": false,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110005"
+					},
+					"stationDHID": "de:11000:900110005"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110005::4"
+				},
+				"stationDHID": "de:11000:900110005::4"
+			}
+		},
+		{
+			"tripId": "1|73828|3|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300003110",
+				"name": "S+U Alexanderplatz Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300003110",
+					"latitude": 52.520951,
+					"longitude": 13.412634
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900100003",
+					"name": "S+U Alexanderplatz Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100003",
+						"latitude": 52.521508,
+						"longitude": 13.411267
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100003"
+					},
+					"stationDHID": "de:11000:900100003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003::5"
+				},
+				"stationDHID": "de:11000:900100003::5"
+			},
+			"when": "2026-12-06T22:50:00+01:00",
+			"plannedWhen": "2026-12-06T22:50:00+01:00",
+			"delay": 0,
+			"platform": "1 (U8)",
+			"plannedPlatform": "1 (U8)",
+			"prognosisType": "prognosed",
+			"direction": "Hermannstraße",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u8",
+				"fahrtNr": "18304",
+				"name": "U8",
+				"public": true,
+				"adminCode": "BVU---",
+				"productName": "U",
+				"mode": "train",
+				"product": "subway",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#005b98"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300156082",
+				"name": "S+U Hermannstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300156082",
+					"latitude": 52.467717,
+					"longitude": 13.431242
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900079221",
+					"name": "S+U Hermannstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900079221",
+						"latitude": 52.467177,
+						"longitude": 13.4317
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900079221"
+					},
+					"stationDHID": "de:11000:900079221"
+				},
+				"ids": {
+					"ifopt": "de:11000:900079221::2"
+				},
+				"stationDHID": "de:11000:900079221::2"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.553842,
+				"longitude": 13.377082
+			}
+		},
+		{
+			"tripId": "1|70683|3|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300306026",
+				"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300306026",
+					"latitude": 52.521032,
+					"longitude": 13.411339
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100026",
+					"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100026",
+						"latitude": 52.52105,
+						"longitude": 13.411285
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100026"
+					},
+					"stationDHID": "de:11000:900100026"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100026::1"
+				},
+				"stationDHID": "de:11000:900100026::1"
+			},
+			"when": "2026-12-06T22:51:00+01:00",
+			"plannedWhen": "2026-12-06T22:50:00+01:00",
+			"delay": 60,
+			"platform": "Pos. 15",
+			"plannedPlatform": "Pos. 15",
+			"prognosisType": "prognosed",
+			"direction": "U Turmstr.",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m5",
+				"fahrtNr": "34705",
+				"name": "M5",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#C8893B"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300023014",
+				"name": "U Turmstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300023014",
+					"latitude": 52.526398,
+					"longitude": 13.340612
+				},
+				"products": {
+					"suburban": false,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900003104",
+					"name": "U Turmstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900003104",
+						"latitude": 52.52594,
+						"longitude": 13.341421
+					},
+					"products": {
+						"suburban": false,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900003104"
+					},
+					"stationDHID": "de:11000:900003104"
+				}
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.526533,
+				"longitude": 13.448132
+			}
+		},
+		{
+			"tripId": "1|43565|0|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300304047",
+				"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300304047",
+					"latitude": 52.52203,
+					"longitude": 13.409083
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100031",
+					"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100031",
+						"latitude": 52.523099,
+						"longitude": 13.410962
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100031"
+					},
+					"stationDHID": "de:11000:900100031"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100031::7"
+				},
+				"stationDHID": "de:11000:900100031::7"
+			},
+			"when": "2026-12-06T22:52:00+01:00",
+			"plannedWhen": "2026-12-06T22:50:00+01:00",
+			"delay": 120,
+			"platform": "Pos. 24",
+			"plannedPlatform": "Pos. 24",
+			"prognosisType": "prognosed",
+			"direction": "Prenzlauer Berg, Michelangelostr.",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-bus-200",
+				"fahrtNr": "100087",
+				"name": "200",
+				"public": true,
+				"adminCode": "BVB---",
+				"productName": "Bus",
+				"mode": "bus",
+				"product": "bus",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "302493002",
+				"name": "Michelangelostr. (Berlin) [Bushafen]",
+				"location": {
+					"type": "location",
+					"id": "302493002",
+					"latitude": 52.541797,
+					"longitude": 13.452312
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110728",
+					"name": "Michelangelostr. (Berlin) [Bushafen]",
+					"location": {
+						"type": "location",
+						"id": "900110728",
+						"latitude": 52.541806,
+						"longitude": 13.452114
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110728"
+					},
+					"stationDHID": "de:11000:900110728"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110728::3"
+				},
+				"stationDHID": "de:11000:900110728::3"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.509121,
+				"longitude": 13.373126
+			}
+		},
+		{
+			"tripId": "1|1819|3|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300003233",
+				"name": "S+U Alexanderplatz Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300003233",
+					"latitude": 52.521517,
+					"longitude": 13.411223
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900100003",
+					"name": "S+U Alexanderplatz Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100003",
+						"latitude": 52.521508,
+						"longitude": 13.411267
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100003"
+					},
+					"stationDHID": "de:11000:900100003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003:2:52"
+				},
+				"stationDHID": "de:11000:900100003:2:52"
+			},
+			"when": "2026-12-06T22:52:00+01:00",
+			"plannedWhen": "2026-12-06T22:52:00+01:00",
+			"delay": 0,
+			"platform": "3",
+			"plannedPlatform": "3",
+			"prognosisType": "prognosed",
+			"direction": "S Erkner Bhf",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-s-bahn-s3-s3-b",
+				"fahrtNr": "26053",
+				"name": "S3",
+				"public": true,
+				"adminCode": "DBS---",
+				"productName": "S",
+				"mode": "train",
+				"product": "suburban",
+				"operator": {
+					"type": "operator",
+					"id": "s-bahn-berlin-gmbh",
+					"name": "S-Bahn Berlin GmbH"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#0079f2"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "DBS"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300269032",
+				"name": "S Erkner Bhf",
+				"location": {
+					"type": "location",
+					"id": "300269032",
+					"latitude": 52.429567,
+					"longitude": 13.750772
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900310004",
+					"name": "S Erkner Bhf",
+					"location": {
+						"type": "location",
+						"id": "900310004",
+						"latitude": 52.42696,
+						"longitude": 13.75266
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:12067:900310004"
+					},
+					"stationDHID": "de:12067:900310004"
+				},
+				"ids": {
+					"ifopt": "de:12067:900310004:3:53"
+				},
+				"stationDHID": "de:12067:900310004:3:53"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.511081,
+				"longitude": 13.334823
+			}
+		},
+		{
+			"tripId": "1|70238|5|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300306027",
+				"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300306027",
+					"latitude": 52.521014,
+					"longitude": 13.411303
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100026",
+					"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100026",
+						"latitude": 52.52105,
+						"longitude": 13.411285
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100026"
+					},
+					"stationDHID": "de:11000:900100026"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100026::2"
+				},
+				"stationDHID": "de:11000:900100026::2"
+			},
+			"when": "2026-12-06T22:52:00+01:00",
+			"plannedWhen": "2026-12-06T22:52:00+01:00",
+			"delay": 0,
+			"platform": "Pos. 16",
+			"plannedPlatform": "Pos. 16",
+			"prognosisType": "prognosed",
+			"direction": "Hohenschönhausen, Zingster Str.",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m4",
+				"fahrtNr": "32910",
+				"name": "M4",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#CA1214"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "status",
+					"code": "text.realtime.journey.partially.cancelled.between",
+					"text": "M4: Journey is cancelled between Prerower Platz (Berlin) and Zingster Str. (Berlin). Please use another trip."
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "302821003",
+				"name": "Zingster Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "302821003",
+					"latitude": 52.572468,
+					"longitude": 13.495155
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900151003",
+					"name": "Zingster Str. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900151003",
+						"latitude": 52.57236,
+						"longitude": 13.495164
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900151003"
+					},
+					"stationDHID": "de:11000:900151003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900151003::3"
+				},
+				"stationDHID": "de:11000:900151003::3"
+			}
+		},
+		{
+			"tripId": "1|1671|1|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300003234",
+				"name": "S+U Alexanderplatz Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300003234",
+					"latitude": 52.521589,
+					"longitude": 13.411357
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900100003",
+					"name": "S+U Alexanderplatz Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100003",
+						"latitude": 52.521508,
+						"longitude": 13.411267
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100003"
+					},
+					"stationDHID": "de:11000:900100003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003:2:53"
+				},
+				"stationDHID": "de:11000:900100003:2:53"
+			},
+			"when": "2026-12-06T22:53:00+01:00",
+			"plannedWhen": "2026-12-06T22:53:00+01:00",
+			"delay": 0,
+			"platform": "4",
+			"plannedPlatform": "4",
+			"prognosisType": "prognosed",
+			"direction": "S Spandau Bhf (Berlin)",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-s-bahn-s3-s3-b",
+				"fahrtNr": "26327",
+				"name": "S3",
+				"public": true,
+				"adminCode": "DBS---",
+				"productName": "S",
+				"mode": "train",
+				"product": "suburban",
+				"operator": {
+					"type": "operator",
+					"id": "s-bahn-berlin-gmbh",
+					"name": "S-Bahn Berlin GmbH"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#0079f2"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "DBS"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300358001",
+				"name": "S Spandau Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300358001",
+					"latitude": 52.534776,
+					"longitude": 13.197558
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": true,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900029101",
+					"name": "S Spandau Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900029101",
+						"latitude": 52.534794,
+						"longitude": 13.197477
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": true,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900029101"
+					},
+					"stationDHID": "de:11000:900029101"
+				},
+				"ids": {
+					"ifopt": "de:11000:900029101:1:50"
+				},
+				"stationDHID": "de:11000:900029101:1:50"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.495799,
+				"longitude": 13.493042
+			}
+		},
+		{
+			"tripId": "1|46005|0|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300308005",
+				"name": "S+U Alexanderplatz Bhf/Grunerstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300308005",
+					"latitude": 52.519944,
+					"longitude": 13.413407
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100006",
+					"name": "S+U Alexanderplatz Bhf/Grunerstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100006",
+						"latitude": 52.520412,
+						"longitude": 13.414432
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100006"
+					},
+					"stationDHID": "de:11000:900100006"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100006::5"
+				},
+				"stationDHID": "de:11000:900100006::5"
+			},
+			"when": "2026-12-06T22:54:00+01:00",
+			"plannedWhen": "2026-12-06T22:54:00+01:00",
+			"delay": null,
+			"platform": "Pos. 17",
+			"plannedPlatform": "Pos. 17",
+			"prognosisType": null,
+			"direction": "S Südkreuz",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-bus-248",
+				"fahrtNr": "104202",
+				"name": "248",
+				"public": true,
+				"adminCode": "BVB---",
+				"productName": "Bus",
+				"mode": "bus",
+				"product": "bus",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "302223003",
+				"name": "Reichartstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "302223003",
+					"latitude": 52.471897,
+					"longitude": 13.365809
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900058109",
+					"name": "Reichartstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900058109",
+						"latitude": 52.472607,
+						"longitude": 13.367121
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900058109"
+					},
+					"stationDHID": "de:11000:900058109"
+				},
+				"ids": {
+					"ifopt": "de:11000:900058109::3"
+				},
+				"stationDHID": "de:11000:900058109::3"
+			}
+		},
+		{
+			"tripId": "1|64246|3|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300308005",
+				"name": "S+U Alexanderplatz Bhf/Grunerstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300308005",
+					"latitude": 52.519944,
+					"longitude": 13.413407
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100006",
+					"name": "S+U Alexanderplatz Bhf/Grunerstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100006",
+						"latitude": 52.520412,
+						"longitude": 13.414432
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100006"
+					},
+					"stationDHID": "de:11000:900100006"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100006::5"
+				},
+				"stationDHID": "de:11000:900100006::5"
+			},
+			"when": "2026-12-06T22:55:00+01:00",
+			"plannedWhen": "2026-12-06T22:55:00+01:00",
+			"delay": 0,
+			"platform": "Pos. 17",
+			"plannedPlatform": "Pos. 17",
+			"prognosisType": "prognosed",
+			"direction": "Tiergarten, Philharmonie",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-bus-300",
+				"fahrtNr": "113116",
+				"name": "300",
+				"public": true,
+				"adminCode": "BVB---",
+				"productName": "Bus",
+				"mode": "bus",
+				"product": "bus",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "307129001",
+				"name": "Philharmonie Süd (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "307129001",
+					"latitude": 52.508806,
+					"longitude": 13.370052
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900005207",
+					"name": "Philharmonie Süd (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900005207",
+						"latitude": 52.508761,
+						"longitude": 13.370025
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900005207"
+					},
+					"stationDHID": "de:11000:900005207"
+				},
+				"ids": {
+					"ifopt": "de:11000:900005207::1"
+				},
+				"stationDHID": "de:11000:900005207::1"
+			}
+		},
+		{
+			"tripId": "1|63793|3|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300304003",
+				"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300304003",
+					"latitude": 52.522893,
+					"longitude": 13.410135
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100031",
+					"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100031",
+						"latitude": 52.523099,
+						"longitude": 13.410962
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100031"
+					},
+					"stationDHID": "de:11000:900100031"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100031::3"
+				},
+				"stationDHID": "de:11000:900100031::3"
+			},
+			"when": "2026-12-06T22:57:00+01:00",
+			"plannedWhen": "2026-12-06T22:57:00+01:00",
+			"delay": null,
+			"platform": null,
+			"plannedPlatform": null,
+			"prognosisType": null,
+			"direction": "Ersatzverkehr Richtung U Ruhleben",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u2-bus-u2-ev1",
+				"fahrtNr": "154271",
+				"name": "U2",
+				"public": true,
+				"adminCode": "BVB---",
+				"productName": "Bus",
+				"mode": "bus",
+				"product": "bus",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"id": "309516",
+					"type": "warning",
+					"summary": "AT NIGHT: Replacement Service",
+					"text": "U2: Replacement service due to construction works between U Spittelmarkt and U Senefelderplatz.\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317932_Perlschnur_U2_BU_26_0101_Sp_Sz_260714_web.jpg\" target=\"_blank\" rel=\"noopener\">[Linienverlauf]</a>\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317938_Kartenausschnitt_U2_Senefelderplatz_Spittelmarkt.jpg\" target=\"_blank\" rel=\"noopener\">[KARTE/MAP]</a>",
+					"icon": {
+						"type": "HIM1",
+						"title": null
+					},
+					"priority": 100,
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"company": "BVG",
+					"categories": [
+						1
+					],
+					"validFrom": "2026-11-15T22:30:00+01:00",
+					"validUntil": "2026-12-17T03:30:00+01:00",
+					"modified": "2026-12-01T10:04:33+01:00"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300084004",
+				"name": "U Spittelmarkt (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300084004",
+					"latitude": 52.510793,
+					"longitude": 13.401191
+				},
+				"products": {
+					"suburban": false,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100013",
+					"name": "U Spittelmarkt (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100013",
+						"latitude": 52.511413,
+						"longitude": 13.402027
+					},
+					"products": {
+						"suburban": false,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100013"
+					},
+					"stationDHID": "de:11000:900100013"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100013::4"
+				},
+				"stationDHID": "de:11000:900100013::4"
+			}
+		},
+		{
+			"tripId": "1|64214|1|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300308006",
+				"name": "S+U Alexanderplatz Bhf/Grunerstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300308006",
+					"latitude": 52.519459,
+					"longitude": 13.416679
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100006",
+					"name": "S+U Alexanderplatz Bhf/Grunerstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100006",
+						"latitude": 52.520412,
+						"longitude": 13.414432
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100006"
+					},
+					"stationDHID": "de:11000:900100006"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100006::6"
+				},
+				"stationDHID": "de:11000:900100006::6"
+			},
+			"when": "2026-12-06T22:57:00+01:00",
+			"plannedWhen": "2026-12-06T22:57:00+01:00",
+			"delay": 0,
+			"platform": "Pos. 18",
+			"plannedPlatform": "Pos. 18",
+			"prognosisType": "prognosed",
+			"direction": "S+U Warschauer Str.",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-bus-300",
+				"fahrtNr": "113245",
+				"name": "300",
+				"public": true,
+				"adminCode": "BVB---",
+				"productName": "Bus",
+				"mode": "bus",
+				"product": "bus",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300167024",
+				"name": "S+U Warschauer Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300167024",
+					"latitude": 52.505498,
+					"longitude": 13.449732
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900120004",
+					"name": "S+U Warschauer Str. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900120004",
+						"latitude": 52.505768,
+						"longitude": 13.449157
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900120004"
+					},
+					"stationDHID": "de:11000:900120004"
+				},
+				"ids": {
+					"ifopt": "de:11000:900120004::9"
+				},
+				"stationDHID": "de:11000:900120004::9"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.508779,
+				"longitude": 13.3706
+			}
+		},
+		{
+			"tripId": "1|70769|4|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300306027",
+				"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300306027",
+					"latitude": 52.521014,
+					"longitude": 13.411303
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100026",
+					"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100026",
+						"latitude": 52.52105,
+						"longitude": 13.411285
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100026"
+					},
+					"stationDHID": "de:11000:900100026"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100026::2"
+				},
+				"stationDHID": "de:11000:900100026::2"
+			},
+			"when": "2026-12-06T22:57:00+01:00",
+			"plannedWhen": "2026-12-06T22:57:00+01:00",
+			"delay": 0,
+			"platform": "Pos. 16",
+			"plannedPlatform": "Pos. 16",
+			"prognosisType": "prognosed",
+			"direction": "Hohenschönhausen, Zingster Str.",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m5",
+				"fahrtNr": "34059",
+				"name": "M5",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#C8893B"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "status",
+					"code": "text.realtime.journey.partially.cancelled.between",
+					"text": "M5: Journey is cancelled between Prerower Platz (Berlin) and Zingster Str. (Berlin). Please use another trip."
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "302821002",
+				"name": "Zingster Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "302821002",
+					"latitude": 52.57245,
+					"longitude": 13.495245
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900151003",
+					"name": "Zingster Str. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900151003",
+						"latitude": 52.57236,
+						"longitude": 13.495164
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900151003"
+					},
+					"stationDHID": "de:11000:900151003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900151003::2"
+				},
+				"stationDHID": "de:11000:900151003::2"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.52612,
+				"longitude": 13.355373
+			}
+		},
+		{
+			"tripId": "1|72734|2|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300003176",
+				"name": "S+U Alexanderplatz Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300003176",
+					"latitude": 52.521427,
+					"longitude": 13.413533
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900100003",
+					"name": "S+U Alexanderplatz Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100003",
+						"latitude": 52.521508,
+						"longitude": 13.411267
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100003"
+					},
+					"stationDHID": "de:11000:900100003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003::4"
+				},
+				"stationDHID": "de:11000:900100003::4"
+			},
+			"when": "2026-12-06T22:57:00+01:00",
+			"plannedWhen": "2026-12-06T22:57:00+01:00",
+			"delay": 0,
+			"platform": "2 (U5)",
+			"plannedPlatform": "2 (U5)",
+			"prognosisType": "prognosed",
+			"direction": "Hönow",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u5",
+				"fahrtNr": "15528",
+				"name": "U5",
+				"public": true,
+				"adminCode": "BVU---",
+				"productName": "U",
+				"mode": "train",
+				"product": "subway",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#805233"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.12",
+					"text": "medium occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300062051",
+				"name": "U Hönow (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300062051",
+					"latitude": 52.538471,
+					"longitude": 13.633211
+				},
+				"products": {
+					"suburban": false,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900175010",
+					"name": "U Hönow (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900175010",
+						"latitude": 52.538102,
+						"longitude": 13.634542
+					},
+					"products": {
+						"suburban": false,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900175010"
+					},
+					"stationDHID": "de:11000:900175010"
+				},
+				"ids": {
+					"ifopt": "de:11000:900175010::1"
+				},
+				"stationDHID": "de:11000:900175010::1"
+			}
+		},
+		{
+			"tripId": "1|72582|2|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300003156",
+				"name": "S+U Alexanderplatz Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300003156",
+					"latitude": 52.521454,
+					"longitude": 13.41347
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900100003",
+					"name": "S+U Alexanderplatz Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100003",
+						"latitude": 52.521508,
+						"longitude": 13.411267
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100003"
+					},
+					"stationDHID": "de:11000:900100003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003::3"
+				},
+				"stationDHID": "de:11000:900100003::3"
+			},
+			"when": "2026-12-06T22:57:00+01:00",
+			"plannedWhen": "2026-12-06T22:58:00+01:00",
+			"delay": -60,
+			"platform": "1 (U5)",
+			"plannedPlatform": "1 (U5)",
+			"prognosisType": "prognosed",
+			"direction": "Hauptbahnhof",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u5",
+				"fahrtNr": "16170",
+				"name": "U5",
+				"public": true,
+				"adminCode": "BVU---",
+				"productName": "U",
+				"mode": "train",
+				"product": "subway",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#805233"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300258502",
+				"name": "S+U Berlin Hauptbahnhof",
+				"location": {
+					"type": "location",
+					"id": "300258502",
+					"latitude": 52.525329,
+					"longitude": 13.370034
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": true,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900003201",
+					"name": "S+U Berlin Hauptbahnhof",
+					"location": {
+						"type": "location",
+						"id": "900003201",
+						"latitude": 52.525607,
+						"longitude": 13.369072
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": true,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900003201"
+					},
+					"stationDHID": "de:11000:900003201"
+				},
+				"ids": {
+					"ifopt": "de:11000:900003201::10"
+				},
+				"stationDHID": "de:11000:900003201::10"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.4997,
+				"longitude": 13.546573
+			}
+		},
+		{
+			"tripId": "1|73900|33|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300003111",
+				"name": "S+U Alexanderplatz Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300003111",
+					"latitude": 52.521014,
+					"longitude": 13.412769
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900100003",
+					"name": "S+U Alexanderplatz Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100003",
+						"latitude": 52.521508,
+						"longitude": 13.411267
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100003"
+					},
+					"stationDHID": "de:11000:900100003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003::6"
+				},
+				"stationDHID": "de:11000:900100003::6"
+			},
+			"when": "2026-12-06T22:58:00+01:00",
+			"plannedWhen": "2026-12-06T22:58:00+01:00",
+			"delay": 0,
+			"platform": "2 (U8)",
+			"plannedPlatform": "2 (U8)",
+			"prognosisType": "prognosed",
+			"direction": "Wittenau",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u8",
+				"fahrtNr": "17969",
+				"name": "U8",
+				"public": true,
+				"adminCode": "BVU---",
+				"productName": "U",
+				"mode": "train",
+				"product": "subway",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#005b98"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300163082",
+				"name": "S+U Wittenau (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300163082",
+					"latitude": 52.595552,
+					"longitude": 13.334392
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900096101",
+					"name": "S+U Wittenau (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900096101",
+						"latitude": 52.596388,
+						"longitude": 13.335479
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900096101"
+					},
+					"stationDHID": "de:11000:900096101"
+				},
+				"ids": {
+					"ifopt": "de:11000:900096101::2"
+				},
+				"stationDHID": "de:11000:900096101::2"
+			}
+		},
+		{
+			"tripId": "1|121406|0|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300304003",
+				"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300304003",
+					"latitude": 52.522893,
+					"longitude": 13.410135
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100031",
+					"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100031",
+						"latitude": 52.523099,
+						"longitude": 13.410962
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100031"
+					},
+					"stationDHID": "de:11000:900100031"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100031::3"
+				},
+				"stationDHID": "de:11000:900100031::3"
+			},
+			"when": "2026-12-06T22:58:00+01:00",
+			"plannedWhen": "2026-12-06T22:58:00+01:00",
+			"delay": 0,
+			"platform": null,
+			"plannedPlatform": null,
+			"prognosisType": "prognosed",
+			"direction": "Ersatzverkehr Richtung U Ruhleben",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u2-bus-u2-ev1",
+				"fahrtNr": "154271",
+				"name": "U2",
+				"public": true,
+				"adminCode": "BVB---",
+				"productName": "Bus",
+				"mode": "bus",
+				"product": "bus",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"id": "309516",
+					"type": "warning",
+					"summary": "AT NIGHT: Replacement Service",
+					"text": "U2: Replacement service due to construction works between U Spittelmarkt and U Senefelderplatz.\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317932_Perlschnur_U2_BU_26_0101_Sp_Sz_260714_web.jpg\" target=\"_blank\" rel=\"noopener\">[Linienverlauf]</a>\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317938_Kartenausschnitt_U2_Senefelderplatz_Spittelmarkt.jpg\" target=\"_blank\" rel=\"noopener\">[KARTE/MAP]</a>",
+					"icon": {
+						"type": "HIM1",
+						"title": null
+					},
+					"priority": 100,
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"company": "BVG",
+					"categories": [
+						1
+					],
+					"validFrom": "2026-11-15T22:30:00+01:00",
+					"validUntil": "2026-12-17T03:30:00+01:00",
+					"modified": "2026-12-01T10:04:33+01:00"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300084004",
+				"name": "U Spittelmarkt (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300084004",
+					"latitude": 52.510793,
+					"longitude": 13.401191
+				},
+				"products": {
+					"suburban": false,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100013",
+					"name": "U Spittelmarkt (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100013",
+						"latitude": 52.511413,
+						"longitude": 13.402027
+					},
+					"products": {
+						"suburban": false,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100013"
+					},
+					"stationDHID": "de:11000:900100013"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100013::4"
+				},
+				"stationDHID": "de:11000:900100013::4"
+			}
+		},
+		{
+			"tripId": "1|63796|2|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300304013",
+				"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300304013",
+					"latitude": 52.521724,
+					"longitude": 13.408472
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100031",
+					"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100031",
+						"latitude": 52.523099,
+						"longitude": 13.410962
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100031"
+					},
+					"stationDHID": "de:11000:900100031"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003::13"
+				},
+				"stationDHID": "de:11000:900100003::13"
+			},
+			"when": "2026-12-06T22:59:00+01:00",
+			"plannedWhen": "2026-12-06T22:59:00+01:00",
+			"delay": 0,
+			"platform": "Pos. 26",
+			"plannedPlatform": "Pos. 26",
+			"prognosisType": "prognosed",
+			"direction": "Ersatzverkehr Richtung S+U Pankow",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u2-bus-u2-ev1",
+				"fahrtNr": "140543",
+				"name": "U2",
+				"public": true,
+				"adminCode": "BVB---",
+				"productName": "Bus",
+				"mode": "bus",
+				"product": "bus",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"id": "309516",
+					"type": "warning",
+					"summary": "AT NIGHT: Replacement Service",
+					"text": "U2: Replacement service due to construction works between U Spittelmarkt and U Senefelderplatz.\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317932_Perlschnur_U2_BU_26_0101_Sp_Sz_260714_web.jpg\" target=\"_blank\" rel=\"noopener\">[Linienverlauf]</a>\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317938_Kartenausschnitt_U2_Senefelderplatz_Spittelmarkt.jpg\" target=\"_blank\" rel=\"noopener\">[KARTE/MAP]</a>",
+					"icon": {
+						"type": "HIM1",
+						"title": null
+					},
+					"priority": 100,
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"company": "BVG",
+					"categories": [
+						1
+					],
+					"validFrom": "2026-11-15T22:30:00+01:00",
+					"validUntil": "2026-12-17T03:30:00+01:00",
+					"modified": "2026-12-01T10:04:33+01:00"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300080004",
+				"name": "U Senefelderplatz (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300080004",
+					"latitude": 52.533698,
+					"longitude": 13.412957
+				},
+				"products": {
+					"suburban": false,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110005",
+					"name": "U Senefelderplatz (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110005",
+						"latitude": 52.532619,
+						"longitude": 13.412625
+					},
+					"products": {
+						"suburban": false,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110005"
+					},
+					"stationDHID": "de:11000:900110005"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110005::4"
+				},
+				"stationDHID": "de:11000:900110005::4"
+			}
+		},
+		{
+			"tripId": "1|70239|5|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300306027",
+				"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300306027",
+					"latitude": 52.521014,
+					"longitude": 13.411303
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100026",
+					"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100026",
+						"latitude": 52.52105,
+						"longitude": 13.411285
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100026"
+					},
+					"stationDHID": "de:11000:900100026"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100026::2"
+				},
+				"stationDHID": "de:11000:900100026::2"
+			},
+			"when": "2026-12-06T22:59:00+01:00",
+			"plannedWhen": "2026-12-06T22:59:00+01:00",
+			"delay": 0,
+			"platform": "Pos. 16",
+			"plannedPlatform": "Pos. 16",
+			"prognosisType": "prognosed",
+			"direction": "Hohenschönhausen, Zingster Str.",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m4",
+				"fahrtNr": "32902",
+				"name": "M4",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#CA1214"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "status",
+					"code": "text.realtime.journey.partially.cancelled.between",
+					"text": "M4: Journey is cancelled between Prerower Platz (Berlin) and Zingster Str. (Berlin). Please use another trip."
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "302821003",
+				"name": "Zingster Str. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "302821003",
+					"latitude": 52.572468,
+					"longitude": 13.495155
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900151003",
+					"name": "Zingster Str. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900151003",
+						"latitude": 52.57236,
+						"longitude": 13.495164
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900151003"
+					},
+					"stationDHID": "de:11000:900151003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900151003::3"
+				},
+				"stationDHID": "de:11000:900151003::3"
+			}
+		},
+		{
+			"tripId": "1|71078|4|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300306026",
+				"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300306026",
+					"latitude": 52.521032,
+					"longitude": 13.411339
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100026",
+					"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100026",
+						"latitude": 52.52105,
+						"longitude": 13.411285
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100026"
+					},
+					"stationDHID": "de:11000:900100026"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100026::1"
+				},
+				"stationDHID": "de:11000:900100026::1"
+			},
+			"when": "2026-12-06T22:59:00+01:00",
+			"plannedWhen": "2026-12-06T23:00:00+01:00",
+			"delay": -60,
+			"platform": "Pos. 15",
+			"plannedPlatform": "Pos. 15",
+			"prognosisType": "prognosed",
+			"direction": "S Hackescher Markt",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m6",
+				"fahrtNr": "35323",
+				"name": "M6",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#005695"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300212001",
+				"name": "S Hackescher Markt (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300212001",
+					"latitude": 52.522515,
+					"longitude": 13.403015
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100002",
+					"name": "S Hackescher Markt (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100002",
+						"latitude": 52.522605,
+						"longitude": 13.402359
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100002"
+					},
+					"stationDHID": "de:11000:900100002"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100002::1"
+				},
+				"stationDHID": "de:11000:900100002::1"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.535657,
+				"longitude": 13.478111
+			}
+		},
+		{
+			"tripId": "1|4024|1|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300003234",
+				"name": "S+U Alexanderplatz Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300003234",
+					"latitude": 52.521589,
+					"longitude": 13.411357
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900100003",
+					"name": "S+U Alexanderplatz Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100003",
+						"latitude": 52.521508,
+						"longitude": 13.411267
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100003"
+					},
+					"stationDHID": "de:11000:900100003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003:2:53"
+				},
+				"stationDHID": "de:11000:900100003:2:53"
+			},
+			"when": "2026-12-06T23:00:00+01:00",
+			"plannedWhen": "2026-12-06T23:00:00+01:00",
+			"delay": 0,
+			"platform": "4",
+			"plannedPlatform": "4",
+			"prognosisType": "prognosed",
+			"direction": "S Potsdam Hauptbahnhof",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-s-bahn-s7-s7-o",
+				"fahrtNr": "29983",
+				"name": "S7",
+				"public": true,
+				"adminCode": "DBS---",
+				"productName": "S",
+				"mode": "train",
+				"product": "suburban",
+				"operator": {
+					"type": "operator",
+					"id": "s-bahn-berlin-gmbh",
+					"name": "S-Bahn Berlin GmbH"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#6d61f2"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "DBS"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300501003",
+				"name": "S Potsdam Hauptbahnhof",
+				"location": {
+					"type": "location",
+					"id": "300501003",
+					"latitude": 52.391767,
+					"longitude": 13.066756
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": true,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900230999",
+					"name": "S Potsdam Hauptbahnhof",
+					"location": {
+						"type": "location",
+						"id": "900230999",
+						"latitude": 52.391443,
+						"longitude": 13.06716
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": true,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:12054:900230999"
+					},
+					"stationDHID": "de:12054:900230999"
+				},
+				"ids": {
+					"ifopt": "de:12054:900230999:3:54"
+				},
+				"stationDHID": "de:12054:900230999:3:54"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.529419,
+				"longitude": 13.535723
+			}
+		},
+		{
+			"tripId": "1|43603|0|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300304002",
+				"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300304002",
+					"latitude": 52.522767,
+					"longitude": 13.409928
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100031",
+					"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100031",
+						"latitude": 52.523099,
+						"longitude": 13.410962
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100031"
+					},
+					"stationDHID": "de:11000:900100031"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100031::2"
+				},
+				"stationDHID": "de:11000:900100031::2"
+			},
+			"when": "2026-12-06T23:00:00+01:00",
+			"plannedWhen": "2026-12-06T23:00:00+01:00",
+			"delay": 0,
+			"platform": "Pos. 1",
+			"plannedPlatform": "Pos. 1",
+			"prognosisType": "prognosed",
+			"direction": "S+U Zoologischer Garten via Potsdamer Platz",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-bus-200",
+				"fahrtNr": "99947",
+				"name": "200",
+				"public": true,
+				"adminCode": "BVB---",
+				"productName": "Bus",
+				"mode": "bus",
+				"product": "bus",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300002005",
+				"name": "S+U Zoologischer Garten Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300002005",
+					"latitude": 52.507197,
+					"longitude": 13.333834
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": true,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900023201",
+					"name": "S+U Zoologischer Garten Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900023201",
+						"latitude": 52.506919,
+						"longitude": 13.332711
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": true,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900023201"
+					},
+					"stationDHID": "de:11000:900023201"
+				},
+				"ids": {
+					"ifopt": "de:11000:900023201::5"
+				},
+				"stationDHID": "de:11000:900023201::5"
+			}
+		},
+		{
+			"tripId": "1|63795|4|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300304013",
+				"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300304013",
+					"latitude": 52.521724,
+					"longitude": 13.408472
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100031",
+					"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100031",
+						"latitude": 52.523099,
+						"longitude": 13.410962
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100031"
+					},
+					"stationDHID": "de:11000:900100031"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003::13"
+				},
+				"stationDHID": "de:11000:900100003::13"
+			},
+			"when": "2026-12-06T23:00:00+01:00",
+			"plannedWhen": "2026-12-06T23:00:00+01:00",
+			"delay": null,
+			"platform": "Pos. 26",
+			"plannedPlatform": "Pos. 26",
+			"prognosisType": null,
+			"direction": "Ersatzverkehr Richtung S+U Pankow",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u2-bus-u2-ev1",
+				"fahrtNr": "140544",
+				"name": "U2",
+				"public": true,
+				"adminCode": "BVB---",
+				"productName": "Bus",
+				"mode": "bus",
+				"product": "bus",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"id": "309516",
+					"type": "warning",
+					"summary": "AT NIGHT: Replacement Service",
+					"text": "U2: Replacement service due to construction works between U Spittelmarkt and U Senefelderplatz.\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317932_Perlschnur_U2_BU_26_0101_Sp_Sz_260714_web.jpg\" target=\"_blank\" rel=\"noopener\">[Linienverlauf]</a>\n<a href=\"https://fahrinfo.vbb.de/him-uploads/1794301317938_Kartenausschnitt_U2_Senefelderplatz_Spittelmarkt.jpg\" target=\"_blank\" rel=\"noopener\">[KARTE/MAP]</a>",
+					"icon": {
+						"type": "HIM1",
+						"title": null
+					},
+					"priority": 100,
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"company": "BVG",
+					"categories": [
+						1
+					],
+					"validFrom": "2026-11-15T22:30:00+01:00",
+					"validUntil": "2026-12-17T03:30:00+01:00",
+					"modified": "2026-12-01T10:04:33+01:00"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300080004",
+				"name": "U Senefelderplatz (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300080004",
+					"latitude": 52.533698,
+					"longitude": 13.412957
+				},
+				"products": {
+					"suburban": false,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110005",
+					"name": "U Senefelderplatz (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110005",
+						"latitude": 52.532619,
+						"longitude": 13.412625
+					},
+					"products": {
+						"suburban": false,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110005"
+					},
+					"stationDHID": "de:11000:900110005"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110005::4"
+				},
+				"stationDHID": "de:11000:900110005::4"
+			}
+		},
+		{
+			"tripId": "1|73828|4|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300003110",
+				"name": "S+U Alexanderplatz Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300003110",
+					"latitude": 52.520951,
+					"longitude": 13.412634
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900100003",
+					"name": "S+U Alexanderplatz Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100003",
+						"latitude": 52.521508,
+						"longitude": 13.411267
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100003"
+					},
+					"stationDHID": "de:11000:900100003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003::5"
+				},
+				"stationDHID": "de:11000:900100003::5"
+			},
+			"when": "2026-12-06T23:00:00+01:00",
+			"plannedWhen": "2026-12-06T23:00:00+01:00",
+			"delay": 0,
+			"platform": "1 (U8)",
+			"plannedPlatform": "1 (U8)",
+			"prognosisType": "prognosed",
+			"direction": "Hermannstraße",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-u-bahn-u8",
+				"fahrtNr": "18305",
+				"name": "U8",
+				"public": true,
+				"adminCode": "BVU---",
+				"productName": "U",
+				"mode": "train",
+				"product": "subway",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#005b98"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.12",
+					"text": "medium occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300156082",
+				"name": "S+U Hermannstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300156082",
+					"latitude": 52.467717,
+					"longitude": 13.431242
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900079221",
+					"name": "S+U Hermannstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900079221",
+						"latitude": 52.467177,
+						"longitude": 13.4317
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900079221"
+					},
+					"stationDHID": "de:11000:900079221"
+				},
+				"ids": {
+					"ifopt": "de:11000:900079221::2"
+				},
+				"stationDHID": "de:11000:900079221::2"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.586096,
+				"longitude": 13.327911
+			}
+		},
+		{
+			"tripId": "1|70086|4|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300306026",
+				"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300306026",
+					"latitude": 52.521032,
+					"longitude": 13.411339
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100026",
+					"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100026",
+						"latitude": 52.52105,
+						"longitude": 13.411285
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100026"
+					},
+					"stationDHID": "de:11000:900100026"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100026::1"
+				},
+				"stationDHID": "de:11000:900100026::1"
+			},
+			"when": "2026-12-06T23:02:00+01:00",
+			"plannedWhen": "2026-12-06T23:01:00+01:00",
+			"delay": 60,
+			"platform": "Pos. 15",
+			"plannedPlatform": "Pos. 15",
+			"prognosisType": "prognosed",
+			"direction": "S Hackescher Markt",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m4",
+				"fahrtNr": "33755",
+				"name": "M4",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#CA1214"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300212001",
+				"name": "S Hackescher Markt (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300212001",
+					"latitude": 52.522515,
+					"longitude": 13.403015
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100002",
+					"name": "S Hackescher Markt (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100002",
+						"latitude": 52.522605,
+						"longitude": 13.402359
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100002"
+					},
+					"stationDHID": "de:11000:900100002"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100002::1"
+				},
+				"stationDHID": "de:11000:900100002::1"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.55555,
+				"longitude": 13.484916
+			}
+		},
+		{
+			"tripId": "1|2328|5|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300003233",
+				"name": "S+U Alexanderplatz Bhf (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300003233",
+					"latitude": 52.521517,
+					"longitude": 13.411223
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": false,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": true
+				},
+				"station": {
+					"type": "station",
+					"id": "900100003",
+					"name": "S+U Alexanderplatz Bhf (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100003",
+						"latitude": 52.521508,
+						"longitude": 13.411267
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": false,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": true
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100003"
+					},
+					"stationDHID": "de:11000:900100003"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100003:2:52"
+				},
+				"stationDHID": "de:11000:900100003:2:52"
+			},
+			"when": "2026-12-06T23:02:00+01:00",
+			"plannedWhen": "2026-12-06T23:02:00+01:00",
+			"delay": 0,
+			"platform": "3",
+			"plannedPlatform": "3",
+			"prognosisType": "prognosed",
+			"direction": "S Friedrichshagen (Berlin)",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-s-bahn-s3-s3-bi",
+				"fahrtNr": "26558",
+				"name": "S3",
+				"public": true,
+				"adminCode": "DBS---",
+				"productName": "S",
+				"mode": "train",
+				"product": "suburban",
+				"operator": {
+					"type": "operator",
+					"id": "s-bahn-berlin-gmbh",
+					"name": "S-Bahn Berlin GmbH"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#0079f2"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "DBS"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300266051",
+				"name": "S Friedrichshagen (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300266051",
+					"latitude": 52.457325,
+					"longitude": 13.623215
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900182002",
+					"name": "S Friedrichshagen (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900182002",
+						"latitude": 52.45719,
+						"longitude": 13.62548
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900182002"
+					},
+					"stationDHID": "de:11000:900182002"
+				},
+				"ids": {
+					"ifopt": "de:11000:900182002:1:51"
+				},
+				"stationDHID": "de:11000:900182002:1:51"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.498676,
+				"longitude": 13.270451
+			}
+		},
+		{
+			"tripId": "1|70121|3|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300306026",
+				"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300306026",
+					"latitude": 52.521032,
+					"longitude": 13.411339
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100026",
+					"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100026",
+						"latitude": 52.52105,
+						"longitude": 13.411285
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100026"
+					},
+					"stationDHID": "de:11000:900100026"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100026::1"
+				},
+				"stationDHID": "de:11000:900100026::1"
+			},
+			"when": "2026-12-06T23:05:00+01:00",
+			"plannedWhen": "2026-12-06T22:48:00+01:00",
+			"delay": 1020,
+			"platform": "Pos. 15",
+			"plannedPlatform": "Pos. 15",
+			"prognosisType": "prognosed",
+			"direction": "S Hackescher Markt",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m4",
+				"fahrtNr": "33388",
+				"name": "M4",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#CA1214"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300212001",
+				"name": "S Hackescher Markt (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300212001",
+					"latitude": 52.522515,
+					"longitude": 13.403015
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100002",
+					"name": "S Hackescher Markt (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100002",
+						"latitude": 52.522605,
+						"longitude": 13.402359
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100002"
+					},
+					"stationDHID": "de:11000:900100002"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100002::1"
+				},
+				"stationDHID": "de:11000:900100002::1"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.562023,
+				"longitude": 13.501636
+			}
+		},
+		{
+			"tripId": "1|70120|4|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300306026",
+				"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300306026",
+					"latitude": 52.521032,
+					"longitude": 13.411339
+				},
+				"products": {
+					"suburban": false,
+					"subway": false,
+					"tram": true,
+					"bus": false,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100026",
+					"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100026",
+						"latitude": 52.52105,
+						"longitude": 13.411285
+					},
+					"products": {
+						"suburban": false,
+						"subway": false,
+						"tram": true,
+						"bus": false,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100026"
+					},
+					"stationDHID": "de:11000:900100026"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100026::1"
+				},
+				"stationDHID": "de:11000:900100026::1"
+			},
+			"when": "2026-12-06T23:05:00+01:00",
+			"plannedWhen": "2026-12-06T22:55:00+01:00",
+			"delay": 600,
+			"platform": "Pos. 15",
+			"plannedPlatform": "Pos. 15",
+			"prognosisType": "prognosed",
+			"direction": "S Hackescher Markt",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-tram-m4",
+				"fahrtNr": "33389",
+				"name": "M4",
+				"public": true,
+				"adminCode": "BVT---",
+				"productName": "Tram",
+				"mode": "train",
+				"product": "tram",
+				"operator": {
+					"type": "operator",
+					"id": "berliner-verkehrsbetriebe",
+					"name": "Berliner Verkehrsbetriebe"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#CA1214"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "BVG"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300212001",
+				"name": "S Hackescher Markt (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300212001",
+					"latitude": 52.522515,
+					"longitude": 13.403015
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900100002",
+					"name": "S Hackescher Markt (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900100002",
+						"latitude": 52.522605,
+						"longitude": 13.402359
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900100002"
+					},
+					"stationDHID": "de:11000:900100002"
+				},
+				"ids": {
+					"ifopt": "de:11000:900100002::1"
+				},
+				"stationDHID": "de:11000:900100002::1"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.562023,
+				"longitude": 13.501636
+			}
+		}
+	],
+	"realtimeDataUpdatedAt": 1796593153
+}

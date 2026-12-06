@@ -160,7 +160,7 @@ Each stop becomes one entity, with the upcoming departures written into `attribu
 
 Contributions are welcome. Feel free to [open a PR](https://github.com/vas3k/home-assistant-berlin-transport/pulls) and send it for review. If you are unsure, [open an Issue](https://github.com/vas3k/home-assistant-berlin-transport/issues) and ask for advice.
 
-To run the same checks CI runs, install the development dependencies (any Python that Home Assistant supports will do — mypy targets 3.13 either way):
+To run the same checks CI runs, install the development dependencies with Python 3.14 (mypy still targets 3.13, the minimum of Home Assistant 2025.4.0):
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
@@ -170,9 +170,12 @@ ruff format --diff .
 ruff check .
 pylint $(git ls-files '*.py')
 mypy $(git ls-files '*.py')
+pytest
 ```
 
 `requirements-dev.txt` installs Home Assistant itself, so mypy type-checks the `homeassistant`, `aiohttp` and `voluptuous` imports instead of ignoring them.
+
+The tests in `tests/` set the integration up in a Home Assistant test instance with [pytest-homeassistant](https://github.com/home-assistant/core/tree/dev/packages/pytest-homeassistant) and answer its API requests with mocked responses, so they need no network access. Home Assistant publishes pytest-homeassistant since 2026.11, so the tests need Home Assistant 2026.11 or newer and Python 3.14, while the integration itself supports Home Assistant 2025.4.0 and newer. CI runs the tests against the newest patch release of each minor release from 2026.11 up to the release pinned in `requirements-homeassistant.txt`, which the linters check against too and Dependabot keeps up to date, and against the newest beta. Failing on the beta only adds a warning. Add `--cov=custom_components.berlin_transport` to see which code they cover.
 
 ## 🐛 Bug reports and feature requests
 

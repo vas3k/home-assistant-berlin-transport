@@ -1,0 +1,9 @@
+# Test dependencies, used by .github/workflows/tests.yml.
+# Home Assistant publishes its test helpers as pytest-homeassistant since
+# 2026.11, each release built for the Home Assistant release of the same
+# version, so the tests need Home Assistant 2026.11 or newer and Python 3.14.2.
+# The lower bound is also the oldest release CI runs the tests on, and keeps out
+# the unrelated pytest-homeassistant 0.1 from 2020.
+pytest-homeassistant>=2026.11
+# For `pytest --cov`, which pytest-homeassistant does not pull in.
+pytest-cov
