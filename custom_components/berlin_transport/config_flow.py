@@ -130,11 +130,12 @@ async def get_stop_id(
 
     _LOGGER.debug(f"Stops for {name}: {stops}")
 
-    # convert api data into objects
+    # Most stops are stations, which group the stops of their platforms, the
+    # rest are stops. The other results are addresses and points of interest.
     return [
         {CONF_DEPARTURES_NAME: stop["name"], CONF_DEPARTURES_STOP_ID: stop["id"]}
         for stop in stops
-        if stop.get("type") == "stop"
+        if stop.get("type") in {"station", "stop"}
     ]
 
 
