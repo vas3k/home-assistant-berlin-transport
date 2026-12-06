@@ -10,16 +10,16 @@ def as_string_list(value: Any) -> list[str]:
     """Normalize a list option into a list of non-empty strings.
 
     A plain string is read as the legacy comma-separated form, so YAML configs
-    written before the switch to lists keep working.
+    written before the switch to lists keep working. Empty values, e.g. of an
+    empty string or after a trailing comma, are left out: the API answers a
+    request for departures in an empty direction with an error.
     """
     if value is None:
         return []
     if isinstance(value, str):
-        return value.split(",")
-    if isinstance(value, list):
-        return value
-    if isinstance(value, tuple):
-        return list(value)
+        return [part for part in value.split(",") if part]
+    if isinstance(value, (list, tuple)):
+        return [item for item in value if item]
     return [value]
 
 
