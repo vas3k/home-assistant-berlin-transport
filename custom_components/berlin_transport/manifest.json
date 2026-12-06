@@ -6,6 +6,7 @@
     "@Cornelicorn"
   ],
   "config_flow": true,
+  "connectivity": ["cloud"],
   "documentation": "https://github.com/vas3k/home-assistant-berlin-transport",
   "integration_type": "hub",
   "iot_class": "cloud_polling",
