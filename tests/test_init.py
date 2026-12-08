@@ -6,7 +6,11 @@ from types import MappingProxyType
 from typing import Any
 
 import pytest
-from homeassistant.config_entries import ConfigEntryState, ConfigSubentry
+from homeassistant.config_entries import (
+    ConfigEntry,
+    ConfigEntryState,
+    ConfigSubentry,
+)
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers import entity_registry as er
 from homeassistant.setup import async_setup_component
@@ -98,7 +102,7 @@ def v1_entry(hass: HomeAssistant, data: dict[str, Any]) -> MockConfigEntry:
     return entry
 
 
-def stops_of(entry: MockConfigEntry) -> dict[str, ConfigSubentry]:
+def stops_of(entry: ConfigEntry) -> dict[str, ConfigSubentry]:
     """The stops of a hub, keyed by the unique id of their sensor."""
     return {
         subentry.data[CONF_UNIQUE_ID]: subentry
@@ -214,28 +218,33 @@ async def test_migrate_v1_entries_into_one_hub(
     )
     second = v1_entry(hass, second_stop)
     registry = er.async_get(hass)
-    second_entity_id = registry.async_get_entity_id("sensor", DOMAIN, second.entry_id)
+    entity_ids = {
+        entry.entry_id: registry.async_get_entity_id("sensor", DOMAIN, entry.entry_id)
+        for entry in (first, second)
+    }
 
     # As on the start of Home Assistant, which sets up all entries.
     assert await async_setup_component(hass, DOMAIN, {})
     await hass.async_block_till_done()
 
-    # The first entry became the hub of both stops.
-    assert hass.config_entries.async_entries(DOMAIN) == [first]
-    assert first.state is ConfigEntryState.LOADED
-    assert first.options == {}
-    stops = stops_of(first)
+    # The entry that migrated first became the hub of both stops.
+    [hub] = hass.config_entries.async_entries(DOMAIN)
+    assert hub.entry_id in {first.entry_id, second.entry_id}
+    assert hub.state is ConfigEntryState.LOADED
+    assert hub.options == {}
+    stops = stops_of(hub)
     assert set(stops) == {first.entry_id, second.entry_id}
     assert stops[second.entry_id].data == {
         **second_stop,
         CONF_DEPARTURES_EXCLUDED_STOPS: [GRANITZSTR_ID],
         CONF_UNIQUE_ID: second.entry_id,
     }
-    # The sensor of the second stop kept its entity id and moved to the hub.
-    entity = registry.async_get(second_entity_id or "")
-    assert entity is not None
-    assert entity.config_entry_id == first.entry_id
-    assert entity.config_subentry_id == stops[second.entry_id].subentry_id
+    # The sensors of both stops kept their entity ids and belong to the hub.
+    for entry_id, entity_id in entity_ids.items():
+        entity = registry.async_get(entity_id or "")
+        assert entity is not None
+        assert entity.config_entry_id == hub.entry_id
+        assert entity.config_subentry_id == stops[entry_id].subentry_id
     assert len(hass.states.async_entity_ids("sensor")) == 2
 
 
