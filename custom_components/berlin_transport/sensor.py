@@ -6,7 +6,7 @@ from datetime import datetime, timedelta
 from typing import Any
 
 import homeassistant.helpers.config_validation as cv
-import voluptuous as vol
+import probatio
 from homeassistant.components.sensor import PLATFORM_SCHEMA, SensorEntity
 from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers import issue_registry as ir
@@ -65,32 +65,34 @@ _LOGGER = logging.getLogger(__name__)
 SCAN_INTERVAL = timedelta(seconds=DEFAULT_SCAN_INTERVAL)
 
 TRANSPORT_TYPES_SCHEMA = {
-    vol.Optional(CONF_TYPE_SUBURBAN, default=True): cv.boolean,
-    vol.Optional(CONF_TYPE_SUBWAY, default=True): cv.boolean,
-    vol.Optional(CONF_TYPE_TRAM, default=True): cv.boolean,
-    vol.Optional(CONF_TYPE_BUS, default=True): cv.boolean,
-    vol.Optional(CONF_TYPE_FERRY, default=True): cv.boolean,
-    vol.Optional(CONF_TYPE_EXPRESS, default=True): cv.boolean,
-    vol.Optional(CONF_TYPE_REGIONAL, default=True): cv.boolean,
+    probatio.Optional(CONF_TYPE_SUBURBAN, default=True): cv.boolean,
+    probatio.Optional(CONF_TYPE_SUBWAY, default=True): cv.boolean,
+    probatio.Optional(CONF_TYPE_TRAM, default=True): cv.boolean,
+    probatio.Optional(CONF_TYPE_BUS, default=True): cv.boolean,
+    probatio.Optional(CONF_TYPE_FERRY, default=True): cv.boolean,
+    probatio.Optional(CONF_TYPE_EXPRESS, default=True): cv.boolean,
+    probatio.Optional(CONF_TYPE_REGIONAL, default=True): cv.boolean,
 }
 
 # A list of strings, or the legacy comma-separated string it replaced. The
 # legacy form is validated but not accepted silently: see
 # `async_report_legacy_csv_lists` below.
-STRING_LIST_SCHEMA = vol.Any(cv.string, [cv.string])
+STRING_LIST_SCHEMA = probatio.Any(cv.string, [cv.string])
 
 PLATFORM_SCHEMA = PLATFORM_SCHEMA.extend(
     {
-        vol.Optional(CONF_DEPARTURES): [
+        probatio.Optional(CONF_DEPARTURES): [
             {
-                vol.Required(CONF_DEPARTURES_NAME): cv.string,
-                vol.Required(CONF_DEPARTURES_STOP_ID): cv.positive_int,
-                vol.Optional(CONF_DEPARTURES_DIRECTION): STRING_LIST_SCHEMA,
-                vol.Optional(CONF_DEPARTURES_EXCLUDED_STOPS): STRING_LIST_SCHEMA,
-                vol.Optional(CONF_DEPARTURES_EXCLUDED_LINES): STRING_LIST_SCHEMA,
-                vol.Optional(CONF_DEPARTURES_DURATION): cv.positive_int,
-                vol.Optional(CONF_DEPARTURES_WALKING_TIME, default=1): cv.positive_int,
-                vol.Optional(CONF_SHOW_API_LINE_COLORS, default=False): cv.boolean,
+                probatio.Required(CONF_DEPARTURES_NAME): cv.string,
+                probatio.Required(CONF_DEPARTURES_STOP_ID): cv.positive_int,
+                probatio.Optional(CONF_DEPARTURES_DIRECTION): STRING_LIST_SCHEMA,
+                probatio.Optional(CONF_DEPARTURES_EXCLUDED_STOPS): STRING_LIST_SCHEMA,
+                probatio.Optional(CONF_DEPARTURES_EXCLUDED_LINES): STRING_LIST_SCHEMA,
+                probatio.Optional(CONF_DEPARTURES_DURATION): cv.positive_int,
+                probatio.Optional(
+                    CONF_DEPARTURES_WALKING_TIME, default=1
+                ): cv.positive_int,
+                probatio.Optional(CONF_SHOW_API_LINE_COLORS, default=False): cv.boolean,
                 **TRANSPORT_TYPES_SCHEMA,
             }
         ]

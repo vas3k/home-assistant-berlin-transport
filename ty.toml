@@ -1,7 +1,7 @@
 # Type checker settings, used by .github/workflows/code-quality.yml.
 
 [environment]
-# Minimum python version for HA 2026.3
+# Minimum python version for HA 2026.10
 python-version = "3.14"
 
 [rules]
@@ -11,12 +11,3 @@ incompatible-property-override = "ignore"
 # Keep `# type: ignore` comments from going stale.
 unused-ignore-comment = "warn"
 
-# Home Assistant 2026.9 replaced voluptuous with probatio and types flow schemas
-# with it, so the voluptuous schemas of the config flow are reported.
-# TODO: Type the schemas with probatio and drop this, which needs Home Assistant
-# 2026.9 as the minimum version of the integration.
-[[overrides]]
-include = ["custom_components/berlin_transport/config_flow.py"]
-
-[overrides.rules]
-invalid-argument-type = "ignore"
