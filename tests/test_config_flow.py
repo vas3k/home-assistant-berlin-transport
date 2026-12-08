@@ -1,6 +1,5 @@
 """Tests for adding and editing hubs and their stops."""
 
-import copy
 from collections.abc import Mapping
 from http import HTTPStatus
 from typing import Any
@@ -614,7 +613,7 @@ async def test_reconfigure_stop(
         CONF_DEPARTURES_EXCLUDED_LINES: ["S41", "M10"],
         CONF_DEPARTURES_DURATION: 30,
     }
-    entry = hub_entry({SUBENTRY_ID: copy.deepcopy(stored)})
+    entry = hub_entry({SUBENTRY_ID: stored})
     entry.add_to_hass(hass)
     mock_search(aioclient_mock, "Alexanderplatz")
     mock_search(aioclient_mock, "Schönhauser")
@@ -770,7 +769,7 @@ async def test_reconfigure_stop_changes_duration(
     hass: HomeAssistant, aioclient_mock: AiohttpClientMocker
 ) -> None:
     stored = {**STOP_DATA, CONF_DEPARTURES_DURATION: 30}
-    entry = hub_entry({SUBENTRY_ID: copy.deepcopy(stored)})
+    entry = hub_entry({SUBENTRY_ID: stored})
     entry.add_to_hass(hass)
     mock_stop(aioclient_mock, STOP_ID)
     subentries = hass.config_entries.subentries

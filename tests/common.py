@@ -1,5 +1,6 @@
 """Constants, recorded API responses and helpers shared by the tests."""
 
+import copy
 import json
 import re
 from datetime import datetime, timedelta
@@ -108,13 +109,15 @@ def hub_entry(
 ) -> MockConfigEntry:
     """A hub entry with a stop subentry per item of `stops`, keyed by its id.
 
-    Without `stops` the hub has the single stop of `STOP_DATA`.
+    Without `stops` the hub has the single stop of `STOP_DATA`. The entry gets
+    copies of the stops and options, so changing it changes neither them nor
+    the entries of other tests.
     """
     if stops is None:
         stops = {SUBENTRY_ID: STOP_DATA}
     subentries = [
         ConfigSubentryDataWithId(
-            data=data,
+            data=copy.deepcopy(data),
             subentry_id=subentry_id,
             subentry_type=SUBENTRY_TYPE_STOP,
             title=f"{data[CONF_DEPARTURES_NAME]} [{data[CONF_DEPARTURES_STOP_ID]}]",
@@ -126,7 +129,7 @@ def hub_entry(
         domain=DOMAIN,
         version=CONFIG_ENTRY_VERSION,
         title=title,
-        options=HUB_OPTIONS if options is None else options,
+        options=copy.deepcopy(HUB_OPTIONS if options is None else options),
         subentries_data=subentries,
     )
 
