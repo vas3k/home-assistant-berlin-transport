@@ -68,7 +68,7 @@ class TransportApi:
             self._log_failure(path, ex)
             return None
         except Exception as ex:  # pylint: disable=broad-exception-caught
-            _LOGGER.error(f"Unexpected error for {path}: {ex}")
+            _LOGGER.error("Unexpected error for %s: %s", path, ex)
             return None
 
         if self._failing:
