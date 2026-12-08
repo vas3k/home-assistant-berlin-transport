@@ -7,15 +7,15 @@ jobs:
     name: Checks
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           # The test dependencies need Python 3.14.2. The linters still check
           # against 3.13, the minimum of Home Assistant 2025.4.0. The Home
           # Assistant release to check against is pinned in
           # requirements-homeassistant.txt.
           python-version: "3.14"
-      - run: pip install --upgrade pip
-      - run: pip install -r requirements-dev.txt
+          activate-environment: true
+      - run: uv pip install -r requirements-dev.txt
       - run: ruff format --diff .
       - run: ruff check --output-format=github .
       - run: pylint $(git ls-files '*.py')

@@ -32,17 +32,20 @@ jobs:
         homeassistant: ${{ fromJSON(needs.releases.outputs.releases) }}
         include:
           # The newest release, betas included: naming a beta in the version
-          # lets pip pick betas, and newer releases still match.
+          # lets uv pick betas, and newer releases still match. uv only picks
+          # a beta of a package that is named with a beta version, so
+          # homeassistant is named too, not only pinned by pytest-homeassistant.
           - homeassistant: "beta"
-            requirement: pytest-homeassistant>=2026.12.0b0
+            requirement: pytest-homeassistant>=2026.12.0b0 homeassistant>=2026.12.0b0
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           # pytest-homeassistant needs Python 3.14.2.
           python-version: "3.14"
-      - run: pip install --upgrade pip
-      - run: pip install -r requirements-test.txt "$REQUIREMENT"
+          activate-environment: true
+      # $REQUIREMENT is not quoted, as it can hold several requirements.
+      - run: uv pip install -r requirements-test.txt $REQUIREMENT
         env:
           # Each pytest-homeassistant release is built for the Home Assistant
           # release of the same version, and installs it.
