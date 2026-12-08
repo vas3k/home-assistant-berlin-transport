@@ -21,6 +21,7 @@ from .common import (
     UNKNOWN_STOP_ID,
     fixture,
     mock_search,
+    mock_stop,
     mock_unknown_stop,
 )
 
@@ -64,12 +65,26 @@ async def test_locations(
     assert "https://github.com/vas3k/home-assistant-berlin-transport" in user_agent
 
 
-async def test_stop(api: TransportApi, aioclient_mock: AiohttpClientMocker) -> None:
-    response = fixture(f"stop_{STOP_ID}_lines")
-    aioclient_mock.get(f"{ENDPOINT}/stops/{STOP_ID}", json=response)
+@pytest.mark.parametrize(
+    ("params", "name"),
+    [
+        ({}, f"stop_{STOP_ID}"),
+        ({"linesOfStops": "true"}, f"stop_{STOP_ID}_lines"),
+    ],
+    ids=["name", "lines"],
+)
+async def test_stop(
+    api: TransportApi,
+    aioclient_mock: AiohttpClientMocker,
+    params: dict[str, str],
+    name: str,
+) -> None:
+    # The stop is looked up for its name, and with its lines for the lines to
+    # exclude.
+    mock_stop(aioclient_mock, STOP_ID)
 
-    assert await api.stop(STOP_ID, {"linesOfStops": "true"}) == response
-    assert aioclient_mock.mock_calls[0][1].query == {"linesOfStops": "true"}
+    assert await api.stop(STOP_ID, params) == fixture(name)
+    assert aioclient_mock.mock_calls[0][1].query == params
 
 
 async def test_departures(
