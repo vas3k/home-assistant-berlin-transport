@@ -9,8 +9,6 @@ from freezegun.api import FrozenDateTimeFactory
 from homeassistant.const import (
     ATTR_FRIENDLY_NAME,
     ATTR_ICON,
-    MAJOR_VERSION,
-    MINOR_VERSION,
     STATE_UNAVAILABLE,
 )
 from homeassistant.core import HomeAssistant
@@ -75,11 +73,6 @@ GONTARDSTR_OTHER_PLATFORM_ID = "300306027"
 YAML_NAME = "S+U Schönhauser Allee"
 YAML_ENTITY_ID = "sensor.s_u_schonhauser_allee"
 STOP_NOT_FOUND_ISSUE = f"{ISSUE_STOP_NOT_FOUND}_{SUBENTRY_ID}"
-# Removing the last stop of a loaded hub leaves the polling timer of its sensor
-# platform running in Home Assistant 2026.11, fixed in 2026.12. The tests that
-# do so only warn about it there. Once requirements-test.txt no longer allows
-# 2026.11, this and its two uses can go.
-LAST_STOP_REMOVAL_LEAVES_TIMER = (MAJOR_VERSION, MINOR_VERSION) == (2026, 11)
 
 
 async def setup_hub(hass: HomeAssistant, entry: MockConfigEntry) -> str:
@@ -177,7 +170,6 @@ async def test_sensor_of_stop(
     }
 
 
-@pytest.mark.parametrize("expected_lingering_timers", [LAST_STOP_REMOVAL_LEAVES_TIMER])
 async def test_device_of_stop(
     hass: HomeAssistant,
     config_entry: MockConfigEntry,
@@ -546,7 +538,6 @@ async def test_unknown_stop(
     assert issue_registry.async_get_issue(DOMAIN, STOP_NOT_FOUND_ISSUE) is None
 
 
-@pytest.mark.parametrize("expected_lingering_timers", [LAST_STOP_REMOVAL_LEAVES_TIMER])
 async def test_unknown_stop_removed(
     hass: HomeAssistant,
     config_entry: MockConfigEntry,
