@@ -1,4 +1,4 @@
-name: Ruff, Pylint, MyPy
+name: Ruff, Pylint, ty
 on: [push, pull_request]
 
 jobs:
@@ -19,4 +19,4 @@ jobs:
       - run: ruff format --diff .
       - run: ruff check --output-format=github .
       - run: pylint $(git ls-files '*.py')
-      - run: mypy $(git ls-files '*.py')
+      - run: ty check --error-on-warning --output-format=github
