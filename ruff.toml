@@ -1,5 +1,5 @@
 # Formatter and linter settings, used by .github/workflows/code-quality.yml.
-# Pylint (.pylintrc) and mypy (mypy.ini) still run next to ruff.
+# Pylint (.pylintrc) and ty (ty.toml) still run next to ruff.
 
 # Minimum python version for HA 2025.4
 target-version = "py313"

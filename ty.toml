@@ -1,0 +1,22 @@
+# Type checker settings, used by .github/workflows/code-quality.yml.
+
+[environment]
+# Minimum python version for HA 2025.4
+python-version = "3.13"
+
+[rules]
+# Home Assistant entities override the cached properties of `Entity` (such as
+# `icon` and `native_value`) with plain properties, as its docs show.
+incompatible-property-override = "ignore"
+# Keep `# type: ignore` comments from going stale.
+unused-ignore-comment = "warn"
+
+# Home Assistant 2026.9 replaced voluptuous with probatio and types flow schemas
+# with it, so the voluptuous schemas of the config flow are reported.
+# TODO: Type the schemas with probatio and drop this, which needs Home Assistant
+# 2026.9 as the minimum version of the integration.
+[[overrides]]
+include = ["custom_components/berlin_transport/config_flow.py"]
+
+[overrides.rules]
+invalid-argument-type = "ignore"
