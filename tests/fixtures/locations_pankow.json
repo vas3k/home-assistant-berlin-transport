@@ -1,0 +1,376 @@
+[
+	{
+		"type": "station",
+		"id": "900130002",
+		"name": "S+U Pankow (Berlin)",
+		"location": {
+			"type": "location",
+			"id": "900130002",
+			"latitude": 52.567281,
+			"longitude": 13.412283
+		},
+		"products": {
+			"suburban": true,
+			"subway": true,
+			"tram": true,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900130002"
+		},
+		"stationDHID": "de:11000:900130002"
+	},
+	{
+		"type": "station",
+		"id": "900130013",
+		"name": "Pankow Kirche (Berlin)",
+		"location": {
+			"type": "location",
+			"id": "900130013",
+			"latitude": 52.570769,
+			"longitude": 13.410135
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": true,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900130013"
+		},
+		"stationDHID": "de:11000:900130013"
+	},
+	{
+		"type": "station",
+		"id": "900130001",
+		"name": "S Pankow-Heinersdorf (Berlin)",
+		"location": {
+			"type": "location",
+			"id": "900130001",
+			"latitude": 52.577601,
+			"longitude": 13.429093
+		},
+		"products": {
+			"suburban": true,
+			"subway": false,
+			"tram": true,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900130001"
+		},
+		"stationDHID": "de:11000:900130001"
+	},
+	{
+		"type": "station",
+		"id": "900130501",
+		"name": "Berlin, Rathaus Pankow",
+		"location": {
+			"type": "location",
+			"id": "900130501",
+			"latitude": 52.569385,
+			"longitude": 13.403456
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": true,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900130501"
+		},
+		"stationDHID": "de:11000:900130501"
+	},
+	{
+		"type": "station",
+		"id": "900131004",
+		"name": "Bürgerpark Pankow (Berlin)",
+		"location": {
+			"type": "location",
+			"id": "900131004",
+			"latitude": 52.571201,
+			"longitude": 13.398143
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": true,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900131004"
+		},
+		"stationDHID": "de:11000:900131004"
+	},
+	{
+		"type": "station",
+		"id": "900215350",
+		"name": "Groß Pankow, Bahnhof",
+		"location": {
+			"type": "location",
+			"id": "900215350",
+			"latitude": 53.122914,
+			"longitude": 12.047307
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": false,
+			"bus": false,
+			"ferry": false,
+			"express": false,
+			"regional": true
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:12070:900215350"
+		},
+		"stationDHID": "de:12070:900215350"
+	},
+	{
+		"type": "station",
+		"id": "900130500",
+		"name": "S+U Pankow/Granitzstr. (Berlin)",
+		"location": {
+			"type": "location",
+			"id": "900130500",
+			"latitude": 52.566167,
+			"longitude": 13.41258
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": false,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900130500"
+		},
+		"stationDHID": "de:11000:900130500"
+	},
+	{
+		"type": "station",
+		"id": "900134009",
+		"name": "Gewerbegebiet Pankow-Nord (Berlin)",
+		"location": {
+			"type": "location",
+			"id": "900134009",
+			"latitude": 52.635527,
+			"longitude": 13.438891
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": false,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900134009"
+		},
+		"stationDHID": "de:11000:900134009"
+	},
+	{
+		"type": "station",
+		"id": "900215348",
+		"name": "Groß Pankow, Alte Schule",
+		"location": {
+			"type": "location",
+			"id": "900215348",
+			"latitude": 53.118778,
+			"longitude": 12.053977
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": false,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:12070:900215348"
+		},
+		"stationDHID": "de:12070:900215348"
+	},
+	{
+		"type": "station",
+		"id": "900215381",
+		"name": "Groß Pankow, Augenklinik",
+		"location": {
+			"type": "location",
+			"id": "900215381",
+			"latitude": 53.119704,
+			"longitude": 12.050822
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": false,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:12070:900215381"
+		},
+		"stationDHID": "de:12070:900215381"
+	},
+	{
+		"type": "station",
+		"id": "900215351",
+		"name": "Groß Pankow, Schule",
+		"location": {
+			"type": "location",
+			"id": "900215351",
+			"latitude": 53.121583,
+			"longitude": 12.045653
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": false,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:12070:900215351"
+		},
+		"stationDHID": "de:12070:900215351"
+	},
+	{
+		"type": "station",
+		"id": "900215382",
+		"name": "Groß Pankow, Gartenweg",
+		"location": {
+			"type": "location",
+			"id": "900215382",
+			"latitude": 53.121304,
+			"longitude": 12.050669
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": false,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:12070:900215382"
+		},
+		"stationDHID": "de:12070:900215382"
+	},
+	{
+		"type": "stop",
+		"id": "900215349",
+		"name": "Groß Pankow, B 189",
+		"location": {
+			"type": "location",
+			"id": "900215349",
+			"latitude": 53.122761,
+			"longitude": 12.046076
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": false,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": true
+		},
+		"ids": {
+			"ifopt": "de:12070:900215349"
+		},
+		"stationDHID": "de:12070:900215349"
+	},
+	{
+		"type": "station",
+		"id": "900085207",
+		"name": "Pankower Allee/Reginhardstr. (Berlin)",
+		"location": {
+			"type": "location",
+			"id": "900085207",
+			"latitude": 52.564306,
+			"longitude": 13.373513
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": false,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900085207"
+		},
+		"stationDHID": "de:11000:900085207"
+	},
+	{
+		"type": "station",
+		"id": "900130017",
+		"name": "Pankower Str. (Berlin)",
+		"location": {
+			"type": "location",
+			"id": "900130017",
+			"latitude": 52.585008,
+			"longitude": 13.428949
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": true,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900130017"
+		},
+		"stationDHID": "de:11000:900130017"
+	}
+]

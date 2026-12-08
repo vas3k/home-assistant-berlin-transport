@@ -1,0 +1,27 @@
+[
+	{
+		"type": "station",
+		"id": "900005209",
+		"name": "Ben-Gurion-Str. (Berlin)",
+		"location": {
+			"type": "location",
+			"id": "900005209",
+			"latitude": 52.509777,
+			"longitude": 13.371661
+		},
+		"products": {
+			"suburban": true,
+			"subway": true,
+			"tram": false,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": true
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900005209"
+		},
+		"stationDHID": "de:11000:900005209"
+	}
+]

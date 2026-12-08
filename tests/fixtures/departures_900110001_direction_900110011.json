@@ -1,0 +1,157 @@
+{
+	"departures": [
+		{
+			"tripId": "1|119413|0|86|6122026",
+			"stop": {
+				"type": "stop",
+				"id": "300166051",
+				"name": "S+U Schönhauser Allee (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300166051",
+					"latitude": 52.549384,
+					"longitude": 13.415241
+				},
+				"products": {
+					"suburban": true,
+					"subway": true,
+					"tram": true,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900110001",
+					"name": "S+U Schönhauser Allee (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900110001",
+						"latitude": 52.549339,
+						"longitude": 13.415142
+					},
+					"products": {
+						"suburban": true,
+						"subway": true,
+						"tram": true,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900110001"
+					},
+					"stationDHID": "de:11000:900110001"
+				},
+				"ids": {
+					"ifopt": "de:11000:900110001:1:51"
+				},
+				"stationDHID": "de:11000:900110001:1:51"
+			},
+			"when": "2026-12-06T22:41:00+01:00",
+			"plannedWhen": "2026-12-06T22:41:00+01:00",
+			"delay": 0,
+			"platform": "2",
+			"plannedPlatform": "2",
+			"prognosisType": "prognosed",
+			"direction": "S Blankenburg (Berlin)",
+			"provenance": null,
+			"line": {
+				"type": "line",
+				"id": "de-vbb-11000000-s-bahn-s8-s8-n",
+				"fahrtNr": "3773",
+				"name": "S8",
+				"public": true,
+				"adminCode": "DBS---",
+				"productName": "S",
+				"mode": "train",
+				"product": "suburban",
+				"operator": {
+					"type": "operator",
+					"id": "s-bahn-berlin-gmbh",
+					"name": "S-Bahn Berlin GmbH"
+				},
+				"color": {
+					"fg": "#fff",
+					"bg": "#55f200"
+				}
+			},
+			"remarks": [
+				{
+					"type": "hint",
+					"code": "OPERATOR",
+					"text": "DBS"
+				},
+				{
+					"type": "hint",
+					"code": "FB",
+					"text": "Bicycle conveyance"
+				},
+				{
+					"type": "hint",
+					"code": "text.occup.loc.max.11",
+					"text": "low occupancy expected"
+				}
+			],
+			"origin": null,
+			"destination": {
+				"type": "stop",
+				"id": "300270032",
+				"name": "S Blankenburg (Berlin)",
+				"location": {
+					"type": "location",
+					"id": "300270032",
+					"latitude": 52.591336,
+					"longitude": 13.443413
+				},
+				"products": {
+					"suburban": true,
+					"subway": false,
+					"tram": false,
+					"bus": true,
+					"ferry": false,
+					"express": false,
+					"regional": false
+				},
+				"station": {
+					"type": "station",
+					"id": "900142001",
+					"name": "S Blankenburg (Berlin)",
+					"location": {
+						"type": "location",
+						"id": "900142001",
+						"latitude": 52.591067,
+						"longitude": 13.442972
+					},
+					"products": {
+						"suburban": true,
+						"subway": false,
+						"tram": false,
+						"bus": true,
+						"ferry": false,
+						"express": false,
+						"regional": false
+					},
+					"isMeta": true,
+					"ids": {
+						"ifopt": "de:11000:900142001"
+					},
+					"stationDHID": "de:11000:900142001"
+				},
+				"ids": {
+					"ifopt": "de:11000:900142001:1:51"
+				},
+				"stationDHID": "de:11000:900142001:1:51"
+			},
+			"currentTripPosition": {
+				"type": "location",
+				"latitude": 52.546076,
+				"longitude": 13.423457
+			}
+		}
+	],
+	"realtimeDataUpdatedAt": 1796593153
+}

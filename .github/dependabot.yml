@@ -8,3 +8,12 @@ updates:
       github-actions:
         patterns:
           - "*"
+  # The Home Assistant release pinned in requirements-homeassistant.txt, which
+  # the linters check against and up to which the tests run. The other Python
+  # dependencies are not pinned, so only Home Assistant is updated.
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    allow:
+      - dependency-name: "homeassistant"

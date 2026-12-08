@@ -1,0 +1,6 @@
+# The newest Home Assistant release that is checked: the linters check against
+# it, and the tests run on it and on the newest patch release of each older
+# minor release that requirements-test.txt allows, see
+# .github/workflows/tests.yml. Dependabot opens a pull request for each new
+# release, see .github/dependabot.yml.
+homeassistant==2026.12.0

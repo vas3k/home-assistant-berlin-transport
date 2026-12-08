@@ -5,5 +5,12 @@ mypy
 
 # Typed runtime dependencies, so mypy can check the imports instead of ignoring
 # them. `homeassistant` ships a py.typed marker and pulls in aiohttp and
-# voluptuous.
-homeassistant>=2025.4.0
+# voluptuous. The release to check against is pinned in
+# requirements-homeassistant.txt.
+-r requirements-homeassistant.txt
+
+# The test dependencies, so the linters can check the tests, and so the tests
+# can be run from the same environment. Each pytest-homeassistant release
+# requires the Home Assistant release of the same version, so pip picks the one
+# for the pinned release.
+-r requirements-test.txt

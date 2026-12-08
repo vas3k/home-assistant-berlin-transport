@@ -1,0 +1,224 @@
+[
+	{
+		"type": "station",
+		"id": "900100003",
+		"name": "S+U Alexanderplatz Bhf (Berlin)",
+		"location": {
+			"type": "location",
+			"id": "900100003",
+			"latitude": 52.521508,
+			"longitude": 13.411267
+		},
+		"products": {
+			"suburban": true,
+			"subway": true,
+			"tram": false,
+			"bus": false,
+			"ferry": false,
+			"express": false,
+			"regional": true
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900100003"
+		},
+		"stationDHID": "de:11000:900100003"
+	},
+	{
+		"type": "station",
+		"id": "900100031",
+		"name": "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)",
+		"location": {
+			"type": "location",
+			"id": "900100031",
+			"latitude": 52.523099,
+			"longitude": 13.410962
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": true,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900100031"
+		},
+		"stationDHID": "de:11000:900100031"
+	},
+	{
+		"type": "station",
+		"id": "900100005",
+		"name": "U Alexanderplatz (Berlin) [Tram]",
+		"location": {
+			"type": "location",
+			"id": "900100005",
+			"latitude": 52.522389,
+			"longitude": 13.414495
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": true,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900100005"
+		},
+		"stationDHID": "de:11000:900100005"
+	},
+	{
+		"type": "station",
+		"id": "900100026",
+		"name": "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)",
+		"location": {
+			"type": "location",
+			"id": "900100026",
+			"latitude": 52.52105,
+			"longitude": 13.411285
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": true,
+			"bus": false,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900100026"
+		},
+		"stationDHID": "de:11000:900100026"
+	},
+	{
+		"type": "station",
+		"id": "900100024",
+		"name": "S+U Alexanderplatz Bhf/Dircksenstr. (Berlin)",
+		"location": {
+			"type": "location",
+			"id": "900100024",
+			"latitude": 52.521481,
+			"longitude": 13.411924
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": true,
+			"bus": false,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900100024"
+		},
+		"stationDHID": "de:11000:900100024"
+	},
+	{
+		"type": "station",
+		"id": "900100006",
+		"name": "S+U Alexanderplatz Bhf/Grunerstr. (Berlin)",
+		"location": {
+			"type": "location",
+			"id": "900100006",
+			"latitude": 52.520412,
+			"longitude": 13.414432
+		},
+		"products": {
+			"suburban": false,
+			"subway": false,
+			"tram": false,
+			"bus": true,
+			"ferry": false,
+			"express": false,
+			"regional": false
+		},
+		"isMeta": true,
+		"ids": {
+			"ifopt": "de:11000:900100006"
+		},
+		"stationDHID": "de:11000:900100006"
+	},
+	{
+		"type": "location",
+		"id": "980150481",
+		"latitude": 52.523216,
+		"longitude": 13.414522,
+		"name": "Alexanderplatz, 10178 Berlin-Mitte",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980175990",
+		"latitude": 52.521985,
+		"longitude": 13.413632,
+		"name": "Alexanderplatz, 10178 Berlin-Mitte",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980190272",
+		"latitude": 53.331373,
+		"longitude": 13.09811,
+		"name": "Alexanderplatz, 17235 Neustrelitz",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980089718",
+		"latitude": 52.522857,
+		"longitude": 13.412481,
+		"name": "Alexanderplatz Webcam Park Inn Radisson, 10178 Berlin-Mitte",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980087986",
+		"latitude": 52.521265,
+		"longitude": 13.412598,
+		"name": "alexeins, Alexanderplatz 1, 10178 Berlin-Mitte",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980089420",
+		"latitude": 52.52283,
+		"longitude": 13.414836,
+		"name": "Am Alexanderplatz, Alexanderstraße 2, 10178 Berlin-Mitte",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980101597",
+		"latitude": 52.523675,
+		"longitude": 13.412993,
+		"name": "Am Alexanderplatz, Alexanderstraße 2, 10178 Berlin-Mitte",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980177640",
+		"latitude": 52.522389,
+		"longitude": 13.410638,
+		"name": "Bhf. Alexanderplatz, 10178 Berlin-Mitte",
+		"poi": true
+	},
+	{
+		"type": "location",
+		"id": "980157597",
+		"latitude": 52.517472,
+		"longitude": 13.415205,
+		"name": "B&B Hotel Berlin-Alexanderplatz, Voltairestraße 3a, 10179 Berlin-Mitte",
+		"poi": true
+	}
+]
