@@ -1,6 +1,5 @@
 """Tests for adding and editing hubs and their stops."""
 
-import copy
 from collections.abc import Mapping
 from http import HTTPStatus
 from typing import Any
@@ -37,6 +36,7 @@ from custom_components.berlin_transport.const import (
     CONF_SELECTED_STOP,
     CONF_SHOW_API_LINE_COLORS,
     CONF_STOP_NAMES,
+    CONF_TYPE_TRAM,
     CONF_UNIQUE_ID,
     DOMAIN,
     SUBENTRY_TYPE_STOP,
@@ -614,7 +614,7 @@ async def test_reconfigure_stop(
         CONF_DEPARTURES_EXCLUDED_LINES: ["S41", "M10"],
         CONF_DEPARTURES_DURATION: 30,
     }
-    entry = hub_entry({SUBENTRY_ID: copy.deepcopy(stored)})
+    entry = hub_entry({SUBENTRY_ID: stored})
     entry.add_to_hass(hass)
     mock_search(aioclient_mock, "Alexanderplatz")
     mock_search(aioclient_mock, "Schönhauser")
@@ -770,7 +770,7 @@ async def test_reconfigure_stop_changes_duration(
     hass: HomeAssistant, aioclient_mock: AiohttpClientMocker
 ) -> None:
     stored = {**STOP_DATA, CONF_DEPARTURES_DURATION: 30}
-    entry = hub_entry({SUBENTRY_ID: copy.deepcopy(stored)})
+    entry = hub_entry({SUBENTRY_ID: stored})
     entry.add_to_hass(hass)
     mock_stop(aioclient_mock, STOP_ID)
     subentries = hass.config_entries.subentries
@@ -792,3 +792,28 @@ async def test_reconfigure_stop_changes_duration(
         **stored,
         CONF_DEPARTURES_DURATION: 45,
     }
+
+
+async def test_reconfigure_stop_suggests_stored_settings(
+    hass: HomeAssistant, aioclient_mock: AiohttpClientMocker
+) -> None:
+    # Settings that differ from the defaults of the form.
+    changed = {
+        CONF_DEPARTURES_WALKING_TIME: 5,
+        CONF_TYPE_TRAM: False,
+        CONF_SHOW_API_LINE_COLORS: True,
+    }
+    entry = hub_entry({SUBENTRY_ID: {**STOP_DATA, **changed}})
+    entry.add_to_hass(hass)
+    mock_stop(aioclient_mock, STOP_ID)
+    subentries = hass.config_entries.subentries
+    result = await subentries.async_init(
+        (entry.entry_id, SUBENTRY_TYPE_STOP),
+        context={"source": SOURCE_RECONFIGURE, "subentry_id": SUBENTRY_ID},
+    )
+    result = await subentries.async_configure(result["flow_id"], {})
+    result = await subentries.async_configure(result["flow_id"], {})
+    assert result["step_id"] == "details"
+
+    # The form suggests the stored settings, so they are kept, not reset.
+    assert {key: suggested_value(result, key) for key in changed} == changed

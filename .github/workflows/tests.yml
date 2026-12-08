@@ -1,6 +1,9 @@
 name: Tests
 on: [push, pull_request]
 
+permissions:
+  contents: read
+
 jobs:
   releases:
     runs-on: ubuntu-latest
@@ -12,9 +15,9 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.14"
-      # The newest patch release of each minor release from the oldest one
-      # requirements-test.txt allows up to the one pinned in
-      # requirements-homeassistant.txt.
+      # The newest patch release of each minor release from the one a year
+      # before the release pinned in requirements-homeassistant.txt up to the
+      # pinned one, but none older than requirements-test.txt allows.
       - id: releases
         run: |
           releases=$(python .github/homeassistant_releases.py)

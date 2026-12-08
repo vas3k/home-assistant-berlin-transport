@@ -1,11 +1,12 @@
 """Print the Home Assistant releases to run the tests on, as a JSON list.
 
-These are the newest patch release of each minor release from the oldest one
-that requirements-test.txt allows for pytest-homeassistant up to the one pinned
-in requirements-homeassistant.txt, which Dependabot keeps up to date. Each
-pytest-homeassistant release is built for the Home Assistant release of the same
-version, so the releases are looked up on PyPI as pytest-homeassistant releases.
-Used by .github/workflows/tests.yml.
+These are the newest patch release of each minor release of the last year: from
+the one a year before the release pinned in requirements-homeassistant.txt,
+which Dependabot keeps up to date, up to the pinned one, but none older than
+requirements-test.txt allows for pytest-homeassistant. Each pytest-homeassistant
+release is built for the Home Assistant release of the same version, so the
+releases are looked up on PyPI as pytest-homeassistant releases. Used by
+.github/workflows/tests.yml.
 """
 
 import json
@@ -63,9 +64,17 @@ def released_versions() -> list[Version]:
 
 
 def main() -> None:
-    """Print the newest patch release of each minor release to test."""
-    oldest = required("requirements-test.txt", "pytest-homeassistant>=")
+    """Print the newest patch release of each minor release of the last year.
+
+    That is from the minor release a year before the pinned one up to the
+    pinned one, but none older than requirements-test.txt allows.
+    """
     pinned = required("requirements-homeassistant.txt", "homeassistant==")
+    pinned_year, pinned_minor, _ = pinned
+    oldest = max(
+        required("requirements-test.txt", "pytest-homeassistant>="),
+        (pinned_year - 1, pinned_minor, 0),
+    )
     newest: dict[tuple[int, int], Version] = {}
     for version in released_versions():
         if oldest <= version <= pinned:
