@@ -26,7 +26,7 @@ class DepartureDict(TypedDict):
     platform: str | None
     planned_platform: str | None
     # Only set when the departure leaves from another stop than the one
-    # configured, e.g. a nearby stop of the same station.
+    # configured, e.g. a station next to it.
     other_stop_name: str | None
 
 
@@ -50,8 +50,12 @@ class Departure:
     warnings: list[dict[str, str]] | None = None
     platform: str | None = None
     planned_platform: str | None = None
+    # The stop the departure leaves from, mostly one of the stops of a
+    # station, e.g. a platform, with an id of its own.
     stop_id: str | None = None
     stop_name: str | None = None
+    # The station of that stop, if it belongs to one.
+    station_id: str | None = None
     # As sent by the API, only used in `key`.
     planned_when: str | None = None
 
@@ -83,6 +87,7 @@ class Departure:
 
         line_color = line.get("color") or {}
         stop = source.get("stop") or {}
+        station = stop.get("station") or {}
 
         return cls(
             trip_id=source.get("tripId"),
@@ -107,6 +112,7 @@ class Departure:
             planned_platform=source.get("plannedPlatform"),
             stop_id=stop.get("id"),
             stop_name=stop.get("name"),
+            station_id=station.get("id"),
             planned_when=source.get("plannedWhen"),
         )
 
@@ -135,7 +141,9 @@ class Departure:
         """The departure as shown in the sensor's `departures` attribute.
 
         `stop_id` is the configured stop, departures from other stops get the
-        name of the stop they leave from.
+        name of the stop they leave from. A departure from one of the stops of
+        the configured station, e.g. a platform, leaves from the configured
+        stop.
         """
         color = self.fallback_color
         text_color = None
@@ -143,7 +151,7 @@ class Departure:
             color = self.bg_color
             text_color = self.fg_color
         other_stop_name = None
-        if stop_id is not None and self.stop_id != str(stop_id):
+        if stop_id is not None and str(stop_id) not in (self.stop_id, self.station_id):
             other_stop_name = self.stop_name
         return {
             "line_name": self.line_name,
