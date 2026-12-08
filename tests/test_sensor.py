@@ -68,6 +68,9 @@ DEPARTURES_URL = f"{ENDPOINT}/stops/{STOP_ID}/departures"
 MEMHARDSTR_ID = "900100031"
 MEMHARDSTR_NAME = "S+U Alexanderplatz Bhf/Memhardstr. (Berlin)"
 GONTARDSTR_NAME = "S+U Alexanderplatz Bhf/Gontardstr. (Berlin)"
+# The two platforms of Gontardstr., one for each direction of its trams.
+GONTARDSTR_PLATFORM_ID = "300306026"
+GONTARDSTR_OTHER_PLATFORM_ID = "300306027"
 # The name of a YAML stop is free-form, this is the one of the README's example.
 YAML_NAME = "S+U Schönhauser Allee"
 YAML_ENTITY_ID = "sensor.s_u_schonhauser_allee"
@@ -351,6 +354,34 @@ async def test_excluded_stops(
 
     assert shown_lines(hass, entity_id) == lines_of(
         [d for d in departures if d["stop"]["station"]["id"] != MEMHARDSTR_ID]
+    )
+
+
+async def test_excluded_platform(
+    hass: HomeAssistant, aioclient_mock: AiohttpClientMocker
+) -> None:
+    departures = mock_recorded_departures(aioclient_mock, ALEXANDERPLATZ_ID)
+    # A stop can also be excluded by the id of one of its platforms, which the
+    # API gives as the stop of each departure.
+    entry = alexanderplatz_hub(
+        **{CONF_DEPARTURES_EXCLUDED_STOPS: [GONTARDSTR_PLATFORM_ID]}
+    )
+
+    entity_id = await setup_hub(hass, entry)
+
+    assert shown_lines(hass, entity_id) == lines_of(
+        [d for d in departures if d["stop"]["id"] != GONTARDSTR_PLATFORM_ID]
+    )
+    # Only that platform is excluded, not its station: the departures from the
+    # other platform of the station are still shown.
+    state = hass.states.get(entity_id)
+    assert state is not None
+    assert [
+        (d["line_name"], d["time"])
+        for d in state.attributes["departures"]
+        if d["other_stop_name"] == GONTARDSTR_NAME
+    ] == lines_of(
+        [d for d in departures if d["stop"]["id"] == GONTARDSTR_OTHER_PLATFORM_ID]
     )
 
 
