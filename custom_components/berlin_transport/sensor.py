@@ -321,12 +321,16 @@ class TransportSensor(SensorEntity):
             _LOGGER.warning(f"No departures found for {self.stop_id}")
             return []
 
-        # convert api data into objects
+        found = [Departure.from_dict(d) for d in departures.get("departures") or []]
+        # Departures leave from the stops of a station, e.g. its platforms, while
+        # the stop search offers the station to exclude. So a departure is also
+        # left out if the stop it leaves from belongs to an excluded station.
         return [
-            Departure.from_dict(departure)
-            for departure in (departures.get("departures") or [])
-            if (departure.get("stop") or {}).get("id") not in self.excluded_stops
-            and (departure.get("line") or {}).get("name") not in self.excluded_lines
+            departure
+            for departure in found
+            if departure.stop_id not in self.excluded_stops
+            and departure.station_id not in self.excluded_stops
+            and departure.line_name not in self.excluded_lines
         ]
 
     async def fetch_departures(self) -> list[Departure] | None:
