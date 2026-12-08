@@ -287,8 +287,6 @@ class TransportConfigFlowHandler(config_entries.ConfigFlow, domain=DOMAIN):
 
     VERSION = CONFIG_ENTRY_VERSION
 
-    CONNECTION_CLASS = config_entries.CONN_CLASS_CLOUD_POLL
-
     def is_matching(self, other_flow: Self) -> bool:
         """Never matches: the hub is only ever set up by the user, not discovered."""
         return False
