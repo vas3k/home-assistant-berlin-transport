@@ -3,4 +3,4 @@
 # release of the year before it that requirements-test.txt allows, see
 # .github/workflows/tests.yml. Dependabot opens a pull request for each new
 # release, see .github/dependabot.yml.
-homeassistant==2026.12.0
+homeassistant==2026.12.1
