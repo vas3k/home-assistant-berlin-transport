@@ -60,7 +60,7 @@ class Departure:
     planned_when: str | None = None
 
     @classmethod
-    def from_dict(cls, source: dict[str, Any]) -> "Departure":
+    def from_dict(cls, source: dict[str, Any]) -> Departure:
         line = source.get("line") or {}
         line_type: str = line.get("product")  # type: ignore
         line_visuals = TRANSPORT_TYPE_VISUALS.get(line_type) or {}
