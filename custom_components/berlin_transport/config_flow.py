@@ -128,7 +128,7 @@ async def get_stop_id(
     if stops is None:
         return None
 
-    _LOGGER.debug(f"Stops for {name}: {stops}")
+    _LOGGER.debug("Stops for %s: %s", name, stops)
 
     # Most stops are stations, which group the stops of their platforms, the
     # rest are stops. The other results are addresses and points of interest.
@@ -287,8 +287,6 @@ class TransportConfigFlowHandler(config_entries.ConfigFlow, domain=DOMAIN):
 
     VERSION = CONFIG_ENTRY_VERSION
 
-    CONNECTION_CLASS = config_entries.CONN_CLASS_CLOUD_POLL
-
     def is_matching(self, other_flow: Self) -> bool:
         """Never matches: the hub is only ever set up by the user, not discovered."""
         return False
@@ -439,7 +437,7 @@ class StopSubentryFlowHandler(config_entries.ConfigSubentryFlow):
             self.data[CONF_DEPARTURES_NAME],
             self.data[CONF_DEPARTURES_STOP_ID],
         ) = selected_stop
-        _LOGGER.debug(f"OK: selected stop {selected_stop[0]} [{selected_stop[1]}]")
+        _LOGGER.debug("OK: selected stop %s [%s]", selected_stop[0], selected_stop[1])
 
         return await self.async_step_direction()
 

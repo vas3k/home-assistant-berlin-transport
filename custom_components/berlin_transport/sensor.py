@@ -318,7 +318,7 @@ class TransportSensor(SensorEntity):
         ir.async_delete_issue(self.hass, DOMAIN, self._issue_id)
 
         if "departures" not in departures:
-            _LOGGER.warning(f"No departures found for {self.stop_id}")
+            _LOGGER.warning("No departures found for %s", self.stop_id)
             return []
 
         found = [Departure.from_dict(d) for d in departures.get("departures") or []]
