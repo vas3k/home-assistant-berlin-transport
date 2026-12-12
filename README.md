@@ -12,7 +12,7 @@ You need to install them both. Preferably through HACS. We have separated two re
 
 ## 📋 Requirements
 
-- Home Assistant **2026.3.0** or newer. The integration is written for Python 3.14, which Home Assistant runs on since that release, and uses config subentries, which were introduced in 2025.3, and helpers for them that were added in 2025.4.
+- Home Assistant **2026.10.0** or newer. The integration builds its schemas with probatio, which replaced voluptuous in 2026.9 and types the schemas of config flows since 2026.10. It is written for Python 3.14, which Home Assistant runs on since 2026.3, and uses config subentries, which were introduced in 2025.3, and helpers for them that were added in 2025.4.
 - Access to a [vbb-rest](https://github.com/derhuerst/vbb-rest) API server. By default the public instance at `https://v6.vbb.transport.rest` is used, but you can point the integration at your own — see [Using your own API server](#-using-your-own-api-server).
 
 ## 💿 Installation
@@ -173,9 +173,9 @@ ty check --error-on-warning
 pytest
 ```
 
-`requirements-dev.txt` installs Home Assistant itself, so ty type-checks the `homeassistant`, `aiohttp` and `voluptuous` imports instead of ignoring them.
+`requirements-dev.txt` installs Home Assistant itself, so ty type-checks the `homeassistant`, `aiohttp` and `probatio` imports instead of ignoring them.
 
-The tests in `tests/` set the integration up in a Home Assistant test instance with [pytest-homeassistant](https://github.com/home-assistant/core/tree/dev/packages/pytest-homeassistant) and answer its API requests with mocked responses, so they need no network access. Home Assistant publishes pytest-homeassistant since 2026.11, so the tests need Home Assistant 2026.11 or newer and Python 3.14, while the integration itself supports Home Assistant 2026.3.0 and newer. CI runs the tests against the newest patch release of each minor release of the last year, from the one a year before the release pinned in `requirements-homeassistant.txt` (but none before 2026.11) up to the pinned one, which the linters check against too and Dependabot keeps up to date, and against the newest beta. Failing on the beta only adds a warning. Add `--cov=custom_components.berlin_transport` to see which code they cover.
+The tests in `tests/` set the integration up in a Home Assistant test instance with [pytest-homeassistant](https://github.com/home-assistant/core/tree/dev/packages/pytest-homeassistant) and answer its API requests with mocked responses, so they need no network access. Home Assistant publishes pytest-homeassistant since 2026.11, so the tests need Home Assistant 2026.11 or newer and Python 3.14, while the integration itself supports Home Assistant 2026.10.0 and newer. CI runs the tests against the newest patch release of each minor release of the last year, from the one a year before the release pinned in `requirements-homeassistant.txt` (but none before 2026.11) up to the pinned one, which the linters check against too and Dependabot keeps up to date, and against the newest beta. Failing on the beta only adds a warning. Add `--cov=custom_components.berlin_transport` to see which code they cover.
 
 ## 🐛 Bug reports and feature requests
 

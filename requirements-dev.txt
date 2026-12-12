@@ -5,7 +5,7 @@ ty
 
 # Typed runtime dependencies, so ty can check the imports instead of ignoring
 # them. `homeassistant` ships a py.typed marker and pulls in aiohttp and
-# voluptuous. The release to check against is pinned in
+# probatio. The release to check against is pinned in
 # requirements-homeassistant.txt.
 -r requirements-homeassistant.txt
 

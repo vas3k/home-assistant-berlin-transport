@@ -7,7 +7,7 @@ from collections.abc import Awaitable, Callable, Mapping
 from typing import Any, Self
 
 import homeassistant.helpers.config_validation as cv
-import voluptuous as vol
+import probatio
 from homeassistant import config_entries
 from homeassistant.core import HomeAssistant, callback
 from homeassistant.data_entry_flow import section
@@ -53,13 +53,13 @@ CONF_ALLOW_SHARED_ENDPOINT = "allow_shared_endpoint"
 STOP_LIST_OPTIONS = (CONF_DEPARTURES_DIRECTION, CONF_DEPARTURES_EXCLUDED_STOPS)
 
 # The hub holds the API endpoint and the settings shared by all its stops.
-HUB_SCHEMA = vol.Schema(
+HUB_SCHEMA = probatio.Schema(
     {
-        vol.Optional(CONF_API_ENDPOINT, default=DEFAULT_API_ENDPOINT): cv.string,
-        vol.Optional(
+        probatio.Optional(CONF_API_ENDPOINT, default=DEFAULT_API_ENDPOINT): cv.string,
+        probatio.Optional(
             CONF_API_MAX_RESULTS, default=DEFAULT_API_MAX_RESULTS
         ): cv.positive_int,
-        vol.Optional(
+        probatio.Optional(
             CONF_FALLBACK_TIME, default=DEFAULT_FALLBACK_TIME
         ): cv.positive_int,
     }
@@ -68,14 +68,16 @@ HUB_SCHEMA = vol.Schema(
 
 HUB_FORM_SCHEMA = HUB_SCHEMA.extend(
     {
-        vol.Optional(
+        probatio.Optional(
             CONF_ENDPOINT_CHECKS,
             default={CONF_CHECK_REACHABLE: True, CONF_ALLOW_SHARED_ENDPOINT: False},
         ): section(
-            vol.Schema(
+            probatio.Schema(
                 {
-                    vol.Optional(CONF_CHECK_REACHABLE, default=True): cv.boolean,
-                    vol.Optional(CONF_ALLOW_SHARED_ENDPOINT, default=False): cv.boolean,
+                    probatio.Optional(CONF_CHECK_REACHABLE, default=True): cv.boolean,
+                    probatio.Optional(
+                        CONF_ALLOW_SHARED_ENDPOINT, default=False
+                    ): cv.boolean,
                 }
             ),
             {"collapsed": True},
@@ -84,15 +86,15 @@ HUB_FORM_SCHEMA = HUB_SCHEMA.extend(
 )
 
 
-def details_schema(line_names: list[str]) -> vol.Schema:
+def details_schema(line_names: list[str]) -> probatio.Schema:
     """The remaining per-stop settings.
 
     `line_names` are offered as lines to exclude. Any other line name can still
     be typed in, e.g. one the API does not list for the stop.
     """
-    return vol.Schema(
+    return probatio.Schema(
         {
-            vol.Optional(
+            probatio.Optional(
                 CONF_DEPARTURES_EXCLUDED_LINES,
                 default=list,
             ): selector.SelectSelector(
@@ -103,17 +105,17 @@ def details_schema(line_names: list[str]) -> vol.Schema:
                     mode=selector.SelectSelectorMode.DROPDOWN,
                 )
             ),
-            vol.Optional(CONF_DEPARTURES_DURATION): cv.positive_int,
-            vol.Optional(CONF_DEPARTURES_WALKING_TIME, default=1): cv.positive_int,
-            vol.Optional(CONF_SHOW_API_LINE_COLORS, default=False): cv.boolean,
+            probatio.Optional(CONF_DEPARTURES_DURATION): cv.positive_int,
+            probatio.Optional(CONF_DEPARTURES_WALKING_TIME, default=1): cv.positive_int,
+            probatio.Optional(CONF_SHOW_API_LINE_COLORS, default=False): cv.boolean,
             **TRANSPORT_TYPES_SCHEMA,
         }
     )
 
 
-NAME_SCHEMA = vol.Schema(
+NAME_SCHEMA = probatio.Schema(
     {
-        vol.Required(CONF_SEARCH): cv.string,
+        probatio.Required(CONF_SEARCH): cv.string,
     }
 )
 
@@ -165,11 +167,11 @@ def stop_label(stop: Mapping[str, Any]) -> str:
     return f"{stop[CONF_DEPARTURES_NAME]} [{stop[CONF_DEPARTURES_STOP_ID]}]"
 
 
-def list_stops(stops: list[dict[str, Any]]) -> vol.Schema:
+def list_stops(stops: list[dict[str, Any]]) -> probatio.Schema:
     """Provides a drop down list of stops"""
-    schema = vol.Schema(
+    schema = probatio.Schema(
         {
-            vol.Required(CONF_SELECTED_STOP): selector.SelectSelector(
+            probatio.Required(CONF_SELECTED_STOP): selector.SelectSelector(
                 selector.SelectSelectorConfig(
                     options=[stop_label(stop) for stop in stops],
                     mode=selector.SelectSelectorMode.DROPDOWN,
@@ -193,15 +195,15 @@ def stop_option(stop_id: str, names: Mapping[str, str]) -> selector.SelectOption
 
 def stop_list_schema(
     key: str, stop_ids: list[str], names: Mapping[str, str]
-) -> vol.Schema:
+) -> probatio.Schema:
     """The stops chosen for a stop list option.
 
     The chosen stops show as chips that can be removed. A stop id can also be
     typed in directly, e.g. when the search does not find it.
     """
-    return vol.Schema(
+    return probatio.Schema(
         {
-            vol.Optional(key, default=list): selector.SelectSelector(
+            probatio.Optional(key, default=list): selector.SelectSelector(
                 selector.SelectSelectorConfig(
                     options=[stop_option(stop_id, names) for stop_id in stop_ids],
                     multiple=True,
@@ -209,16 +211,18 @@ def stop_list_schema(
                     mode=selector.SelectSelectorMode.DROPDOWN,
                 )
             ),
-            vol.Optional(CONF_SEARCH): selector.TextSelector(),
+            probatio.Optional(CONF_SEARCH): selector.TextSelector(),
         }
     )
 
 
-def found_stops_schema(stops: list[dict[str, Any]]) -> vol.Schema:
+def found_stops_schema(stops: list[dict[str, Any]]) -> probatio.Schema:
     """Tick boxes for the stops found by a search."""
-    return vol.Schema(
+    return probatio.Schema(
         {
-            vol.Optional(CONF_SELECTED_STOPS, default=list): selector.SelectSelector(
+            probatio.Optional(
+                CONF_SELECTED_STOPS, default=list
+            ): selector.SelectSelector(
                 selector.SelectSelectorConfig(
                     options=[
                         selector.SelectOptionDict(

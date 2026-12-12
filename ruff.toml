@@ -1,7 +1,7 @@
 # Formatter and linter settings, used by .github/workflows/code-quality.yml.
 # Pylint (.pylintrc) and ty (ty.toml) still run next to ruff.
 
-# Minimum python version for HA 2026.3
+# Minimum python version for HA 2026.10
 target-version = "py314"
 line-length = 88
 
