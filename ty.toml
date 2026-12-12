@@ -1,7 +1,7 @@
 # Type checker settings, used by .github/workflows/code-quality.yml.
 
 [environment]
-# Minimum python version for HA 2026.10
+# Minimum python version for HA 2026.12
 python-version = "3.14"
 
 [rules]
