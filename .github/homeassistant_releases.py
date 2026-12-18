@@ -39,7 +39,7 @@ def name(version: Version) -> str:
 def required(file_name: str, prefix: str) -> Version:
     """Return the version after `prefix` in a requirements file.
 
-    A missing patch version, as in `pytest-homeassistant>=2026.11`, counts as 0.
+    A missing patch version, as in `pytest-homeassistant>=2026.12`, counts as 0.
     """
     text = (ROOT / file_name).read_text(encoding="utf-8")
     match = re.search(
