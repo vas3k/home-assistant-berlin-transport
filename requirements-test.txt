@@ -5,5 +5,9 @@
 # CI runs the tests on no release older than the lower bound, which also keeps
 # out the unrelated pytest-homeassistant 0.1 from 2020.
 pytest-homeassistant>=2026.11
+# The extra pins habluetooth to the version the Home Assistant release uses, as
+# the test helpers can break with newer ones. It is on its own line because
+# .github/homeassistant_releases.py reads the lower bound from the line above.
+pytest-homeassistant[bluetooth]
 # For `pytest --cov`, which pytest-homeassistant does not pull in.
 pytest-cov
