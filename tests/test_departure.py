@@ -93,6 +93,21 @@ def test_from_dict_keeps_only_warnings() -> None:
     ]
 
 
+def test_from_dict_keeps_first_warning_per_id() -> None:
+    remarks = [
+        {"type": "warning", "id": "2", "summary": "Lift unavailable"},
+        {"type": "warning", "id": "1", "summary": "Lift unavailable"},
+        {"type": "warning", "id": "2", "summary": "Lift closed"},
+    ]
+
+    result = Departure.from_dict(departure("M1", remarks=remarks))
+
+    assert result.warnings == [
+        {"id": "2", "summary": "Lift unavailable"},
+        {"id": "1", "summary": "Lift unavailable"},
+    ]
+
+
 # The API was not seen to send the departures of the following tests, which
 # check that the integration copes with them all the same.
 

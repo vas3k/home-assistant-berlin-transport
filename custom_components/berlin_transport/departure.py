@@ -89,6 +89,15 @@ class Departure:
         stop = source.get("stop") or {}
         station = stop.get("station") or {}
 
+        warnings: dict[str, str] = {}
+        for remark in source.get("remarks") or []:
+            if (
+                remark.get("type") == "warning"
+                and remark.get("id")
+                and remark.get("summary")
+            ):
+                warnings.setdefault(remark["id"], remark["summary"])
+
         return cls(
             trip_id=source.get("tripId"),
             line_name=line.get("name"),  # type: ignore
@@ -103,9 +112,8 @@ class Departure:
             cancelled=source.get("cancelled") or False,
             delay=source.get("delay"),
             warnings=[
-                {"id": r["id"], "summary": r["summary"]}
-                for r in source.get("remarks") or []
-                if r.get("type") == "warning" and r.get("summary") and r.get("id")
+                {"id": warning_id, "summary": summary}
+                for warning_id, summary in warnings.items()
             ]
             or None,
             platform=source.get("platform"),
